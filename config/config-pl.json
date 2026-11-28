@@ -650,6 +650,7 @@
       "buttonQuitText": "Turn Focus Bear off"
     },
     "quitPopupInfo": {
+      "superStrictNeedPasswordText": "Działa superrygorystyczny harmonogram blokowania, a nie ustawiono hasła. Aby wstrzymać blokowanie, musisz ustawić hasło.",
       "cancelButton": "Jednak nie",
       "reasonFeedbackPrompt": "Napisz, co się stało, żebyśmy mogli to naprawić (opcjonalnie):",
       "reportBugButton": "🐞 Zgłoś błąd",
@@ -3761,6 +3762,10 @@
     "focusSettingsText": "Ustawienia skupienia"
   },
   "focusStartVcInfo": {
+    "notePawfessorSetPassword": "Zatrzymanie sesji Pawfessor wymaga hasła. Ustaw je, aby korzystać z trybu Pawfessor.",
+    "notePawfessorRemoteStop": "Twoja sesja skupienia została zatrzymana na innym urządzeniu. Zatrzymanie tej sesji Pawfessor wymaga hasła na tym komputerze.",
+    "buttonPawfessorEnterPassword": "Wpisz hasło",
+    "buttonPawfessorKeepFocusing": "Skupiaj się dalej",
     "linkHistoryTop": "Historia skupienia",
     "linkHistoryBottom": "Twoje przygody ze skupieniem",
     "blockingNoticeTitle": "Wybierz, co blokować",

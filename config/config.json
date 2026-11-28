@@ -679,6 +679,7 @@
             "buttonQuitText": "Turn Focus Bear off"
         },
         "quitPopupInfo": {
+            "superStrictNeedPasswordText": "A super strict blocking schedule is running and no password is set. You will need to set a password to pause blocking.",
             "reportBugButton": "🐞 Report a bug",
             "pauseTitle": "What features do you want to turn off?",
             "pauseForLabel": "Pause for",
@@ -4167,6 +4168,10 @@
         "focusSettingsText": "Focus Settings"
     },
     "focusStartVcInfo":{
+        "notePawfessorSetPassword": "Stopping a Pawfessor session needs a password. Set one to use Pawfessor.",
+        "notePawfessorRemoteStop": "Your focus session was stopped on another device. Stopping this Pawfessor session needs the password on this computer.",
+        "buttonPawfessorEnterPassword": "Enter password",
+        "buttonPawfessorKeepFocusing": "Keep focusing",
         "linkHistoryTop": "Focus History",
         "linkHistoryBottom": "Your Focus Adventures",
         "blockingNoticeTitle": "Choose what to block",

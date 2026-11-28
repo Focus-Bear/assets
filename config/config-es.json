@@ -679,6 +679,7 @@
             "buttonQuitText": "Apagar Focus Bear"
         },
         "quitPopupInfo": {
+            "superStrictNeedPasswordText": "Hay un horario de bloqueo Super Estricto en curso y no tienes contraseña configurada. Necesitarás establecer una contraseña para pausar el bloqueo.",
             "cancelButton": "Mejor no",
             "reasonSubtitle": "Lamentamos oír eso. ¿Qué ha ido mal?",
             "reasonFeedbackPrompt": "Cuéntanos qué ha pasado para que podamos solucionarlo (opcional):",
@@ -4177,6 +4178,10 @@
         "focusSettingsText": "Configuración de enfoque"
     },
     "focusStartVcInfo":{
+        "notePawfessorSetPassword": "Para detener una sesión Pawfessor se necesita una contraseña. Establece una para usar Pawfessor.",
+        "notePawfessorRemoteStop": "Tu sesión de enfoque se detuvo en otro dispositivo. Para detener esta sesión Pawfessor se necesita la contraseña en este ordenador.",
+        "buttonPawfessorEnterPassword": "Introducir contraseña",
+        "buttonPawfessorKeepFocusing": "Seguir enfocado",
         "linkHistoryTop": "Historial de enfoque",
         "linkHistoryBottom": "Tus aventuras de enfoque",
         "blockingNoticeTitle": "Elige qué bloquear",
