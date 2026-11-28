@@ -5550,7 +5550,8 @@
     "routineStartBlockedFocusSession": "Beende zuerst die Fokussitzung und starte dann die Routine.",
     "routineStartBlockedMeeting": "Du bist in einem Meeting. Die Routine kann starten, sobald es vorbei ist.",
     "routineStartBlockedOutsideTime": "Diese Routine kann nur in ihrem eigenen Teil des Tages starten.",
-    "routineStartNow": "Routine jetzt starten"
+    "routineStartNow": "Routine jetzt starten",
+    "eventSeriesDateHintWindows": "Ein wiederkehrender Termin behält seine Tage. Eine geänderte Uhrzeit gilt für alle Wiederholungen."
   },
   "timeTrackerViewInfo": {
     "ttStatusNotInstalledWindows": "Nicht installiert",
@@ -7655,7 +7656,11 @@
     "habitPlayerTimeLeft": "Noch <TIME>",
     "addressCalculationCopy": "Ergebnis kopieren",
     "tabStateInCall": "Im Anruf: verwendet deine Kamera oder dein Mikrofon",
-    "importChromeNoProfilesPc": "Auf diesem PC wurden keine Chrome-Lesezeichen gefunden."
+    "importChromeNoProfilesPc": "Auf diesem PC wurden keine Chrome-Lesezeichen gefunden.",
+    "engineFailed": "Der Browser konnte nicht gestartet werden. Schließe ihn und öffne ihn erneut; wenn das nicht hilft, starte Focus Bear neu.",
+    "localFileBlocked": "Dateien von diesem PC können hier nicht geöffnet werden, solange Focus Bear als Administrator läuft.",
+    "externalAppBlocked": "Links, die eine andere App öffnen, sind hier nicht verfügbar, solange Focus Bear als Administrator läuft.",
+    "printBlocked": "Drucken ist hier nicht verfügbar, solange Focus Bear als Administrator läuft."
   },
   "notesLiveTranscriptInfo": {
     "liveTranscriptTitle": "Live-Transkript",
@@ -8431,7 +8436,7 @@
     "offerPrefilled": "Aus deinem Verlauf: {0} Websites sind unten angehakt und {1} wurden zu deinen Arbeits-Websites hinzugefügt. Entferne den Haken bei allen, die du nicht blockieren willst, bevor du fortfährst.",
     "offerPrefilledNoWorkSites": "Aus deinem Verlauf: {0} Websites sind unten angehakt. Entferne den Haken bei allen, die du nicht blockieren willst, bevor du fortfährst.",
     "legendPrefill": "Ablenkende Websites sind auf der nächsten Seite in deiner Sperrliste angehakt, dort triffst du die endgültige Wahl. Produktive Websites werden zu den Websites hinzugefügt, die du für die Arbeit nutzt. Neutrale Websites bleiben unverändert.",
-    "privacySavedPrefill": "Es werden nur die Websites verwendet, die du als ablenkend oder produktiv markierst: Ablenkende werden in deiner Sperrliste zur Bestätigung angehakt, produktive werden zu deinen Arbeits-Websites hinzugefügt. Sonst wird nichts gespeichert.",
+    "privacySavedPrefill": "Es werden nur die Websites verwendet, die du als ablenkend oder produktiv markierst: Ablenkende werden in deiner Sperrliste zur Bestätigung angehakt, produktive werden zu deinen Arbeits-Websites hinzugefügt. Diese Websites werden zusammen mit dem Rest deiner Sperrliste und deinen Arbeits-Websites in deinem Focus Bear-Konto gespeichert. Sonst wird nichts gespeichert.",
     "offerBody": "Importiere deinen Browserverlauf, um die Websites zu finden, auf denen du die meiste Zeit verbringst, und wähle dann aus, welche blockiert werden.",
     "offerButton": "Meinen Browserverlauf importieren",
     "offerDone": "Aus deinem Verlauf: {0} Websites zu deiner Sperrliste und {1} zu deinen Arbeits-Websites hinzugefügt.",

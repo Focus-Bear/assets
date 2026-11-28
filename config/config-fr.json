@@ -5550,7 +5550,8 @@
     "routineStartBlockedFocusSession": "Arrête d’abord la session de concentration, puis commence la routine.",
     "routineStartBlockedMeeting": "Tu es en réunion. La routine pourra commencer une fois qu’elle sera terminée.",
     "routineStartBlockedOutsideTime": "Cette routine ne peut commencer que pendant son moment de la journée.",
-    "routineStartNow": "Commencer la routine maintenant"
+    "routineStartNow": "Commencer la routine maintenant",
+    "eventSeriesDateHintWindows": "Un événement récurrent garde ses dates. Changer l'heure modifie toutes les occurrences."
   },
   "timeTrackerViewInfo": {
     "ttStatusNotInstalledWindows": "Non installé",
@@ -7655,7 +7656,11 @@
     "habitPlayerTimeLeft": "Il reste <TIME>",
     "addressCalculationCopy": "Copier le résultat",
     "tabStateInCall": "En appel : utilise ta caméra ou ton micro",
-    "importChromeNoProfilesPc": "Aucun favori Chrome trouvé sur ce PC."
+    "importChromeNoProfilesPc": "Aucun favori Chrome trouvé sur ce PC.",
+    "engineFailed": "Le navigateur n'a pas pu démarrer. Ferme-le et rouvre-le ; si ça ne suffit pas, redémarre Focus Bear.",
+    "localFileBlocked": "L'ouverture de fichiers de ce PC n'est pas disponible ici tant que Focus Bear s'exécute en tant qu'administrateur.",
+    "externalAppBlocked": "Les liens qui ouvrent une autre application ne sont pas disponibles ici tant que Focus Bear s'exécute en tant qu'administrateur.",
+    "printBlocked": "L'impression n'est pas disponible ici tant que Focus Bear s'exécute en tant qu'administrateur."
   },
   "notesLiveTranscriptInfo": {
     "liveTranscriptTitle": "Transcription en direct",
@@ -8431,7 +8436,7 @@
     "offerPrefilled": "D'après ton historique : {0} sites sont cochés ci-dessous et {1} ajoutés à tes sites de travail. Décoche ceux que tu ne veux pas bloquer avant de continuer.",
     "offerPrefilledNoWorkSites": "D'après ton historique : {0} sites sont cochés ci-dessous. Décoche ceux que tu ne veux pas bloquer avant de continuer.",
     "legendPrefill": "Les sites distrayants sont cochés dans ta liste de blocage à la page suivante, où tu fais le choix final. Les sites productifs sont ajoutés aux sites que tu utilises pour travailler. Les sites neutres restent tels quels.",
-    "privacySavedPrefill": "Seuls les sites que tu marques comme distrayants ou productifs sont utilisés : les distrayants sont cochés dans ta liste de blocage pour que tu confirmes, et les productifs sont ajoutés à tes sites de travail. Rien d'autre n'est conservé.",
+    "privacySavedPrefill": "Seuls les sites que tu marques comme distrayants ou productifs sont utilisés : les distrayants sont cochés dans ta liste de blocage pour que tu confirmes, et les productifs sont ajoutés à tes sites de travail. Ces sites sont enregistrés dans ton compte Focus Bear avec le reste de ta liste de blocage et de tes sites de travail. Rien d'autre n'est conservé.",
     "offerBody": "Importe l'historique de ton navigateur pour trouver les sites où tu passes le plus de temps, puis choisis ceux à bloquer.",
     "offerButton": "Importer mon historique",
     "offerDone": "D'après ton historique : {0} sites ajoutés à ta liste de blocage et {1} à tes sites de travail.",
