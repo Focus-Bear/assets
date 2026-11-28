@@ -8607,7 +8607,12 @@
     "aiDetailsOnMacTitle": "What stays on this Mac",
     "aiDetailsOnMacBody": "Focus Bear’s on-device model looks first. When it’s sure a page or app fits your task, it lets you in straight away and only asks for a second opinion if you stay. A page or app checked recently is answered from memory instead of being sent again.",
     "aiDetailsWhyTitle": "Why it helps",
-    "aiDetailsWhyBody": "A block list can’t tell a lecture on YouTube from a rabbit hole, or research from scrolling. Checking each page against what you’re doing right now lets the useful ones through and stops the rest, without you keeping a list up to date."
+    "aiDetailsWhyBody": "A block list can’t tell a lecture on YouTube from a rabbit hole, or research from scrolling. Checking each page against what you’re doing right now lets the useful ones through and stops the rest, without you keeping a list up to date.",
+    "aiDetailsSentBodyWindows": "When you open a page or app during a focus session, Focus Bear sends our server the page’s address and title (or the app’s name), your focus intention, your current task and the other tasks in this session (or your top Day Plan tasks if there are none), and any reasons you’ve given this session to unlock something. Your saved job details and typical distractions are included too, if you’ve added them. Our server passes all of this to the AI provider.",
+    "aiDetailsNotSentBodyWindows": "Your name, email address and account never reach the AI provider. Our server knows which account a check is for, because that’s how you’re signed in, but it doesn’t pass that on. It also shortens the address to the site and page plus any search terms, dropping everything else, such as tracking codes. Your computer never sends the page’s contents, your browsing history or anything you type into websites. If a page’s title or description is missing, our server looks up the public page itself, without any of your logins.",
+    "aiDetailsKeptBodyWindows": "We don’t save the pages you visit to your Focus Bear account. Our server keeps public page titles and descriptions for a day, not linked to you. If a check goes wrong, its details can end up in our error logs so we can fix it. This computer keeps its own log of recent checks, which stays here unless you send it to us with a problem report.",
+    "aiDetailsOnComputerTitleWindows": "What stays on this computer",
+    "aiDetailsOnComputerBodyWindows": "When Focus Bear’s on-device model is available, it looks first. When it’s sure a page or app fits your task, it lets you in straight away and only asks for a second opinion if you stay."
   },
   "sessionProblemInfo": {
     "offlineTitle": "You're offline",
