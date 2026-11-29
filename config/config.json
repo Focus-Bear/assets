@@ -5622,6 +5622,7 @@
         "tasksAddSelected": "Add",
         "tasksNamePlaceholder": "Task name",
         "tasksDragHint": "Drag onto a block to schedule it",
+        "tasksReorderKeysHintWindows": "Click the grip, or press Esc while typing a task's name, then Alt+Up and Alt+Down move the task. Up and Down go to the task above or below.",
         "tasksReturnToPanel": "Move back to tasks",
         "tasksTimeBoxed": "Time boxed",
         "tasksTimeBoxedUnder": "Time boxed under %@",

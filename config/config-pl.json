@@ -5176,6 +5176,7 @@
     "tasksAddSelected": "Dodaj",
     "tasksNamePlaceholder": "Nazwa zadania",
     "tasksDragHint": "Przeciągnij na blok, aby je zaplanować",
+    "tasksReorderKeysHintWindows": "Kliknij uchwyt albo naciśnij Esc podczas wpisywania nazwy zadania, a potem Alt+Strzałka w górę i Alt+Strzałka w dół przenoszą zadanie. Strzałki w górę i w dół przechodzą do zadania powyżej lub poniżej.",
     "tasksReturnToPanel": "Wróć do zadań",
     "tasksTimeBoxed": "Zaplanowane",
     "tasksTimeBoxedUnder": "Czas zarezerwowany w %@",

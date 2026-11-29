@@ -5176,6 +5176,7 @@
     "tasksAddSelected": "Hinzufügen",
     "tasksNamePlaceholder": "Aufgabenname",
     "tasksDragHint": "Auf einen Block ziehen, um sie einzuplanen",
+    "tasksReorderKeysHintWindows": "Klicke auf den Griff oder drücke Esc, während du den Namen einer Aufgabe eingibst; dann verschieben Alt+Pfeil-nach-oben und Alt+Pfeil-nach-unten die Aufgabe. Pfeil nach oben und nach unten wechseln zur Aufgabe darüber oder darunter.",
     "tasksReturnToPanel": "Zurück zu den Aufgaben",
     "tasksTimeBoxed": "Zeitlich geplant",
     "tasksTimeBoxedUnder": "Zeitlich eingeplant unter %@",

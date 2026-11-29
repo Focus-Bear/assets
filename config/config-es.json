@@ -5636,6 +5636,7 @@
         "tasksAddSelected": "Añadir",
         "tasksNamePlaceholder": "Nombre de la tarea",
         "tasksDragHint": "Arrastra a un bloque para programarla",
+        "tasksReorderKeysHintWindows": "Haz clic en el asa, o pulsa Esc mientras escribes el nombre de una tarea; luego Alt+Arriba y Alt+Abajo mueven la tarea. Arriba y Abajo van a la tarea anterior o siguiente.",
         "tasksReturnToPanel": "Devolver a tareas",
         "tasksTimeBoxed": "Con tiempo asignado",
         "tasksTimeBoxedUnder": "Con tiempo asignado en %@",
