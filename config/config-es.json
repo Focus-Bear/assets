@@ -3879,7 +3879,7 @@
     "settingsMeetingDetactionVcInfo": {
         "descriptionSuggestMeetingsFocusMode": "Al iniciar una videollamada, Focus Bear puede avisarte que inicies el modo de enfoque Reunión para ayudarte a mantener la concentración durante la reunión",
         "descriptionBlockUrlsDuringMeetings": "Evita momentos incómodos de compartir pantalla. Desactiva esta opción si no quieres que se produzcan bloqueos durante las reuniones.",
-        "callBlockingNotice": "Mientras estás en una llamada, Focus Bear no bloquea nada a menos que esta opción esté activada (las sesiones de clase y los controles del colegio o de los padres siguen aplicándose)."
+        "callBlockingNotice": "Mientras estás en una llamada, Focus Bear no bloquea nada a menos que esta opción esté activada (los horarios de bloqueo super estrictos, las sesiones de clase y los controles del colegio o de los padres siguen aplicándose)."
     },
     "tooltips": {
         "accessibility_FocusMusicPrompt": "Activa esto para reproducir música de enfoque automáticamente cada vez que inicies una sesión de enfoque.",

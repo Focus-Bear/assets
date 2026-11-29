@@ -3449,7 +3449,7 @@
   "settingsMeetingDetactionVcInfo": {
     "descriptionSuggestMeetingsFocusMode": "Wenn du einen Videoanruf startest, kann Focus Bear dich auffordern, den Meeting-Fokusmodus zu starten, damit du während des Meetings fokussiert bleibst",
     "descriptionBlockUrlsDuringMeetings": "Vermeide peinliche Momente beim Bildschirmteilen. Schalte diese Einstellung aus, wenn du während Meetings keine Blockierung möchtest.",
-    "callBlockingNotice": "Während du in einem Anruf bist, blockiert Focus Bear nichts, außer diese Option ist aktiviert (Unterrichtssitzungen und Kontrollen durch Schule oder Eltern gelten weiterhin)."
+    "callBlockingNotice": "Während du in einem Anruf bist, blockiert Focus Bear nichts, außer diese Option ist aktiviert (super strenge Blockierzeitpläne, Unterrichtssitzungen und Kontrollen durch Schule oder Eltern gelten weiterhin)."
   },
   "tooltips": {
     "accessibility_FocusMusicPrompt": "Aktiviere dies, um automatisch Fokusmusik abzuspielen, sobald du eine Fokus-Sitzung startest.",
