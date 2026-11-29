@@ -3868,7 +3868,8 @@
     },
     "settingsMeetingDetactionVcInfo": {
         "descriptionSuggestMeetingsFocusMode": "When you start a video call, Focus Bear can prompt you to start the Meeting focus mode to help you stay focused during the meeting",
-        "descriptionBlockUrlsDuringMeetings": "Avoid awkward screensharing moments. Turn this setting off if you don’t want blocking to happen while you’re in meetings."
+        "descriptionBlockUrlsDuringMeetings": "Avoid awkward screensharing moments. Turn this setting off if you don’t want blocking to happen while you’re in meetings.",
+        "callBlockingNotice": "While you’re on a call, Focus Bear doesn’t block anything unless this is on (class sessions and school or parent controls still apply)."
     },
     "tooltips": {
         "strictness_Password_ShortenHabits": "Enable this to require your password when shortening a habit from the Day Plan, so the choice stays intentional.",

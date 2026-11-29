@@ -3448,7 +3448,8 @@
   },
   "settingsMeetingDetactionVcInfo": {
     "descriptionSuggestMeetingsFocusMode": "Lorsque tu démarres un appel vidéo, Focus Bear peut te proposer de démarrer le mode concentration Réunions pour t'aider à rester concentré pendant la réunion",
-    "descriptionBlockUrlsDuringMeetings": "Évite les moments gênants lors du partage d'écran. Désactive ce paramètre si tu ne veux pas que le blocage ait lieu pendant tes réunions."
+    "descriptionBlockUrlsDuringMeetings": "Évite les moments gênants lors du partage d'écran. Désactive ce paramètre si tu ne veux pas que le blocage ait lieu pendant tes réunions.",
+    "callBlockingNotice": "Pendant que tu es en appel, Focus Bear ne bloque rien sauf si cette option est activée (les sessions de classe et les contrôles de l'école ou des parents s'appliquent toujours)."
   },
   "tooltips": {
     "accessibility_FocusMusicPrompt": "Active cette option pour lancer automatiquement de la musique de concentration à chaque démarrage d'une session de concentration.",
