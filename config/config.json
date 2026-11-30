@@ -4635,6 +4635,10 @@
         "breakSetupTurnOnButtonText": "Turn on breaks"
     },
     "toDoListViewInfo":{
+        "projectInvitationTitleText": "You've been invited to join the shared project “<PROJECT>”",
+        "projectInvitationsHintText": "Someone shared a project with you. Accept to add it to your projects and work on its tasks together, or decline to dismiss the invitation.",
+        "acceptInvitationNamedText": "Accept the invitation to “<PROJECT>”",
+        "declineInvitationNamedText": "Decline the invitation to “<PROJECT>”",
         "moveStatusUpWindowsText": "Move \"<TITLE>\" up",
         "viewTimelineText": "Timeline",
         "timelineIntroductionText": "When each project's work starts, when it should be done, and how much buffer is left before it's due.",

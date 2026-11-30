@@ -4645,6 +4645,10 @@
         "breakSetupTurnOnButtonText": "Activar descansos"
     },
     "toDoListViewInfo":{
+        "projectInvitationTitleText": "Te han invitado a unirte al proyecto compartido “<PROJECT>”",
+        "projectInvitationsHintText": "Alguien compartió un proyecto contigo. Acepta para añadirlo a tus proyectos y trabajar juntos en sus tareas, o rechaza para descartar la invitación.",
+        "acceptInvitationNamedText": "Aceptar la invitación a “<PROJECT>”",
+        "declineInvitationNamedText": "Rechazar la invitación a “<PROJECT>”",
         "moveStatusUpWindowsText": "Subir \"<TITLE>\"",
         "viewTimelineText": "Cronología",
         "timelineIntroductionText": "Cuándo empieza el trabajo de cada proyecto, cuándo debería estar terminado y cuánto margen queda antes de su fecha límite.",

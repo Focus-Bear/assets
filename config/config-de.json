@@ -4229,6 +4229,10 @@
     "breakNextTitleText": "Pausen sind eingeschaltet"
   },
   "toDoListViewInfo": {
+        "projectInvitationTitleText": "Du wurdest zum geteilten Projekt „<PROJECT>“ eingeladen",
+        "projectInvitationsHintText": "Jemand hat ein Projekt mit dir geteilt. Nimm an, um es zu deinen Projekten hinzuzufügen und gemeinsam an den Aufgaben zu arbeiten, oder lehne ab, um die Einladung zu verwerfen.",
+        "acceptInvitationNamedText": "Einladung zu „<PROJECT>“ annehmen",
+        "declineInvitationNamedText": "Einladung zu „<PROJECT>“ ablehnen",
         "moveStatusUpWindowsText": "\"<TITLE>\" nach oben verschieben",
         "moveStatusDownWindowsText": "\"<TITLE>\" nach unten verschieben",
         "removeStatusWindowsText": "\"<TITLE>\" entfernen",

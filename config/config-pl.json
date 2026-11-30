@@ -4229,6 +4229,10 @@
     "breakNextTitleText": "Przerwy są włączone"
   },
   "toDoListViewInfo": {
+        "projectInvitationTitleText": "Masz zaproszenie do wspólnego projektu „<PROJECT>”",
+        "projectInvitationsHintText": "Ktoś udostępnił Ci projekt. Zaakceptuj, aby dodać go do swoich projektów i wspólnie pracować nad jego zadaniami, albo odrzuć zaproszenie.",
+        "acceptInvitationNamedText": "Zaakceptuj zaproszenie do „<PROJECT>”",
+        "declineInvitationNamedText": "Odrzuć zaproszenie do „<PROJECT>”",
         "moveStatusUpWindowsText": "Przenieś „<TITLE>” w górę",
         "moveStatusDownWindowsText": "Przenieś „<TITLE>” w dół",
         "removeStatusWindowsText": "Usuń „<TITLE>”",
