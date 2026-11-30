@@ -1045,6 +1045,8 @@
         "blockUrlsDuringMeetingsText": "Bloquear \"Sitios Super Distractores\" durante Reuniones",
         "allowOutOfOrderHabitsText": "Permitir hacer hábitos sin orden",
         "settingRequireIntentionText": "intención al posponer",
+        "checkBoxPauseHabitWhenScreenAsleepText": "Pausar el temporizador del hábito cuando la pantalla está en reposo",
+        "descriptionPauseHabitWhenScreenAsleep": "Activado por defecto. Si se desactiva, el tiempo que tu Mac está en reposo, bloqueado o con la tapa cerrada sigue contando para el hábito actual, por lo que un hábito puede terminar mientras estás ausente.",
         "descriptionSettingRequireIntention": "Si está activado, cuando intentes posponer, Focus Bear te pedirá que escribas tus planes sobre lo que harás mientras pospones tus hábitos. Debes introducir al menos 10 caracteres.",
         "accountabilityBuddiesText": "Compañeros de responsabilidad",
         "alertWarningBrowserPermissionsTitle": "Permisos de Navegador Requeridos",

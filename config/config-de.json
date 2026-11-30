@@ -1009,6 +1009,8 @@
     "blockUrlsDuringMeetingsText": "„Super ablenkende Websites\" während Meetings blockieren",
     "allowOutOfOrderHabitsText": "Gewohnheiten in beliebiger Reihenfolge erlauben",
     "settingRequireIntentionText": "Absicht beim Verschieben erforderlich machen",
+    "checkBoxPauseHabitWhenScreenAsleepText": "Den Gewohnheits-Timer pausieren, wenn der Bildschirm im Ruhezustand ist",
+    "descriptionPauseHabitWhenScreenAsleep": "Standardmäßig aktiviert. Wenn deaktiviert, zählt die Zeit, in der dein Mac im Ruhezustand, gesperrt oder zugeklappt ist, weiterhin zur aktuellen Gewohnheit – eine Gewohnheit kann also enden, während du weg bist.",
     "descriptionSettingRequireIntention": "Wenn diese Option aktiviert ist, fragt Focus Bear dich beim Verschieben nach deinen Plänen, was du während des Verschiebens deiner Gewohnheiten tun wirst. Du musst mindestens 10 Zeichen eingeben.",
     "accountabilityBuddiesText": "Accountability-Partner",
     "alertWarningBrowserPermissionsTitle": "Browser-Berechtigungen erforderlich",

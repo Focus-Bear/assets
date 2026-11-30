@@ -1009,6 +1009,8 @@
     "blockUrlsDuringMeetingsText": "Bloquer les « sites super distrayants » pendant les réunions",
     "allowOutOfOrderHabitsText": "Autoriser à faire les habitudes dans le désordre",
     "settingRequireIntentionText": "Exiger une intention lors du report",
+    "checkBoxPauseHabitWhenScreenAsleepText": "Mettre en pause le minuteur de l'habitude lorsque l'écran est en veille",
+    "descriptionPauseHabitWhenScreenAsleep": "Activé par défaut. Si désactivé, le temps pendant lequel votre Mac est en veille, verrouillé ou capot fermé compte toujours pour l'habitude en cours, de sorte qu'une habitude peut se terminer en votre absence.",
     "descriptionSettingRequireIntention": "Si cette option est activée, lorsque tu essaies de reporter, Focus Bear te demandera de saisir tes projets pour ce que tu feras pendant le report de tes habitudes. Tu dois saisir au moins 10 caractères.",
     "accountabilityBuddiesText": "Partenaires de responsabilisation",
     "alertWarningBrowserPermissionsTitle": "Autorisations du navigateur requises",

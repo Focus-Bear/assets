@@ -1033,6 +1033,8 @@
         "blockUrlsDuringMeetingsText": "Block \"Super Distracting Sites\" during Meetings",
         "allowOutOfOrderHabitsText": "Allow doing habits out of order",
         "settingRequireIntentionText": "Require intention when postponing",
+        "checkBoxPauseHabitWhenScreenAsleepText": "Pause the habit timer when the screen is asleep",
+        "descriptionPauseHabitWhenScreenAsleep": "On by default. When off, time while your Mac is asleep, locked, or the lid is shut still counts toward the current habit — so a habit can finish while you're away.",
         "descriptionSettingRequireIntention": "If this is set, when you try to postpone, Focus Bear will ask you to type in your plans for what you will do while postponing your habits. You must enter at least 10 characters.",
         "accountabilityBuddiesText": "Accountability buddies",
         "alertWarningBrowserPermissionsTitle": "Browser Permissions Required",
