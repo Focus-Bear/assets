@@ -8529,6 +8529,7 @@
     "categoryNeutral": "Neutralna",
     "categoryProductive": "Produktywna",
     "legend": "Strony rozpraszające trafiają na listę blokowanych. Strony produktywne są dodawane do stron, których używasz w pracy. Strony neutralne pozostają bez zmian.",
+    "legendNewList": "Strony rozpraszające trafiają na tę listę blokowanych. Strony produktywne są dodawane do jej listy dozwolonych. Strony neutralne pozostają bez zmian.",
     "firefoxNote": "Firefox nie zapisuje, jak długo jesteś na stronie, więc jego strony pokazują liczbę odwiedzin zamiast czasu.",
     "reasonBlocked": "Już zablokowana",
     "reasonAllowed": "Już jest stroną do pracy",

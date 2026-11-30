@@ -8529,6 +8529,7 @@
     "categoryNeutral": "Neutre",
     "categoryProductive": "Productif",
     "legend": "Les sites distrayants vont dans ta liste de blocage. Les sites productifs sont ajoutés aux sites web que tu utilises pour travailler. Les sites neutres restent tels quels.",
+    "legendNewList": "Les sites distrayants vont dans cette liste de blocage. Les sites productifs sont ajoutés à sa liste d'autorisation. Les sites neutres restent tels quels.",
     "firefoxNote": "Firefox n'enregistre pas le temps passé sur une page : ses sites affichent donc des visites au lieu d'une durée.",
     "reasonBlocked": "Déjà bloqué",
     "reasonAllowed": "Déjà un site de travail",

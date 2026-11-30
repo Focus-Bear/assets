@@ -8529,6 +8529,7 @@
     "categoryNeutral": "Neutral",
     "categoryProductive": "Produktiv",
     "legend": "Ablenkende Websites kommen auf deine Sperrliste. Produktive Websites werden zu den Websites hinzugefügt, die du für die Arbeit nutzt. Neutrale Websites bleiben, wie sie sind.",
+    "legendNewList": "Ablenkende Websites kommen auf diese Sperrliste. Produktive Websites werden zu ihrer Erlaubnisliste hinzugefügt. Neutrale Websites bleiben, wie sie sind.",
     "firefoxNote": "Firefox speichert nicht, wie lange du auf einer Seite bleibst, deshalb zeigen seine Websites Besuche statt Zeit.",
     "reasonBlocked": "Bereits blockiert",
     "reasonAllowed": "Bereits eine Arbeits-Website",
