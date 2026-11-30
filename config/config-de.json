@@ -5108,6 +5108,7 @@
     "joinMeetingButton": "Teilnehmen",
     "joinMeetingAccessibilityLabel": "%@ im Focus Bear Browser beitreten",
     "meetingInPersonAccessibility": "Vor Ort: %@",
+    "meetingInPersonAlsoOnlineAccessibility": "Vor Ort: %@, auch online",
     "meetingOnlineAccessibility": "Online-Meeting",
     "meetingOnlineWithPlaceAccessibility": "Online-Meeting, %@",
     "dismissRepeatingTitle": "Dies ist ein wiederkehrender Termin.",

@@ -5565,6 +5565,7 @@
         "joinMeetingButton": "Unirse",
         "joinMeetingAccessibilityLabel": "Unirse a %@ en el navegador de Focus Bear",
         "meetingInPersonAccessibility": "En persona en %@",
+        "meetingInPersonAlsoOnlineAccessibility": "En persona en %@, también en línea",
         "meetingOnlineAccessibility": "Reunión en línea",
         "meetingOnlineWithPlaceAccessibility": "Reunión en línea, %@",
         "dismissRepeatingTitle": "Este es un evento recurrente.",

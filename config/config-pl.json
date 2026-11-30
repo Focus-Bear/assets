@@ -5108,6 +5108,7 @@
     "joinMeetingButton": "Dołącz",
     "joinMeetingAccessibilityLabel": "Dołącz do %@ w przeglądarce Focus Bear",
     "meetingInPersonAccessibility": "Na miejscu: %@",
+    "meetingInPersonAlsoOnlineAccessibility": "Na miejscu: %@, także online",
     "meetingOnlineAccessibility": "Spotkanie online",
     "meetingOnlineWithPlaceAccessibility": "Spotkanie online, %@",
     "dismissRepeatingTitle": "To wydarzenie cykliczne.",
