@@ -1009,6 +1009,8 @@
     "blockUrlsDuringMeetingsText": "Blokuj „bardzo rozpraszające strony” podczas spotkań",
     "allowOutOfOrderHabitsText": "Zezwalaj na wykonywanie nawyków w dowolnej kolejności",
     "settingRequireIntentionText": "Wymagaj podania zamiaru przy odkładaniu",
+    "checkBoxPauseHabitWhenScreenAsleepText": "Wstrzymaj licznik nawyku, gdy ekran jest uśpiony",
+    "descriptionPauseHabitWhenScreenAsleep": "Włączone domyślnie. Po wyłączeniu czas, gdy Mac jest uśpiony, zablokowany lub z zamkniętą pokrywą, nadal liczy się do bieżącego nawyku — więc nawyk może się zakończyć podczas Twojej nieobecności.",
     "descriptionSettingRequireIntention": "Jeśli ta opcja jest włączona, przy próbie odłożenia Focus Bear poprosi cię o wpisanie planów dotyczących tego, co zrobisz w czasie odkładania nawyków. Musisz wpisać co najmniej 10 znaków.",
     "accountabilityBuddiesText": "Partnerzy odpowiedzialności",
     "alertWarningBrowserPermissionsTitle": "Wymagane uprawnienia przeglądarki",
