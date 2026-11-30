@@ -2805,7 +2805,7 @@
   },
   "popupAppointmentTimeVcInfo": {
     "title": "On dirait que tu as un rendez-vous qui va commencer : <EVENT_TITLE>. Tes habitudes sont mises en pause pour que tu puisses y assister.",
-    "titleHabitKeepsRunning": "On dirait que tu as un rendez-vous qui va commencer : <EVENT_TITLE>. Ton habitude continue jusqu'à ce que tu appuies sur « <CONFIRM_BUTTON> », puis tes habitudes sont mises en pause pour que tu puisses y assister.",
+    "titleHabitKeepsRunning": "On dirait que tu as un rendez-vous qui va commencer : <EVENT_TITLE>. Ton habitude continue jusqu'à ce que tu appuies sur « <CONFIRM_BUTTON> » ou juste avant le début du rendez-vous, puis tes habitudes sont mises en pause pour que tu puisses y assister.",
     "buttonBackToHabitsText": "Retour aux habitudes — je n'ai pas besoin d'y assister",
     "buttonThanksText": "Merci !",
     "subTitle": "Déverrouillage de ton Mac pour que tu puisses désactiver les rappels de rendez-vous Late No More. Tu as <TIMELEFT> pour les désactiver. Saisis un mot de passe pour continuer à l'utiliser jusqu'à la fin de ton rendez-vous à <TIME>"
