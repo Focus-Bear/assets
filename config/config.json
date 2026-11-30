@@ -8589,6 +8589,7 @@
     "categoryNeutral": "Neutral",
     "categoryProductive": "Productive",
     "legend": "Distracting sites go on your block list. Productive sites are added to the websites you use for work. Neutral sites are left as they are.",
+    "legendNewList": "Distracting sites go on this block list. Productive sites are added to its allowed list. Neutral sites are left as they are.",
     "firefoxNote": "Firefox doesn't record how long you stay on a page, so its sites show visits instead of time.",
     "reasonBlocked": "Already blocked",
     "reasonAllowed": "Already a work site",
