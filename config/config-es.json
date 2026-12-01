@@ -8552,6 +8552,8 @@
     "noBreakYet": "Aún sin descanso",
     "noBreakYetToday": "Aún no has descansado hoy",
     "currentStretch": "Tramo actual",
+    "onABreak": "En un descanso",
+    "onABreakSince": "En un descanso desde las %@",
     "stretchSince": "%@ · desde las %@",
     "lastBreak": "Último descanso",
     "breaksToday": "Descansos de hoy",

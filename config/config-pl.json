@@ -8536,6 +8536,8 @@
     "noBreakYet": "Jeszcze bez przerwy",
     "noBreakYetToday": "Dziś jeszcze bez przerwy",
     "currentStretch": "Bieżący odcinek pracy",
+    "onABreak": "Na przerwie",
+    "onABreakSince": "Na przerwie od %@",
     "stretchSince": "%@ · od %@",
     "lastBreak": "Ostatnia przerwa",
     "breaksToday": "Dzisiejsze przerwy",
