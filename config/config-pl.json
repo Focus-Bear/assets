@@ -3835,10 +3835,6 @@
     "focusSettingsText": "Ustawienia skupienia"
   },
   "focusStartVcInfo": {
-    "notePawfessorSetPassword": "Zatrzymanie sesji Pawfessor wymaga hasła. Ustaw je, aby korzystać z trybu Pawfessor.",
-    "notePawfessorRemoteStop": "Twoja sesja skupienia została zatrzymana na innym urządzeniu. Zatrzymanie tej sesji Pawfessor wymaga hasła na tym komputerze.",
-    "buttonPawfessorEnterPassword": "Wpisz hasło",
-    "buttonPawfessorKeepFocusing": "Skupiaj się dalej",
     "linkHistoryTop": "Historia skupienia",
     "linkHistoryBottom": "Twoje przygody ze skupieniem",
     "blockingNoticeTitle": "Wybierz, co blokować",
@@ -5686,6 +5682,8 @@
       "eventScopeTitle": "To jest wydarzenie cykliczne",
       "habitSkipAhead": "Pomiń",
       "habitUnskipAhead": "Cofnij pominięcie",
+      "habitMoreActions": "Więcej",
+      "habitMoreActionsHelp": "Więcej działań dla tego nawyku",
       "habitPlayerDoneHelp": "Zakończ teraz ten nawyk",
       "habitPlayerSkipHelp": "Pomiń ten nawyk na dziś",
       "habitPlayerChangeVideo": "Zmień wideo",

@@ -3835,10 +3835,6 @@
     "focusSettingsText": "Paramètres de focus"
   },
   "focusStartVcInfo": {
-    "notePawfessorSetPassword": "Arrêter une session Pawfessor demande un mot de passe. Définis-en un pour utiliser Pawfessor.",
-    "notePawfessorRemoteStop": "Ta session de concentration a été arrêtée sur un autre appareil. Arrêter cette session Pawfessor demande le mot de passe sur cet ordinateur.",
-    "buttonPawfessorEnterPassword": "Saisir le mot de passe",
-    "buttonPawfessorKeepFocusing": "Rester concentré",
     "linkHistoryTop": "Historique de concentration",
     "linkHistoryBottom": "Tes aventures de concentration",
     "blockingNoticeTitle": "Choisis ce qu'il faut bloquer",
@@ -5686,6 +5682,8 @@
       "eventScopeTitle": "C’est un événement récurrent",
       "habitSkipAhead": "Passer",
       "habitUnskipAhead": "Ne plus passer",
+      "habitMoreActions": "Plus",
+      "habitMoreActionsHelp": "Plus d’actions pour cette habitude",
       "habitPlayerDoneHelp": "Terminer cette habitude maintenant",
       "habitPlayerSkipHelp": "Passer cette habitude aujourd'hui",
       "habitPlayerChangeVideo": "Changer de vidéo",

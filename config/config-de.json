@@ -3835,10 +3835,6 @@
     "focusSettingsText": "Fokus-Einstellungen"
   },
   "focusStartVcInfo": {
-    "notePawfessorSetPassword": "Um eine Pawfessor-Sitzung zu beenden, ist ein Passwort nötig. Lege eines fest, um Pawfessor zu nutzen.",
-    "notePawfessorRemoteStop": "Deine Fokus-Sitzung wurde auf einem anderen Gerät beendet. Um diese Pawfessor-Sitzung zu beenden, ist das Passwort auf diesem Computer nötig.",
-    "buttonPawfessorEnterPassword": "Passwort eingeben",
-    "buttonPawfessorKeepFocusing": "Weiter fokussieren",
     "linkHistoryTop": "Fokus-Verlauf",
     "linkHistoryBottom": "Deine Fokus-Abenteuer",
     "blockingNoticeTitle": "Wähle aus, was blockiert wird",
@@ -5686,6 +5682,8 @@
       "eventScopeTitle": "Das ist ein wiederkehrender Termin",
       "habitSkipAhead": "Überspringen",
       "habitUnskipAhead": "Nicht überspringen",
+      "habitMoreActions": "Mehr",
+      "habitMoreActionsHelp": "Weitere Aktionen für diese Gewohnheit",
       "habitPlayerDoneHelp": "Diese Gewohnheit jetzt abschließen",
       "habitPlayerSkipHelp": "Diese Gewohnheit heute überspringen",
       "habitPlayerChangeVideo": "Video wechseln",
