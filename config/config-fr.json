@@ -5447,6 +5447,7 @@
     "habitFieldShowSavedSites": "Afficher la fenêtre de loisirs sans culpabilité",
     "habitTabLogData": "Enregistrer des données",
     "habitFieldLogQuantity": "Me demander d’enregistrer des données après cette habitude",
+    "habitLogQuantityDefaultQuestion": "Enregistrer la quantité pour %@",
     "habitFieldQuestion": "Question",
     "habitFieldMin": "Min",
     "habitFieldMax": "Max",

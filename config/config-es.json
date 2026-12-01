@@ -5906,6 +5906,7 @@
         "habitFieldShowSavedSites": "Mostrar la ventana de ocio sin culpa",
         "habitTabLogData": "Registrar datos",
         "habitFieldLogQuantity": "Pedirme que registre datos al terminar este hábito",
+        "habitLogQuantityDefaultQuestion": "Registrar cantidad de %@",
         "habitFieldQuestion": "Pregunta",
         "habitFieldMin": "Mín",
         "habitFieldMax": "Máx",

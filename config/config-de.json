@@ -5445,6 +5445,7 @@
     "habitFieldShowSavedSites": "Pop-up für schuldfreie Pausen anzeigen",
     "habitTabLogData": "Daten erfassen",
     "habitFieldLogQuantity": "Mich nach dieser Gewohnheit um Daten bitten",
+    "habitLogQuantityDefaultQuestion": "Menge erfassen für %@",
     "habitFieldQuestion": "Frage",
     "habitFieldMin": "Min.",
     "habitFieldMax": "Max.",
