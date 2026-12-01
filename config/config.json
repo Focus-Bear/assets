@@ -230,7 +230,11 @@
         "previous": "Previous screenshot (←)",
         "next": "Next screenshot (→)",
         "attach": "Attach",
-        "cancel": "Cancel"
+        "cancel": "Cancel",
+        "titleFromApp": "Choose from <APP>",
+        "chooseFromApp": "Choose from <APP>",
+        "loadingFromApp": "Reading your <APP> screenshots…",
+        "emptyFromApp": "No screenshots in <APP> yet."
     },
     "talkingClockSettingsInfo":{
         "title": "Talking Clock",
