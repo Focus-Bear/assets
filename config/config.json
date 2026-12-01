@@ -4241,10 +4241,6 @@
         "focusSettingsText": "Focus Settings"
     },
     "focusStartVcInfo":{
-        "notePawfessorSetPassword": "Stopping a Pawfessor session needs a password. Set one to use Pawfessor.",
-        "notePawfessorRemoteStop": "Your focus session was stopped on another device. Stopping this Pawfessor session needs the password on this computer.",
-        "buttonPawfessorEnterPassword": "Enter password",
-        "buttonPawfessorKeepFocusing": "Keep focusing",
         "linkHistoryTop": "Focus History",
         "linkHistoryBottom": "Your Focus Adventures",
         "blockingNoticeTitle": "Choose what to block",
