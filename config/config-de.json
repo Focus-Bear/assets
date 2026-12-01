@@ -5674,6 +5674,7 @@
     "routineCutoffHint": "Optionale Abendgewohnheiten enden zu dieser Zeit; Pflichtgewohnheiten behalten ihre eigenen Grenzzeiten.",
     "routineCutoffInvalid": "Wähle eine Grenzzeit zwischen dem Start der Abendroutine und dem Start der nächsten Morgenroutine.",
     "tasksShortcutDurationWords": "30m, 2h oder 1h30m — Dauer in Worten angeben",
+    "openLinkTaskTitle": "<DOMAIN> öffnen",
     "tasksShortcutMinutes": "*15 — Dauer auf 15 Minuten setzen",
     "tasksShortcutPriority": "!1 bis !5 — Wichtigkeit festlegen (!5 ist am wichtigsten)",
     "tasksShortcutsDismiss": "Nicht mehr anzeigen",

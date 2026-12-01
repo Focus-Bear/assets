@@ -5610,6 +5610,7 @@
         "tasksShortcutPriority": "!1 a !5 — fija la importancia (!5 es lo más importante)",
         "tasksShortcutMinutes": "*15 — fija la duración en 15 minutos",
         "tasksShortcutDurationWords": "30m, 2h o 1h30m — indica la duración en palabras",
+        "openLinkTaskTitle": "Abrir <DOMAIN>",
         "sameHeightBlocks": "Mostrar todos los eventos con la misma altura, sin importar su duración",
         "stretchedBlocksTip": "¿Se ve estirado? Si lo prefieres, puedes hacer que todos los eventos tengan la misma altura. (Haz clic en el ⚙️)",
         "stretchedBlocksTipDismiss": "Descartar",

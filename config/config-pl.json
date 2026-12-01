@@ -5674,6 +5674,7 @@
     "routineCutoffHint": "Opcjonalne wieczorne nawyki kończą się o tej godzinie; obowiązkowe zachowują własne godziny graniczne.",
     "routineCutoffInvalid": "Wybierz godzinę graniczną między początkiem wieczornej rutyny a początkiem następnej porannej rutyny.",
     "tasksShortcutDurationWords": "30m, 2h lub 1h30m — podaj czas trwania słownie",
+    "openLinkTaskTitle": "Otwórz <DOMAIN>",
     "tasksShortcutProject": "#projekt — przypisz zadanie do projektu",
     "tasksShortcutsDismiss": "Nie pokazuj ponownie",
     "tasksShortcutsTitle": "Skróty, które możesz wpisać w nazwie",
