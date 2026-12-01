@@ -8542,6 +8542,8 @@
     "noBreakYet": "No break yet",
     "noBreakYetToday": "No break yet today",
     "currentStretch": "Current stretch",
+    "onABreak": "On a break",
+    "onABreakSince": "On a break since %@",
     "stretchSince": "%@ · since %@",
     "lastBreak": "Last break",
     "breaksToday": "Today's breaks",
