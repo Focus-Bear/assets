@@ -5955,6 +5955,7 @@
         "habitFieldShowSavedSites": "Show the guilt-free play popup",
         "habitTabLogData": "Log Data",
         "habitFieldLogQuantity": "Ask me to log data after this habit",
+        "habitLogQuantityDefaultQuestion": "Log quantity for %@",
         "habitFieldQuestion": "Question",
         "habitFieldMin": "Min",
         "habitFieldMax": "Max",

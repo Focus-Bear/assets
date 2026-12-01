@@ -5508,6 +5508,7 @@
     "habitFieldShowSavedSites": "Pokaż okienko rozrywki bez wyrzutów sumienia",
     "habitTabLogData": "Zapis danych",
     "habitFieldLogQuantity": "Poproś mnie o zapisanie danych po tym nawyku",
+    "habitLogQuantityDefaultQuestion": "Zapisz ilość dla %@",
     "habitFieldQuestion": "Pytanie",
     "habitFieldMin": "Min",
     "habitFieldMax": "Maks",
