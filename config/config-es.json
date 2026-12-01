@@ -745,6 +745,7 @@
             "buttonQuitText": "Apagar Focus Bear"
         },
         "quitPopupInfo": {
+            "superStrictNeedPasswordText": "Hay un horario de bloqueo Super Estricto en curso y no tienes contraseña configurada. Necesitarás establecer una contraseña para pausar el bloqueo.",
             "cancelButton": "Mejor no",
             "reasonSubtitle": "Lamentamos oír eso. ¿Qué ha ido mal?",
             "reasonFeedbackPrompt": "Cuéntanos qué ha pasado para que podamos solucionarlo (opcional):",
@@ -3949,7 +3950,8 @@
     },
     "settingsMeetingDetactionVcInfo": {
         "descriptionSuggestMeetingsFocusMode": "Al iniciar una videollamada, Focus Bear puede avisarte que inicies el modo de enfoque Reunión para ayudarte a mantener la concentración durante la reunión",
-        "descriptionBlockUrlsDuringMeetings": "Evita momentos incómodos de compartir pantalla. Desactiva esta opción si no quieres que se produzcan bloqueos durante las reuniones."
+        "descriptionBlockUrlsDuringMeetings": "Evita momentos incómodos de compartir pantalla. Desactiva esta opción si no quieres que se produzcan bloqueos durante las reuniones.",
+        "callBlockingNotice": "Mientras estás en una llamada, Focus Bear no bloquea nada a menos que esta opción esté activada (los horarios de bloqueo super estrictos, las sesiones de clase y los controles del colegio o de los padres siguen aplicándose)."
     },
     "tooltips": {
         "accessibility_FocusMusicPrompt": "Activa esto para reproducir música de enfoque automáticamente cada vez que inicies una sesión de enfoque.",
@@ -4249,6 +4251,10 @@
         "focusSettingsText": "Configuración de enfoque"
     },
     "focusStartVcInfo":{
+        "notePawfessorSetPassword": "Para detener una sesión Pawfessor se necesita una contraseña. Establece una para usar Pawfessor.",
+        "notePawfessorRemoteStop": "Tu sesión de enfoque se detuvo en otro dispositivo. Para detener esta sesión Pawfessor se necesita la contraseña en este ordenador.",
+        "buttonPawfessorEnterPassword": "Introducir contraseña",
+        "buttonPawfessorKeepFocusing": "Seguir enfocado",
         "linkHistoryTop": "Historial de enfoque",
         "linkHistoryBottom": "Tus aventuras de enfoque",
         "blockingNoticeTitle": "Elige qué bloquear",
@@ -4715,6 +4721,23 @@
         "breakSetupTurnOnButtonText": "Activar descansos"
     },
     "toDoListViewInfo":{
+        "projectInvitationTitleText": "Te han invitado a unirte al proyecto compartido “<PROJECT>”",
+        "projectInvitationsHintText": "Alguien compartió un proyecto contigo. Acepta para añadirlo a tus proyectos y trabajar juntos en sus tareas, o rechaza para descartar la invitación.",
+        "acceptInvitationNamedText": "Aceptar la invitación a “<PROJECT>”",
+        "declineInvitationNamedText": "Rechazar la invitación a “<PROJECT>”",
+        "projectInvitationFromTitleText": "<INVITER> te invitó a unirte al proyecto compartido “<PROJECT>”",
+        "projectInvitationFromAsAdminTitleText": "<INVITER> te invitó a unirte al proyecto compartido “<PROJECT>” con el rol de administrador",
+        "projectInvitationAsAdminTitleText": "Te han invitado a unirte al proyecto compartido “<PROJECT>” con el rol de administrador",
+        "acceptInvitationFromText": "Aceptar la invitación a “<PROJECT>” de <INVITER>",
+        "declineInvitationFromText": "Rechazar la invitación a “<PROJECT>” de <INVITER>",
+        "invitedJustNowText": "Invitación enviada ahora mismo",
+        "invitedMinuteAgoText": "Invitación enviada hace 1 minuto",
+        "invitedMinutesAgoText": "Invitación enviada hace <COUNT> minutos",
+        "invitedHourAgoText": "Invitación enviada hace 1 hora",
+        "invitedHoursAgoText": "Invitación enviada hace <COUNT> horas",
+        "invitedYesterdayText": "Invitación enviada ayer",
+        "invitedDaysAgoText": "Invitación enviada hace <COUNT> días",
+        "invitedOnDateText": "Invitación enviada el <DATE>",
         "moveStatusUpWindowsText": "Subir \"<TITLE>\"",
         "viewTimelineText": "Cronología",
         "timelineIntroductionText": "Cuándo empieza el trabajo de cada proyecto, cuándo debería estar terminado y cuánto margen queda antes de su fecha límite.",
@@ -5522,8 +5545,32 @@
     "dismissHabitSetup": "Ocultar esta sugerencia",
     "calendarConnectFirst": "Conectar un calendario",
     "calendarConnectAnother": "Conectar otro calendario",
+    "calendarConnectChooseBody": "Elige tu calendario. Tu navegador abrirá su página de inicio de sesión y no tendrás que volver a iniciar sesión en Focus Bear.",
+    "calendarConnectGoogle": "Google Calendar",
+    "calendarConnectMicrosoft": "Outlook / Microsoft 365",
+    "calendarConnectGoogleName": "Google",
+    "calendarConnectMicrosoftName": "Microsoft",
+    "calendarConnectDashboardLink": "Conectar desde el panel",
+    "calendarConnectOpening": "Abriendo la página de inicio de sesión de %@…",
+    "calendarConnectWaitingTitle": "Termina en tu navegador",
+    "calendarConnectWaitingBody": "Permite que Focus Bear vea tu calendario de %@ en la pestaña del navegador que se acaba de abrir. Esta ventana se actualizará sola cuando termines.",
+    "calendarConnectOpenAgain": "Volver a abrir la página de inicio de sesión",
+    "calendarConnectFinishing": "Conectando tu calendario de %@…",
+    "calendarConnectConnectedTitle": "Calendario conectado",
+    "calendarConnectConnectedBody": "%@ está conectado. Sus reuniones ya aparecen en tu Plan del día.",
+    "calendarConnectConnectedBodyProvider": "Tu calendario de %@ está conectado. Sus reuniones ya aparecen en tu Plan del día.",
+    "calendarConnectFailedTitle": "Calendario no conectado",
+    "calendarConnectCancelledBody": "No se permitió el acceso en el navegador, así que no se conectó nada.",
+    "calendarConnectExpiredBody": "Ese enlace de inicio de sesión ha caducado. Inténtalo de nuevo.",
+    "calendarConnectTimedOutBody": "No apareció ningún calendario nuevo. Si terminaste en el navegador, revisa tu Plan del día en un minuto; si no, inténtalo de nuevo.",
+    "calendarConnectOfflineBody": "No tienes conexión. Conéctate a internet e inténtalo de nuevo.",
+    "calendarConnectFailedBody": "Algo salió mal al conectar tu calendario. Inténtalo de nuevo.",
+    "calendarConnectTryAgain": "Intentar de nuevo",
+    "calendarConnectCancel": "Cancelar",
+    "calendarConnectClose": "Cerrar",
+    "calendarConnectDone": "Listo",
     "settingsCalendarsTitle": "Calendarios",
-    "settingsCalendarsBody": "Conecta calendarios de Google o Microsoft en el panel de Focus Bear. Sus reuniones aparecen en tu Plan del día.",
+    "settingsCalendarsBody": "Conecta calendarios de Google o Microsoft. Sus reuniones aparecen en tu Plan del día.",
     "setUpHabits": "Configura tus hábitos",
     "setUpHabitsMessage": "Prepárate antes de empezar a trabajar con una rutina matutina",
       "unnamedHabit": "Hábito sin nombre",
@@ -6092,7 +6139,8 @@
       "routineStartBlockedFocusSession": "Primero detén la sesión de enfoque y luego empieza la rutina.",
       "routineStartBlockedMeeting": "Estás en una reunión. La rutina puede empezar cuando termine.",
       "routineStartBlockedOutsideTime": "Esta rutina solo puede empezar en su propia parte del día.",
-      "routineStartNow": "Empezar rutina ahora"
+      "routineStartNow": "Empezar rutina ahora",
+      "eventSeriesDateHintWindows": "Un evento que se repite conserva sus fechas. Cambiar la hora cambia todas las repeticiones."
     },
     "timeTrackerViewInfo":{
       "ttStatusNotInstalledWindows": "No instalado",
@@ -6658,8 +6706,8 @@
         "toolUnlocksListAnd": "y",
         "toolUnlocksRowHint": "Muestra cómo desbloquearlas",
         "toolUnlocksNextCreateAccount": "Crea una cuenta",
-        "toolUnlocksExplainCreateAccount": "Crea una cuenta y luego conecta tu calendario en el panel de Focus Bear para desbloquear las herramientas de conciencia del tiempo: <TOOLS>.",
-        "toolUnlocksCalendarNeedsAccount": "Los calendarios se conectan en el panel de Focus Bear, que requiere una cuenta. Crea una primero y luego conecta tu calendario."
+        "toolUnlocksExplainCreateAccount": "Crea una cuenta y luego conecta tu calendario para desbloquear las herramientas de conciencia del tiempo: <TOOLS>.",
+        "toolUnlocksCalendarNeedsAccount": "Para conectar un calendario necesitas una cuenta de Focus Bear. Crea una primero y luego conecta tu calendario."
     },
     "browsersTabAuditVcInfo":{
         "title": "Auditoría de pestañas",
@@ -7798,7 +7846,11 @@
         "habitPlayerTimeLeft": "Quedan <TIME>",
         "addressCalculationCopy": "Copiar resultado",
         "tabStateInCall": "En una llamada: usando tu cámara o micrófono",
-        "importChromeNoProfilesPc": "No se encontraron marcadores de Chrome en este PC."
+        "importChromeNoProfilesPc": "No se encontraron marcadores de Chrome en este PC.",
+        "engineFailed": "El navegador no pudo iniciarse. Ciérralo y vuelve a abrirlo; si no funciona, reinicia Focus Bear.",
+        "localFileBlocked": "Aquí no se pueden abrir archivos de este PC mientras Focus Bear se ejecuta como administrador.",
+        "externalAppBlocked": "Aquí no se pueden abrir enlaces a otras aplicaciones mientras Focus Bear se ejecuta como administrador.",
+        "printBlocked": "Aquí no se puede imprimir mientras Focus Bear se ejecuta como administrador."
     },
     "notesLiveTranscriptInfo": {
         "liveTranscriptTitle": "Transcripción en directo",
@@ -8602,7 +8654,7 @@
     "offerPrefilled": "De tu historial: {0} sitios marcados abajo y {1} añadidos a tus sitios de trabajo. Desmarca los que no quieras bloquear antes de continuar.",
     "offerPrefilledNoWorkSites": "De tu historial: {0} sitios marcados abajo. Desmarca los que no quieras bloquear antes de continuar.",
     "legendPrefill": "Los sitios de distracción aparecen marcados en tu lista de bloqueo en la página siguiente, donde decides al final. Los productivos se añaden a los sitios web que usas para trabajar. Los neutrales se quedan como están.",
-    "privacySavedPrefill": "Solo se usan los sitios que marques como distracción o productivos: los de distracción aparecen marcados en tu lista de bloqueo para que lo confirmes, y los productivos se añaden a tus sitios de trabajo. No se guarda nada más.",
+    "privacySavedPrefill": "Solo se usan los sitios que marques como distracción o productivos: los de distracción aparecen marcados en tu lista de bloqueo para que lo confirmes, y los productivos se añaden a tus sitios de trabajo. Esos sitios se guardan en tu cuenta de Focus Bear con el resto de tu lista de bloqueo y tus sitios de trabajo. No se guarda nada más.",
     "offerBody": "Importa el historial de tu navegador para ver los sitios en los que pasas más tiempo y luego elige cuáles bloquear.",
     "offerButton": "Importar mi historial",
     "offerDone": "De tu historial: {0} sitios añadidos a tu lista de bloqueo y {1} a tus sitios de trabajo.",

@@ -745,6 +745,7 @@
             "buttonQuitText": "Turn Focus Bear off"
         },
         "quitPopupInfo": {
+            "superStrictNeedPasswordText": "A super strict blocking schedule is running and no password is set. You will need to set a password to pause blocking.",
             "reportBugButton": "🐞 Report a bug",
             "pauseTitle": "What features do you want to turn off?",
             "pauseForLabel": "Pause for",
@@ -3939,7 +3940,8 @@
     },
     "settingsMeetingDetactionVcInfo": {
         "descriptionSuggestMeetingsFocusMode": "When you start a video call, Focus Bear can prompt you to start the Meeting focus mode to help you stay focused during the meeting",
-        "descriptionBlockUrlsDuringMeetings": "Avoid awkward screensharing moments. Turn this setting off if you don’t want blocking to happen while you’re in meetings."
+        "descriptionBlockUrlsDuringMeetings": "Avoid awkward screensharing moments. Turn this setting off if you don’t want blocking to happen while you’re in meetings.",
+        "callBlockingNotice": "While you’re on a call, Focus Bear doesn’t block anything unless this is on (super strict schedules, class sessions and school or parent controls still apply)."
     },
     "tooltips": {
         "strictness_Password_ShortenHabits": "Enable this to require your password when shortening a habit from the Day Plan, so the choice stays intentional.",
@@ -4239,6 +4241,10 @@
         "focusSettingsText": "Focus Settings"
     },
     "focusStartVcInfo":{
+        "notePawfessorSetPassword": "Stopping a Pawfessor session needs a password. Set one to use Pawfessor.",
+        "notePawfessorRemoteStop": "Your focus session was stopped on another device. Stopping this Pawfessor session needs the password on this computer.",
+        "buttonPawfessorEnterPassword": "Enter password",
+        "buttonPawfessorKeepFocusing": "Keep focusing",
         "linkHistoryTop": "Focus History",
         "linkHistoryBottom": "Your Focus Adventures",
         "blockingNoticeTitle": "Choose what to block",
@@ -4705,6 +4711,23 @@
         "breakSetupTurnOnButtonText": "Turn on breaks"
     },
     "toDoListViewInfo":{
+        "projectInvitationTitleText": "You've been invited to join the shared project “<PROJECT>”",
+        "projectInvitationsHintText": "Someone shared a project with you. Accept to add it to your projects and work on its tasks together, or decline to dismiss the invitation.",
+        "acceptInvitationNamedText": "Accept the invitation to “<PROJECT>”",
+        "declineInvitationNamedText": "Decline the invitation to “<PROJECT>”",
+        "projectInvitationFromTitleText": "<INVITER> invited you to join the shared project “<PROJECT>”",
+        "projectInvitationFromAsAdminTitleText": "<INVITER> invited you to join the shared project “<PROJECT>” as an admin",
+        "projectInvitationAsAdminTitleText": "You've been invited to join the shared project “<PROJECT>” as an admin",
+        "acceptInvitationFromText": "Accept the invitation to “<PROJECT>” from <INVITER>",
+        "declineInvitationFromText": "Decline the invitation to “<PROJECT>” from <INVITER>",
+        "invitedJustNowText": "Invited just now",
+        "invitedMinuteAgoText": "Invited 1 minute ago",
+        "invitedMinutesAgoText": "Invited <COUNT> minutes ago",
+        "invitedHourAgoText": "Invited 1 hour ago",
+        "invitedHoursAgoText": "Invited <COUNT> hours ago",
+        "invitedYesterdayText": "Invited yesterday",
+        "invitedDaysAgoText": "Invited <COUNT> days ago",
+        "invitedOnDateText": "Invited on <DATE>",
         "moveStatusUpWindowsText": "Move \"<TITLE>\" up",
         "viewTimelineText": "Timeline",
         "timelineIntroductionText": "When each project's work starts, when it should be done, and how much buffer is left before it's due.",
@@ -5512,8 +5535,32 @@
     "dismissHabitSetup": "Hide this suggestion",
     "calendarConnectFirst": "Connect a calendar",
     "calendarConnectAnother": "Connect another calendar",
+    "calendarConnectChooseBody": "Choose your calendar. Your browser opens its sign-in page, and you won't need to sign in to Focus Bear again.",
+    "calendarConnectGoogle": "Google Calendar",
+    "calendarConnectMicrosoft": "Outlook / Microsoft 365",
+    "calendarConnectGoogleName": "Google",
+    "calendarConnectMicrosoftName": "Microsoft",
+    "calendarConnectDashboardLink": "Connect on the dashboard instead",
+    "calendarConnectOpening": "Opening the %@ sign-in page…",
+    "calendarConnectWaitingTitle": "Finish in your browser",
+    "calendarConnectWaitingBody": "Allow Focus Bear to see your %@ calendar in the browser tab that just opened. This window updates by itself when you're done.",
+    "calendarConnectOpenAgain": "Open the sign-in page again",
+    "calendarConnectFinishing": "Connecting your %@ calendar…",
+    "calendarConnectConnectedTitle": "Calendar connected",
+    "calendarConnectConnectedBody": "%@ is connected. Its meetings now show in your Day Plan.",
+    "calendarConnectConnectedBodyProvider": "Your %@ calendar is connected. Its meetings now show in your Day Plan.",
+    "calendarConnectFailedTitle": "Calendar not connected",
+    "calendarConnectCancelledBody": "Access wasn't allowed in the browser, so nothing was connected.",
+    "calendarConnectExpiredBody": "That sign-in link has expired. Please try again.",
+    "calendarConnectTimedOutBody": "No new calendar showed up. If you finished in the browser, check your Day Plan in a minute; otherwise, try again.",
+    "calendarConnectOfflineBody": "You're offline. Connect to the internet and try again.",
+    "calendarConnectFailedBody": "Something went wrong connecting your calendar. Please try again.",
+    "calendarConnectTryAgain": "Try again",
+    "calendarConnectCancel": "Cancel",
+    "calendarConnectClose": "Close",
+    "calendarConnectDone": "Done",
     "settingsCalendarsTitle": "Calendars",
-    "settingsCalendarsBody": "Connect Google or Microsoft calendars on the Focus Bear dashboard. Their meetings show in your Day Plan.",
+    "settingsCalendarsBody": "Connect Google or Microsoft calendars. Their meetings show in your Day Plan.",
     "setUpHabits": "Set up habits",
     "setUpHabitsMessage": "Warm up before you start work with a morning routine",
       "unnamedHabit": "Unnamed habit",
@@ -6082,7 +6129,8 @@
       "routineStartBlockedFocusSession": "Stop the focus session first, then start the routine.",
       "routineStartBlockedMeeting": "You're in a meeting. The routine can start once it's over.",
       "routineStartBlockedOutsideTime": "This routine can only start in its own part of the day.",
-      "routineStartNow": "Start routine now"
+      "routineStartNow": "Start routine now",
+      "eventSeriesDateHintWindows": "A repeating event keeps its dates. Changing the time changes every occurrence."
     },
     "timeTrackerViewInfo":{
       "ttStatusNotInstalledWindows": "Not installed",
@@ -6648,8 +6696,8 @@
         "toolUnlocksListAnd": "and",
         "toolUnlocksRowHint": "Shows how to unlock them",
         "toolUnlocksNextCreateAccount": "Create an account",
-        "toolUnlocksExplainCreateAccount": "Create an account, then connect your calendar on the Focus Bear dashboard to unlock the time awareness tools: <TOOLS>.",
-        "toolUnlocksCalendarNeedsAccount": "Calendars are connected on the Focus Bear dashboard, which needs an account. Create one first, then connect your calendar."
+        "toolUnlocksExplainCreateAccount": "Create an account, then connect your calendar to unlock the time awareness tools: <TOOLS>.",
+        "toolUnlocksCalendarNeedsAccount": "Connecting a calendar needs a Focus Bear account. Create one first, then connect your calendar."
     },
     "browsersTabAuditVcInfo":{
         "title": "Tab Audit",
@@ -7788,7 +7836,11 @@
         "habitPlayerTimeLeft": "<TIME> left",
         "addressCalculationCopy": "Copy result",
         "tabStateInCall": "In a call: using your camera or microphone",
-        "importChromeNoProfilesPc": "Couldn't find any Chrome bookmarks on this PC."
+        "importChromeNoProfilesPc": "Couldn't find any Chrome bookmarks on this PC.",
+        "engineFailed": "The browser couldn't start. Close it and open it again; if that doesn't help, restart Focus Bear.",
+        "localFileBlocked": "Opening files from this PC isn't available here while Focus Bear runs as administrator.",
+        "externalAppBlocked": "Links that open another app aren't available here while Focus Bear runs as administrator.",
+        "printBlocked": "Printing isn't available here while Focus Bear runs as administrator."
     },
     "notesLiveTranscriptInfo": {
         "liveTranscriptTitle": "Live transcript",
@@ -8592,7 +8644,7 @@
     "offerPrefilled": "From your history: {0} sites are ticked below and {1} added to your work sites. Untick any you don't want blocked before you proceed.",
     "offerPrefilledNoWorkSites": "From your history: {0} sites are ticked below. Untick any you don't want blocked before you proceed.",
     "legendPrefill": "Distracting sites are ticked on your block list on the next page, where you make the final choice. Productive sites are added to the websites you use for work. Neutral sites are left as they are.",
-    "privacySavedPrefill": "Only the sites you mark as distracting or productive are used: distracting ones are ticked on your block list for you to confirm, and productive ones are added to your work sites. Nothing else is kept.",
+    "privacySavedPrefill": "Only the sites you mark as distracting or productive are used: distracting ones are ticked on your block list for you to confirm, and productive ones are added to your work sites. Those sites are saved to your Focus Bear account with the rest of your block list and work sites. Nothing else is kept.",
     "offerBody": "Import your browser history to find the sites you spend the most time on, then choose which ones to block.",
     "offerButton": "Import my browser history",
     "offerDone": "From your history: {0} sites added to your block list and {1} to your work sites.",
