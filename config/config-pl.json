@@ -8145,6 +8145,8 @@
     "feedbackWaitingToSpeakText": "Czekam, aż zaczniesz mówić",
     "feedbackWordsPerMinuteShortText": "<NUMBER> sł./min",
     "feedbackDeveloperOptionsText": "Opcje deweloperskie",
+    "feedbackMicrophoneSilentText": "Nie słychać Twojego mikrofonu",
+    "feedbackMicrophoneSilentNoteText": "Twój mikrofon wysyła do Focus Bear tylko ciszę, więc nie może on śledzić, jak mówisz. Może to powodować rozmowa w przeglądarce Focus Bear przy wbudowanym mikrofonie; zestaw słuchawkowy lub mikrofon USB tego unika.",
     "postureShowCameraText": "Pokaż kamerę",
     "postureHideCameraText": "Ukryj kamerę",
     "postureCameraTitle": "Kamera postawy",
