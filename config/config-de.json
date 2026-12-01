@@ -6746,7 +6746,10 @@
     "inputFocus": "Fokus:",
     "inputIntention": "Absicht:",
     "inputTask": "Aufgabe:",
-    "buttonBadAiToolTip": "Fehlerhafte KI-Entscheidung melden"
+    "buttonBadAiToolTip": "Fehlerhafte KI-Entscheidung melden",
+    "buttonExportDisagreements": "KI-Entscheidungen exportieren, denen ich widersprochen habe",
+    "exportDisagreementsSaved": "{count} Entscheidungen in {path} gespeichert",
+    "exportDisagreementsFailed": "Der Export konnte nicht geschrieben werden"
   },
   "keyboardShortcutsSettingsVcInfo": {
     "keyboardShortcutsSettingTitle": "Tastaturkürzel",
