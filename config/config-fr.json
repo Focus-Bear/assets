@@ -6746,7 +6746,10 @@
     "inputFocus": "Concentration :",
     "inputIntention": "Intention :",
     "inputTask": "Tâche :",
-    "buttonBadAiToolTip": "Signaler une mauvaise décision de l'IA"
+    "buttonBadAiToolTip": "Signaler une mauvaise décision de l'IA",
+    "buttonExportDisagreements": "Exporter les décisions de l'IA que j'ai contestées",
+    "exportDisagreementsSaved": "{count} décisions enregistrées dans {path}",
+    "exportDisagreementsFailed": "Impossible d'écrire l'export"
   },
   "keyboardShortcutsSettingsVcInfo": {
     "keyboardShortcutsSettingTitle": "Raccourcis clavier",

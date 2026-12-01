@@ -7237,7 +7237,10 @@
         "inputFocus": "Focus:",
         "inputIntention": "Intention:",
         "inputTask": "Task:",
-        "buttonBadAiToolTip": "Report bad AI decision"
+        "buttonBadAiToolTip": "Report bad AI decision",
+        "buttonExportDisagreements": "Export AI decisions I disagreed with",
+        "exportDisagreementsSaved": "Saved {count} decisions to {path}",
+        "exportDisagreementsFailed": "Couldn't write the export"
     },
     "keyboardShortcutsSettingsVcInfo": {
         "keyboardShortcutsSettingTitle": "Keyboard Shortcuts",

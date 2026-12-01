@@ -7247,7 +7247,10 @@
         "inputFocus": "Enfoque:",
         "inputIntention": "Intención:",
         "inputTask": "Tarea:",
-        "buttonBadAiToolTip": "Reportar una mala decisión de la IA"
+        "buttonBadAiToolTip": "Reportar una mala decisión de la IA",
+        "buttonExportDisagreements": "Exportar las decisiones de la IA con las que no estuve de acuerdo",
+        "exportDisagreementsSaved": "Se guardaron {count} decisiones en {path}",
+        "exportDisagreementsFailed": "No se pudo escribir la exportación"
     },
     "keyboardShortcutsSettingsVcInfo": {
         "keyboardShortcutsSettingTitle": "Atajos de teclado",

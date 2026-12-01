@@ -6746,7 +6746,10 @@
     "inputFocus": "Skupienie:",
     "inputIntention": "Intencja:",
     "inputTask": "Zadanie:",
-    "buttonBadAiToolTip": "Zgłoś błędną decyzję AI"
+    "buttonBadAiToolTip": "Zgłoś błędną decyzję AI",
+    "buttonExportDisagreements": "Eksportuj zakwestionowane decyzje AI",
+    "exportDisagreementsSaved": "Zapisano decyzje ({count}) w {path}",
+    "exportDisagreementsFailed": "Nie udało się zapisać eksportu"
   },
   "keyboardShortcutsSettingsVcInfo": {
     "keyboardShortcutsSettingTitle": "Skróty klawiszowe",
