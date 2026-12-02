@@ -5639,6 +5639,7 @@
     "customRoutineFieldEnd": "Kończy się do",
     "customRoutineHabitsTitle": "Nawyki w tej rutynie",
     "customRoutineAddHabit": "Dodaj nawyk",
+    "routineAddHabitInProgressWindows": "Ta rutyna jest dziś w toku, więc nawyk można do niej dodać dopiero po jej zakończeniu.",
     "customRoutineRemoveHabit": "Usuń nawyk",
     "customRoutineMoveUp": "W górę",
     "customRoutineMoveDown": "W dół",
