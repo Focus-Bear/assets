@@ -5642,6 +5642,7 @@
     "customRoutineFieldEnd": "Se termine avant",
     "customRoutineHabitsTitle": "Habitudes de cette routine",
     "customRoutineAddHabit": "Ajouter une habitude",
+    "routineAddHabitInProgressWindows": "Cette routine est en cours aujourd'hui : une habitude ne peut y être ajoutée qu'une fois la routine terminée.",
     "customRoutineRemoveHabit": "Retirer l’habitude",
     "customRoutineMoveUp": "Monter",
     "customRoutineMoveDown": "Descendre",

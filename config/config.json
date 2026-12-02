@@ -6087,6 +6087,7 @@
         "customRoutineFieldEnd": "Ends by",
         "customRoutineHabitsTitle": "Habits in this routine",
         "customRoutineAddHabit": "Add habit",
+        "routineAddHabitInProgressWindows": "This routine is in progress today, so a habit can't be added to it until it's finished.",
         "customRoutineRemoveHabit": "Remove habit",
         "customRoutineMoveUp": "Move up",
         "customRoutineMoveDown": "Move down",

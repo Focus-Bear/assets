@@ -6102,6 +6102,7 @@
         "customRoutineFieldEnd": "Termina antes de las",
         "customRoutineHabitsTitle": "Hábitos de esta rutina",
         "customRoutineAddHabit": "Añadir hábito",
+        "routineAddHabitInProgressWindows": "Esta rutina está en curso hoy, así que no se le puede añadir un hábito hasta que termine.",
         "customRoutineRemoveHabit": "Quitar hábito",
         "customRoutineMoveUp": "Subir",
         "customRoutineMoveDown": "Bajar",
