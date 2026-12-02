@@ -8262,6 +8262,8 @@
     "feedbackWaitingToSpeakText": "En attente de votre prise de parole",
     "feedbackWordsPerMinuteShortText": "<NUMBER> mots/min",
     "feedbackDeveloperOptionsText": "Options pour les développeurs",
+    "feedbackMicrophoneSilentText": "Votre micro est inaudible",
+    "feedbackMicrophoneSilentNoteText": "Votre micro n'envoie que du silence à Focus Bear, qui ne peut donc pas suivre votre prise de parole. Un appel dans le navigateur de Focus Bear peut provoquer cela avec le micro intégré ; un casque ou un micro USB l'évite.",
     "postureShowCameraText": "Afficher la caméra",
     "postureHideCameraText": "Masquer la caméra",
     "postureCameraTitle": "Caméra de posture",
