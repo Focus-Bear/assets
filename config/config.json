@@ -3297,6 +3297,7 @@
     },
     "popupAppointmentTimeVcInfo":{
         "title": "It looks like you have an appointment that is about to start: <EVENT_TITLE>. Pausing your habits so you can attend the appointment.",
+        "titleHabitKeepsRunning": "It looks like you have an appointment that is about to start: <EVENT_TITLE>. Your habit keeps running until you press \"<CONFIRM_BUTTON>\" or just before the appointment starts, then your habits pause so you can attend it.",
         "buttonBackToHabitsText": "Back to habits - I don't need to attend",
         "buttonThanksText": "Thanks!",
         "subTitle": "Unlocking your Mac so you can turn off Late No More appointment reminders. You have <TIMELEFT> to turn it off. Enter a password to continue using it until your appointment ends at <TIME>"

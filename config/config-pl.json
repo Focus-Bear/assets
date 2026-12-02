@@ -2879,6 +2879,7 @@
   },
   "popupAppointmentTimeVcInfo": {
     "title": "Wygląda na to, że masz zaraz spotkanie: <EVENT_TITLE>. Twoje nawyki zostają wstrzymane, abyś mógł w nim uczestniczyć.",
+    "titleHabitKeepsRunning": "Wygląda na to, że masz zaraz spotkanie: <EVENT_TITLE>. Twój nawyk trwa dalej, dopóki nie naciśniesz \"<CONFIRM_BUTTON>\" albo do chwili tuż przed rozpoczęciem spotkania. Wtedy twoje nawyki zostaną wstrzymane, abyś mógł uczestniczyć w spotkaniu.",
     "buttonBackToHabitsText": "Powrót do nawyków — nie muszę uczestniczyć",
     "buttonThanksText": "Dzięki!",
     "subTitle": "Odblokowujemy twojego Maca, abyś mógł wyłączyć przypomnienia o spotkaniach Late No More. Masz <TIMELEFT> na ich wyłączenie. Wpisz hasło, aby dalej korzystać z komputera do zakończenia spotkania o <TIME>"
