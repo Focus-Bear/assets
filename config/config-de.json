@@ -5590,6 +5590,7 @@
     "eventProjectsLimit": "Ein Termin kann mit bis zu %d Projekten verknüpft werden.",
     "eventLinkedProjectTaskHint": "Hier, weil sie an diesem Tag in einem der Projekte des Termins fällig ist",
     "habitLinkedProjectTaskHint": "Hier, weil sie an diesem Tag in einem der verknüpften Projekte der Gewohnheit fällig ist",
+    "habitTasksOverspill": "Die Aufgaben brauchen %1$@, aber %2$@ dauert %3$@ – %4$@ zu viel",
     "habitFieldLinkedProjects": "Verknüpfte Projekte",
     "habitLinkedProjectsHint": "An dem Tag, an dem eine Aufgabe eines dieser Projekte fällig ist, ordnet der Tagesplan sie dieser Gewohnheit zu. Aufgaben, die du selbst platziert hast, bleiben, wo sie sind.",
     "habitLinkedProjectsEmpty": "Noch keine aktiven Projekte zum Verknüpfen",

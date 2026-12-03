@@ -6037,6 +6037,7 @@
         "eventProjectsLimit": "An event can link to up to %d projects.",
         "eventLinkedProjectTaskHint": "Here because it's due this day in one of the event's projects",
         "habitLinkedProjectTaskHint": "Here because it's due this day in one of the habit's linked projects",
+        "habitTasksOverspill": "Tasks need %1$@ but %2$@ is %3$@ — %4$@ over",
         "habitFieldLinkedProjects": "Linked projects",
         "habitLinkedProjectsHint": "On the day a task in any of these projects is due, the Day Plan puts it under this habit. Tasks you've placed yourself stay where they are.",
         "habitLinkedProjectsEmpty": "No active projects to link yet",
