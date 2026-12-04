@@ -2883,6 +2883,8 @@
     "titleHabitKeepsRunning": "Es sieht so aus, als würde gleich ein Termin beginnen: <EVENT_TITLE>. Deine Gewohnheit läuft weiter, bis du \"<CONFIRM_BUTTON>\" drückst oder der Termin gleich beginnt. Dann werden deine Gewohnheiten pausiert, damit du am Termin teilnehmen kannst.",
     "buttonBackToHabitsText": "Zurück zu den Gewohnheiten – ich muss nicht teilnehmen",
     "buttonThanksText": "Danke!",
+    "titleAppointmentAboutToStart": "Es sieht so aus, als würde gleich ein Termin beginnen: <EVENT_TITLE>.",
+    "buttonAttendMeetingText": "Am Meeting teilnehmen",
     "subTitle": "Dein Mac wird entsperrt, damit du die „Late No More“-Terminerinnerungen ausschalten kannst. Du hast <TIMELEFT>, um sie auszuschalten. Gib ein Passwort ein, um ihn bis zum Ende deines Termins um <TIME> weiter zu nutzen"
   },
   "alertMaxTabLimitVcInfo": {

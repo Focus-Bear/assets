@@ -3311,6 +3311,8 @@
         "titleHabitKeepsRunning": "Parece que tienes una cita que está a punto de empezar: <EVENT_TITLE>. Tu hábito sigue en marcha hasta que pulses \"<CONFIRM_BUTTON>\" o justo antes de que empiece la cita; entonces tus hábitos se pausan para que puedas asistir.",
         "buttonBackToHabitsText": "Volver a los hábitos - No necesito asistir",
         "buttonThanksText": "¡Gracias!",
+        "titleAppointmentAboutToStart": "Parece que tienes una cita que está a punto de empezar: <EVENT_TITLE>.",
+        "buttonAttendMeetingText": "Asistir a la reunión",
         "subTitle": "Desbloquea tu Mac para poder desactivar los recordatorios de Late No More. Tienes <TIMELEFT> para apagarlo. Introduce una contraseña para seguir utilizándolo hasta que finalice tu cita en <TIME>"
     },
     "alertMaxTabLimitVcInfo":{
