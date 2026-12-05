@@ -231,7 +231,11 @@
         "previous": "Captura anterior (←)",
         "next": "Captura siguiente (→)",
         "attach": "Adjuntar",
-        "cancel": "Cancelar"
+        "cancel": "Cancelar",
+        "titleFromApp": "Elegir de <APP>",
+        "chooseFromApp": "Elegir de <APP>",
+        "loadingFromApp": "Leyendo tus capturas de <APP>…",
+        "emptyFromApp": "Todavía no hay capturas en <APP>."
     },
     "talkingClockSettingsInfo":{
         "title": "Reloj parlante",

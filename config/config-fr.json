@@ -7190,7 +7190,11 @@
     "previous": "Capture précédente (←)",
     "next": "Capture suivante (→)",
     "attach": "Joindre",
-    "cancel": "Annuler"
+    "cancel": "Annuler",
+    "titleFromApp": "Choisir depuis <APP>",
+    "chooseFromApp": "Choisir depuis <APP>",
+    "loadingFromApp": "Lecture de tes captures d’écran <APP>…",
+    "emptyFromApp": "Aucune capture d’écran dans <APP> pour l’instant."
   },
   "noteImagesInfo": {
     "insertImageText": "Insérer une image",

@@ -7190,7 +7190,11 @@
     "previous": "Vorheriger Screenshot (←)",
     "next": "Nächster Screenshot (→)",
     "attach": "Anhängen",
-    "cancel": "Abbrechen"
+    "cancel": "Abbrechen",
+    "titleFromApp": "Aus <APP> wählen",
+    "chooseFromApp": "Aus <APP> wählen",
+    "loadingFromApp": "Deine <APP>-Screenshots werden gelesen …",
+    "emptyFromApp": "Noch keine Screenshots in <APP>."
   },
   "noteImagesInfo": {
     "insertImageText": "Bild einfügen",

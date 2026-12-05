@@ -7190,7 +7190,11 @@
     "previous": "Poprzedni zrzut ekranu (←)",
     "next": "Następny zrzut ekranu (→)",
     "attach": "Załącz",
-    "cancel": "Anuluj"
+    "cancel": "Anuluj",
+    "titleFromApp": "Wybierz z <APP>",
+    "chooseFromApp": "Wybierz z <APP>",
+    "loadingFromApp": "Wczytywanie zrzutów ekranu z <APP>…",
+    "emptyFromApp": "Brak zrzutów ekranu w <APP>."
   },
   "noteImagesInfo": {
     "insertImageText": "Wstaw obraz",
