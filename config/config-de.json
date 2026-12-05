@@ -2442,6 +2442,7 @@
     "buttonContinueText": "Weiter"
   },
   "blockListViewInfo": {
+    "categoryShopping": "Shopping",
     "removeEntryNamed": "<NAME> entfernen",
     "editEntryNamed": "<NAME> bearbeiten",
     "editWebsiteTitle": "Website bearbeiten",
