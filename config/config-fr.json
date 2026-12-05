@@ -1886,6 +1886,8 @@
     },
     "pepTalkRateLimitedText": "Trop d’encouragements d’un coup : le serveur nous demande d’attendre un instant. Réessayer refonctionnera sous peu.",
     "pepTalkSavedMessageNoticeText": "Le serveur de Focus Bear ne répond pas, alors voici un message enregistré sur ce Mac.",
+    "pepTalkAIGeneratedLabelText": "Généré par l’IA",
+    "pepTalkAIGeneratedDetailText": "Rédigé par l’IA à partir de l’activité de ta routine. Il peut se tromper.",
     "pepTalkFallbackMessages": [
         "Chaque habitude que tu commences aujourd’hui est un vote pour la personne que tu veux être. Commence par la première et laisse l’élan faire le reste.",
         "Pas besoin de te sentir prêt pour commencer. Lance la première habitude, l’envie suit souvent.",

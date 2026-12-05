@@ -1886,6 +1886,8 @@
     },
     "pepTalkRateLimitedText": "Gerade zu viele Motivationssprüche — der Server bittet uns, kurz zu warten. Erneut versuchen funktioniert gleich wieder.",
     "pepTalkSavedMessageNoticeText": "Der Focus-Bear-Server antwortet nicht, darum hier eine Nachricht, die auf diesem Mac gespeichert ist.",
+    "pepTalkAIGeneratedLabelText": "KI-generiert",
+    "pepTalkAIGeneratedDetailText": "Von KI aus deiner Routine-Aktivität geschrieben. Kann Fehler enthalten.",
     "pepTalkFallbackMessages": [
         "Jede Gewohnheit, die du heute beginnst, ist eine Stimme für die Person, die du sein willst. Fang mit der ersten an und lass den Schwung den Rest erledigen.",
         "Du musst dich nicht bereit fühlen, um anzufangen. Fang mit der ersten Gewohnheit an, die Bereitschaft kommt meist von allein.",

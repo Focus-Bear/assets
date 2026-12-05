@@ -2305,6 +2305,8 @@
         },
         "pepTalkRateLimitedText": "Too many pep talks just now — the server is asking us to wait a moment. Retry will work again shortly.",
         "pepTalkSavedMessageNoticeText": "Focus Bear's server isn't answering, so here's a message saved on this Mac.",
+        "pepTalkAIGeneratedLabelText": "AI-generated",
+        "pepTalkAIGeneratedDetailText": "Written by AI from your routine activity. It can be wrong.",
         "pepTalkFallbackMessages": [
             "Every habit you start today is a vote for the person you want to be. Begin with the first one and let momentum do the rest.",
             "You don't have to feel ready to start. Start the first habit, and the readiness tends to follow.",
