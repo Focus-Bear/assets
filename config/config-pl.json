@@ -1886,6 +1886,8 @@
     },
     "pepTalkRateLimitedText": "Zbyt wiele pogadanek motywacyjnych naraz — serwer prosi o chwilę przerwy. Ponów zadziała za moment.",
     "pepTalkSavedMessageNoticeText": "Serwer Focus Bear nie odpowiada, więc oto wiadomość zapisana na tym Macu.",
+    "pepTalkAIGeneratedLabelText": "Wygenerowane przez AI",
+    "pepTalkAIGeneratedDetailText": "Napisane przez AI na podstawie aktywności z Twojej rutyny. Może zawierać błędy.",
     "pepTalkFallbackMessages": [
         "Każdy nawyk, który dziś zaczynasz, to głos na osobę, którą chcesz być. Zacznij od pierwszego, a rozpęd zrobi resztę.",
         "Nie musisz czuć się gotowy, żeby zacząć. Zacznij pierwszy nawyk, a gotowość zwykle przyjdzie sama.",
