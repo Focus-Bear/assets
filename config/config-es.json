@@ -4369,7 +4369,8 @@
         "chipPlanned": "Planificada",
         "accessibilityDueChip": "Vence <DATE>",
         "accessibilityPlannedChip": "En el plan del día de hoy",
-      "headingProjects": "Proyectos"
+      "headingProjects": "Proyectos",
+      "warningVagueIntention": "¿Podrías añadir más detalles a tu objetivo de enfoque? “<GOAL>” es un poco ambiguo."
     },
     "achieveWithFocusBearVcInfo":{
         "title": "¿Qué te gustaría mejorar en tu vida usando Focus Bear?",

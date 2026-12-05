@@ -3949,7 +3949,8 @@
     "chipDueOverdue": "Po terminie",
     "chipPlanned": "Zaplanowane",
     "accessibilityDueChip": "Termin: <DATE>",
-    "accessibilityPlannedChip": "W dzisiejszym Planie dnia"
+    "accessibilityPlannedChip": "W dzisiejszym Planie dnia",
+    "warningVagueIntention": "Czy możesz opisać swój cel skupienia dokładniej? „<GOAL>” jest trochę niejasny."
   },
   "achieveWithFocusBearVcInfo": {
     "title": "Co chciałbyś poprawić w swoim życiu, korzystając z Focus Bear?",
