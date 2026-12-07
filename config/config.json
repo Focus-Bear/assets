@@ -5888,6 +5888,8 @@
         "tasksDoesNotFitToday": "Doesn't fit today",
         "tasksMoveToProjectedDay": "Move to %@",
         "tasksNoProject": "No project",
+        "tasksSectionNext": "Next",
+        "tasksSectionLaterInTheDay": "Later in the day",
         "tasksProjectHint": "Type #project to group this task",
         "tasksNameNeeded": "Add a name for this task. Tags like #project, !priority and *minutes go after the name.",
         "customRoutinesTitle": "Custom routines",

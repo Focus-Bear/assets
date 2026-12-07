@@ -5441,6 +5441,8 @@
     "tasksDoesNotFitToday": "Ne tient pas aujourd’hui",
     "tasksMoveToProjectedDay": "Déplacer au %@",
     "tasksNoProject": "Aucun projet",
+    "tasksSectionNext": "Ensuite",
+    "tasksSectionLaterInTheDay": "Plus tard dans la journée",
     "tasksProjectHint": "Tape #projet pour classer cette tâche",
     "tasksNameNeeded": "Ajoute un nom à cette tâche. Les étiquettes comme #projet, !priorité et *minutes viennent après le nom.",
     "customRoutinesTitle": "Routines personnalisées",
