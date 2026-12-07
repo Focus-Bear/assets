@@ -8936,6 +8936,9 @@
   "editHabitsInfo": {
     "title": "Edytuj nawyki",
     "afterCutoffBanner": "Minęła Twoja godzina graniczna. Nadal możesz zmieniać nawyki porannej rutyny: dodawać, usuwać, zmieniać kolejność lub nazwy oraz zmieniać ich czas trwania i opisy. Godziny rozpoczęcia rutyn, Twoja godzina graniczna, dzisiejsza wieczorna rutyna, pozostałe rutyny i przerwy są zablokowane do jutra.",
+    "afterCutoffBannerWithEvening": "Minęła Twoja godzina graniczna, a dzisiejsza wieczorna rutyna jest ukończona. Nadal możesz zmieniać nawyki porannej i wieczornej rutyny na jutro: dodawać, usuwać, zmieniać kolejność lub nazwy oraz zmieniać ich czas trwania i opisy. Godziny rozpoczęcia rutyn, Twoja godzina graniczna, pozostałe rutyny i przerwy są zablokowane do jutra.",
+    "eveningDoneBannerTitle": "Dzisiejsza wieczorna rutyna jest ukończona",
+    "eveningDoneBanner": "Nadal możesz zmieniać nawyki wieczornej rutyny na jutro: dodawać, usuwać, zmieniać kolejność lub nazwy oraz zmieniać ich czas trwania i opisy. Dzisiejsza ukończona rutyna pozostaje bez zmian. Wszystko inne jest na razie zablokowane.",
     "timingTitle": "Godziny",
     "morningStartLabel": "Godzina rozpoczęcia porannej rutyny",
     "eveningStartLabel": "Godzina rozpoczęcia wieczornej rutyny",
