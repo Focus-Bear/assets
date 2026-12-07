@@ -8836,6 +8836,8 @@
     "noBreakYet": "Noch keine Pause",
     "noBreakYetToday": "Heute noch keine Pause",
     "currentStretch": "Aktuelle Arbeitsphase",
+    "onABreak": "In der Pause",
+    "onABreakSince": "In der Pause seit %@",
     "stretchSince": "%@ · seit %@",
     "lastBreak": "Letzte Pause",
     "breaksToday": "Heutige Pausen",
