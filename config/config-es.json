@@ -5908,6 +5908,7 @@
         "tasksSnoozeTitle": "Mover tarea a…",
         "tasksSnoozePlaceholder": "p. ej. 2d, -1d, mar, mañ",
         "tasksSnoozeHelp": "2d = en 2 días · 2w = en 2 semanas · mar = el próximo martes · mañ = mañana · 23 = el día 23 · -1d / ayer = un día pasado · 1 Jul = una fecha",
+        "tasksSnoozeTimeHelp": "30m = en 30 minutos · 2h = en 2 horas · 1h30m = en 90 minutos",
         "tasksSnoozeConfirm": "Mover",
         "tasksSnoozeCancel": "Cancelar",
         "tasksSnoozeSmart": "Elige un buen momento por mí",

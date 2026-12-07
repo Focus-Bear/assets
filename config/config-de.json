@@ -5420,6 +5420,7 @@
     "tasksSnoozeTitle": "Aufgabe verschieben auf …",
     "tasksSnoozePlaceholder": "z. B. 2d, -1d, Di, morgen",
     "tasksSnoozeHelp": "2d = in 2 Tagen · 2w = in 2 Wochen · Di = nächsten Dienstag · morgen = morgen · -1d = einen Tag früher",
+    "tasksSnoozeTimeHelp": "30m = in 30 Minuten · 2h = in 2 Stunden · 1h30m = in 90 Minuten",
     "tasksSnoozeConfirm": "Verschieben",
     "tasksSnoozeCancel": "Abbrechen",
     "tasksSnoozeSmart": "Guten Zeitpunkt für mich wählen",
