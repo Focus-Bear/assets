@@ -4058,6 +4058,19 @@
         "buttonContinueText": "Yup!",
         "buttonDontShowAgainText": "Don't show this again"
     },
+    "commandApprovalInfo": {
+        "title": "Check this script before it runs",
+        "message": "Your block list “<FOCUSMODE>” is set to run the script below. Focus Bear now asks once on each Mac, and again whenever a script changes, so nothing runs that you haven't seen. Approve it only if you recognise it.",
+        "buttonApprove": "Approve and run",
+        "buttonDecline": "Don't run",
+        "statusNew": "Not yet approved on this Mac",
+        "statusChanged": "Changed since you approved it",
+        "labelPrevious": "Previously approved",
+        "shellBefore": "Shell command before focus starts",
+        "shellAfter": "Shell command after focus ends",
+        "appleScriptBefore": "AppleScript file before focus starts",
+        "appleScriptAfter": "AppleScript file after focus ends"
+    },
     "selectHabitsLaterInfo": {
         "title": "If you ever decide you want to activate habits in the future, you can open Preferences from the menu bar and click Edit Habits",
         "buttonContinueText": "Continue",

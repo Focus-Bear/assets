@@ -3611,6 +3611,19 @@
     "buttonContinueText": "Ouais !",
     "buttonDontShowAgainText": "Ne plus afficher ceci"
   },
+  "commandApprovalInfo": {
+    "title": "Vérifiez ce script avant qu'il ne s'exécute",
+    "message": "Votre liste de blocage « <FOCUSMODE> » doit exécuter le script ci-dessous. Focus Bear demande désormais une fois sur chaque Mac, puis à chaque modification d'un script, pour que rien ne s'exécute sans que vous l'ayez vu. Ne l'approuvez que si vous le reconnaissez.",
+    "buttonApprove": "Approuver et exécuter",
+    "buttonDecline": "Ne pas exécuter",
+    "statusNew": "Pas encore approuvé sur ce Mac",
+    "statusChanged": "Modifié depuis votre approbation",
+    "labelPrevious": "Approuvé précédemment",
+    "shellBefore": "Commande shell avant le début de la concentration",
+    "shellAfter": "Commande shell après la fin de la concentration",
+    "appleScriptBefore": "Fichier AppleScript avant le début de la concentration",
+    "appleScriptAfter": "Fichier AppleScript après la fin de la concentration"
+  },
   "selectHabitsLaterInfo": {
     "title": "Si un jour tu décides d'activer des habitudes, tu peux ouvrir les Préférences depuis la barre de menu et cliquer sur « Modifier les habitudes »",
     "buttonContinueText": "Continuer",
