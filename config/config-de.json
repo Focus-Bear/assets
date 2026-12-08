@@ -4303,7 +4303,19 @@
     "breakHeldSharingScreenText": "Du teilst deinen Bildschirm, deshalb wartet deine Pause. Sie beginnt, sobald du die Freigabe beendest.",
     "breakHeldSmallMeetingText": "Du bist in einem kleinen Meeting, deshalb wartet deine Pause, bis es vorbei ist.",
     "breakHeldMeetingText": "Du bist in einem Anruf, deshalb wartet deine Pause, bis er vorbei ist.",
-    "breakNextTitleText": "Pausen sind eingeschaltet"
+    "breakNextTitleText": "Pausen sind eingeschaltet",
+    "breakStatsTakenText": "Pausen heute",
+    "breakStatsKindsText": "%1$d Focus Bear · %2$d natürlich",
+    "breakStatsTimeText": "Pausenzeit heute",
+    "breakStatsLongestStretchText": "Längste Strecke ohne Pause",
+    "breakQuoteUnplugText": "Fast alles funktioniert wieder, wenn man es ein paar Minuten vom Strom nimmt – auch du.",
+    "breakQuoteUnplugAuthor": "Anne Lamott",
+    "breakQuoteRestedFieldText": "Gönn dir Ruhe; ein Feld, das geruht hat, bringt reiche Ernte.",
+    "breakQuoteRestedFieldAuthor": "Ovid",
+    "breakQuotePartOfWorkText": "Kurz wegzugehen gehört zur Arbeit und nimmt ihr keine Zeit weg.",
+    "breakQuoteClearerHeadText": "Ein paar Minuten Abstand jetzt schenken dir einen klareren Kopf für die nächste Stunde.",
+    "breakQuoteRestedMindsText": "Müde Köpfe kreisen um ein Problem. Ausgeruhte lösen es.",
+    "breakQuoteStretchText": "Steh auf, streck dich, atme durch. Deine Arbeit wartet auf dich, und du gehst sie wacher an."
   },
   "toDoListViewInfo": {
         "mergeProjectSharedNoteText": "Dieses Projekt kann nicht mit einem anderen zusammengeführt werden, solange andere Personen daran beteiligt sind: Nur wer eine Aufgabe erstellt hat, kann sie in ein anderes Projekt verschieben.",
