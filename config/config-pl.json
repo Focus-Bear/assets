@@ -1592,6 +1592,7 @@
     "buttonLogoutText": "Wyloguj",
     "registeredVersionText": "Subskrypcja aktywna",
     "setappMembershipText": "Członkostwo Setapp aktywne",
+    "setappMembershipInactiveText": "Członkostwo Setapp nieaktywne",
     "logoutAlertText": "Czy na pewno chcesz się wylogować?",
     "titleUserIdText": "ID użytkownika:",
     "restoreText": "Jeśli masz już wykupioną subskrypcję Focus Bear, możesz przywrócić ten zakup.",
