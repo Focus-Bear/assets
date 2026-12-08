@@ -1615,6 +1615,7 @@
         "buttonLogoutText": "Cerrar Sesión",
         "registeredVersionText": "Suscripción activa",
         "setappMembershipText": "Membresía de Setapp activa",
+        "setappMembershipInactiveText": "Membresía de Setapp no activa",
         "logoutAlertText": "¿Estás seguro de que deseas cerrar la sesión?",
         "titleUserIdText": "Identificación de usuario:",
         "restoreText": "Si ya compraste una suscripción a Focus Bear, haz clic en Sincronizar estado de pago para activarlo aquí.",
