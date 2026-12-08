@@ -7953,7 +7953,9 @@
     "buttonStopUsingChatDocument": "Ne plus utiliser ce PDF",
     "buttonAIPlanner": "Planificateur IA",
     "aiPlannerHelpText": "Planifie tes tâches et tes projets avec l'IA de Focus Bear",
-    "aiPlannerProjectHelpText": "Planifie ce projet avec l'IA de Focus Bear"
+    "aiPlannerProjectHelpText": "Planifie ce projet avec l'IA de Focus Bear",
+    "chatWarmingUpPlannerText": "Le planificateur démarre… cela prend quelques secondes. En attendant, décris en détail ce que tu veux : plus tu lui en dis, meilleur sera le plan.",
+    "chatWarmingUpHelpText": "L'assistant de Focus Bear démarre… cela prend quelques secondes. En attendant, décris ta question en détail : plus tu lui en dis, meilleure sera la réponse."
   },
   "noteMediaInfo": {
     "pdfTitle": "PDF",
