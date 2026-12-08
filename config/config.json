@@ -2442,6 +2442,7 @@
             "focusWhyDailyLimit": "(the day's focus limit capped it)",
             "focusWhyButton": "Why these hats",
             "buddy": "Hats from a buddy",
+            "habitPostponed": "Routine postponed",
             "bonus": "Bonus hats",
             "onboardingSteps": {
                 "sign_up": "Signed up",
@@ -9047,5 +9048,33 @@
     "habitCountOther": "%d habits",
     "jumpTo": "Jump to",
     "jumpToNamed": "Jump to %@"
+  },
+  "hatsInfo": {
+    "headerLabel": "Focus Bear, {count} {unit}",
+    "headerHint": "Shows the hats you earned and spent",
+    "headerTooltip": "Your hats. Click to see your Hats History.",
+    "hatsUnitOne": "hat",
+    "hatsUnitOther": "hats",
+    "earnedAnnouncement": "You earned {hats} {unit}",
+    "infoButton": "About hats",
+    "whatTitle": "What are hats for?",
+    "whatSpend": "Spend hats for a guilt-free break: unblocking a super distracting site or app costs {rate} {unit} a minute.",
+    "whatPostpone": "Postponing your routine costs {cost} {unit}.",
+    "whatSave": "Save hats and compete with your friends. Become the most focused bear of ‘em all.",
+    "howTitle": "How do I earn hats?",
+    "howFocus": "Focus sessions: {amount} {unit} a minute",
+    "howTasks": "Finishing tasks: {min} to {max} hats a task",
+    "howHabits": "Habits: {amount} {unit} a minute",
+    "unblockTitle": "Unblock {target} for {minutes} min?",
+    "postponeTitle": "Postpone your routine for {minutes} min?",
+    "costLine": "This costs {cost} {costUnit}. You have {balance}.",
+    "confirmUnblock": "Unblock for {cost} {unit}",
+    "confirmPostpone": "Postpone for {cost} {unit}",
+    "keepHats": "Save my hats",
+    "notEnoughTitle": "Not enough hats",
+    "notEnoughUnblock": "You need {missing} more {unit} to unblock {target} for {minutes} min.",
+    "notEnoughPostpone": "You need {missing} more {unit} to postpone your routine.",
+    "earnMore": "How do I earn hats?",
+    "ok": "OK"
   }
 }

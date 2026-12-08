@@ -1996,6 +1996,7 @@
       "focusWhyDailyLimit": "(das tägliche Fokuslimit hat gekürzt)",
       "focusWhyButton": "Warum diese Hüte",
       "buddy": "Hüte von einem Buddy",
+      "habitPostponed": "Routine verschoben",
       "bonus": "Bonus-Hüte",
       "onboardingSteps": {
         "sign_up": "Registriert",
@@ -8987,5 +8988,33 @@
     "habitCountOther": "%d Gewohnheiten",
     "jumpTo": "Springen zu",
     "jumpToNamed": "Zu %@ springen"
+  },
+  "hatsInfo": {
+    "headerLabel": "Focus Bear, {count} {unit}",
+    "headerHint": "Zeigt die Hüte, die du verdient und ausgegeben hast",
+    "headerTooltip": "Deine Hüte. Klicke, um deinen Hut-Verlauf zu sehen.",
+    "hatsUnitOne": "Hut",
+    "hatsUnitOther": "Hüte",
+    "earnedAnnouncement": "Du hast {hats} {unit} verdient",
+    "infoButton": "Über Hüte",
+    "whatTitle": "Wofür sind Hüte da?",
+    "whatSpend": "Gib Hüte für eine Pause ohne schlechtes Gewissen aus: Eine besonders ablenkende Website oder App freizugeben kostet {rate} {unit} pro Minute.",
+    "whatPostpone": "Deine Routine zu verschieben kostet {cost} {unit}.",
+    "whatSave": "Spare Hüte und tritt gegen deine Freunde an. Werde der konzentrierteste Bär von allen.",
+    "howTitle": "Wie verdiene ich Hüte?",
+    "howFocus": "Fokus-Sitzungen: {amount} {unit} pro Minute",
+    "howTasks": "Aufgaben abschließen: {min} bis {max} Hüte pro Aufgabe",
+    "howHabits": "Gewohnheiten: {amount} {unit} pro Minute",
+    "unblockTitle": "{target} für {minutes} Min. freigeben?",
+    "postponeTitle": "Deine Routine um {minutes} Min. verschieben?",
+    "costLine": "Das kostet {cost} {costUnit}. Du hast {balance}.",
+    "confirmUnblock": "Für {cost} {unit} freigeben",
+    "confirmPostpone": "Für {cost} {unit} verschieben",
+    "keepHats": "Meine Hüte behalten",
+    "notEnoughTitle": "Nicht genug Hüte",
+    "notEnoughUnblock": "Dir fehlen {missing} {unit}, um {target} für {minutes} Min. freizugeben.",
+    "notEnoughPostpone": "Dir fehlen {missing} {unit}, um deine Routine zu verschieben.",
+    "earnMore": "Wie verdiene ich Hüte?",
+    "ok": "OK"
   }
 }

@@ -1996,6 +1996,7 @@
       "focusWhyDailyLimit": "(la limite quotidienne de concentration l'a plafonné)",
       "focusWhyButton": "Pourquoi ces chapeaux",
       "buddy": "Chapeaux d'un ami",
+      "habitPostponed": "Routine reportée",
       "bonus": "Chapeaux bonus",
       "onboardingSteps": {
         "sign_up": "Inscription",
@@ -8987,5 +8988,33 @@
     "habitCountOther": "%d habitudes",
     "jumpTo": "Aller à",
     "jumpToNamed": "Aller à %@"
+  },
+  "hatsInfo": {
+    "headerLabel": "Focus Bear, {count} {unit}",
+    "headerHint": "Affiche les chapeaux gagnés et dépensés",
+    "headerTooltip": "Tes chapeaux. Clique pour voir ton historique des chapeaux.",
+    "hatsUnitOne": "chapeau",
+    "hatsUnitOther": "chapeaux",
+    "earnedAnnouncement": "Tu as gagné {hats} {unit}",
+    "infoButton": "À propos des chapeaux",
+    "whatTitle": "À quoi servent les chapeaux ?",
+    "whatSpend": "Dépense des chapeaux pour une pause sans culpabilité : débloquer un site ou une app super distrayant coûte {rate} {unit} par minute.",
+    "whatPostpone": "Reporter ta routine coûte {cost} {unit}.",
+    "whatSave": "Économise des chapeaux et affronte tes amis. Deviens l'ours le plus concentré de tous.",
+    "howTitle": "Comment gagner des chapeaux ?",
+    "howFocus": "Sessions de concentration : {amount} {unit} par minute",
+    "howTasks": "Terminer des tâches : de {min} à {max} chapeaux par tâche",
+    "howHabits": "Habitudes : {amount} {unit} par minute",
+    "unblockTitle": "Débloquer {target} pendant {minutes} min ?",
+    "postponeTitle": "Reporter ta routine de {minutes} min ?",
+    "costLine": "Cela coûte {cost} {costUnit}. Tu en as {balance}.",
+    "confirmUnblock": "Débloquer pour {cost} {unit}",
+    "confirmPostpone": "Reporter pour {cost} {unit}",
+    "keepHats": "Garder mes chapeaux",
+    "notEnoughTitle": "Pas assez de chapeaux",
+    "notEnoughUnblock": "Il te manque {missing} {unit} pour débloquer {target} pendant {minutes} min.",
+    "notEnoughPostpone": "Il te manque {missing} {unit} pour reporter ta routine.",
+    "earnMore": "Comment gagner des chapeaux ?",
+    "ok": "OK"
   }
 }

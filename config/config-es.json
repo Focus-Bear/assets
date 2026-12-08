@@ -2454,6 +2454,7 @@
             "focusWhyDailyLimit": "(el límite diario de concentración lo recortó)",
             "focusWhyButton": "Por qué estos sombreros",
             "buddy": "Sombreros de un compañero",
+            "habitPostponed": "Rutina pospuesta",
             "bonus": "Sombreros extra",
             "onboardingSteps": {
                 "sign_up": "Te registraste",
@@ -9057,5 +9058,33 @@
     "habitCountOther": "%d hábitos",
     "jumpTo": "Ir a",
     "jumpToNamed": "Ir a %@"
+  },
+  "hatsInfo": {
+    "headerLabel": "Focus Bear, {count} {unit}",
+    "headerHint": "Muestra los sombreros que ganaste y gastaste",
+    "headerTooltip": "Tus sombreros. Haz clic para ver tu historial de sombreros.",
+    "hatsUnitOne": "sombrero",
+    "hatsUnitOther": "sombreros",
+    "earnedAnnouncement": "Ganaste {hats} {unit}",
+    "infoButton": "Acerca de los sombreros",
+    "whatTitle": "¿Para qué sirven los sombreros?",
+    "whatSpend": "Gasta sombreros en un descanso sin culpa: desbloquear un sitio o una app superdistractor cuesta {rate} {unit} por minuto.",
+    "whatPostpone": "Posponer tu rutina cuesta {cost} {unit}.",
+    "whatSave": "Ahorra sombreros y compite con tus amigos. Conviértete en el oso más concentrado de todos.",
+    "howTitle": "¿Cómo gano sombreros?",
+    "howFocus": "Sesiones de enfoque: {amount} {unit} por minuto",
+    "howTasks": "Terminar tareas: de {min} a {max} sombreros por tarea",
+    "howHabits": "Hábitos: {amount} {unit} por minuto",
+    "unblockTitle": "¿Desbloquear {target} durante {minutes} min?",
+    "postponeTitle": "¿Posponer tu rutina {minutes} min?",
+    "costLine": "Cuesta {cost} {costUnit}. Tienes {balance}.",
+    "confirmUnblock": "Desbloquear por {cost} {unit}",
+    "confirmPostpone": "Posponer por {cost} {unit}",
+    "keepHats": "Guardar mis sombreros",
+    "notEnoughTitle": "No tienes suficientes sombreros",
+    "notEnoughUnblock": "Necesitas {missing} {unit} más para desbloquear {target} durante {minutes} min.",
+    "notEnoughPostpone": "Necesitas {missing} {unit} más para posponer tu rutina.",
+    "earnMore": "¿Cómo gano sombreros?",
+    "ok": "OK"
   }
 }

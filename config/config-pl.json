@@ -1996,6 +1996,7 @@
       "focusWhyDailyLimit": "(dzienny limit skupienia go ograniczył)",
       "focusWhyButton": "Skąd te kapelusze",
       "buddy": "Kapelusze od znajomego",
+      "habitPostponed": "Rutyna odłożona",
       "bonus": "Dodatkowe kapelusze",
       "onboardingSteps": {
         "sign_up": "Rejestracja",
@@ -8987,5 +8988,33 @@
     "habitCountOther": "Nawyki: %d",
     "jumpTo": "Przejdź do",
     "jumpToNamed": "Przejdź do: %@"
+  },
+  "hatsInfo": {
+    "headerLabel": "Focus Bear, {count} {unit}",
+    "headerHint": "Pokazuje kapelusze, które zdobyłeś i wydałeś",
+    "headerTooltip": "Twoje kapelusze. Kliknij, aby zobaczyć historię kapeluszy.",
+    "hatsUnitOne": "kapelusz",
+    "hatsUnitOther": "kapeluszy",
+    "earnedAnnouncement": "Zdobyto: {hats} {unit}",
+    "infoButton": "O kapeluszach",
+    "whatTitle": "Do czego służą kapelusze?",
+    "whatSpend": "Wydawaj kapelusze na przerwę bez wyrzutów sumienia: odblokowanie bardzo rozpraszającej strony lub aplikacji kosztuje {rate} {unit} za minutę.",
+    "whatPostpone": "Odłożenie rutyny kosztuje {cost} {unit}.",
+    "whatSave": "Oszczędzaj kapelusze i rywalizuj ze znajomymi. Zostań najbardziej skupionym misiem ze wszystkich.",
+    "howTitle": "Jak zdobywać kapelusze?",
+    "howFocus": "Sesje skupienia: {amount} {unit} za minutę",
+    "howTasks": "Kończenie zadań: od {min} do {max} kapeluszy za zadanie",
+    "howHabits": "Nawyki: {amount} {unit} za minutę",
+    "unblockTitle": "Odblokować {target} na {minutes} min?",
+    "postponeTitle": "Odłożyć rutynę o {minutes} min?",
+    "costLine": "Koszt: {cost} {costUnit}. Masz: {balance}.",
+    "confirmUnblock": "Odblokuj za {cost} {unit}",
+    "confirmPostpone": "Odłóż za {cost} {unit}",
+    "keepHats": "Zachowaj moje kapelusze",
+    "notEnoughTitle": "Za mało kapeluszy",
+    "notEnoughUnblock": "Brakuje Ci {missing} {unit}, aby odblokować {target} na {minutes} min.",
+    "notEnoughPostpone": "Brakuje Ci {missing} {unit}, aby odłożyć rutynę.",
+    "earnMore": "Jak zdobywać kapelusze?",
+    "ok": "OK"
   }
 }
