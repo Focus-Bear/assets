@@ -3611,6 +3611,19 @@
     "buttonContinueText": "Jasne!",
     "buttonDontShowAgainText": "Nie pokazuj tego ponownie"
   },
+  "commandApprovalInfo": {
+    "title": "Sprawdź ten skrypt, zanim się uruchomi",
+    "message": "Twoja lista blokowania „<FOCUSMODE>” ma uruchomić poniższy skrypt. Focus Bear pyta teraz raz na każdym Macu i ponownie przy każdej zmianie skryptu, żeby nie uruchomiło się nic, czego nie widziałeś. Zatwierdź go tylko, jeśli go rozpoznajesz.",
+    "buttonApprove": "Zatwierdź i uruchom",
+    "buttonDecline": "Nie uruchamiaj",
+    "statusNew": "Jeszcze niezatwierdzony na tym Macu",
+    "statusChanged": "Zmieniony od czasu zatwierdzenia",
+    "labelPrevious": "Wcześniej zatwierdzony",
+    "shellBefore": "Polecenie shell przed rozpoczęciem skupienia",
+    "shellAfter": "Polecenie shell po zakończeniu skupienia",
+    "appleScriptBefore": "Plik AppleScript przed rozpoczęciem skupienia",
+    "appleScriptAfter": "Plik AppleScript po zakończeniu skupienia"
+  },
   "selectHabitsLaterInfo": {
     "title": "Jeśli kiedyś zdecydujesz się aktywować nawyki, możesz otworzyć Preferencje z paska menu i kliknąć „Edytuj nawyki”",
     "buttonContinueText": "Kontynuuj",

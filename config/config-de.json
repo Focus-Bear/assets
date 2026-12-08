@@ -3611,6 +3611,19 @@
     "buttonContinueText": "Jep!",
     "buttonDontShowAgainText": "Nicht mehr anzeigen"
   },
+  "commandApprovalInfo": {
+    "title": "Prüfe dieses Skript, bevor es läuft",
+    "message": "Deine Sperrliste „<FOCUSMODE>“ soll das Skript unten ausführen. Focus Bear fragt jetzt einmal auf jedem Mac und erneut, sobald sich ein Skript ändert, damit nichts läuft, was du nicht gesehen hast. Genehmige es nur, wenn du es wiedererkennst.",
+    "buttonApprove": "Genehmigen und ausführen",
+    "buttonDecline": "Nicht ausführen",
+    "statusNew": "Auf diesem Mac noch nicht genehmigt",
+    "statusChanged": "Geändert, seit du es genehmigt hast",
+    "labelPrevious": "Zuvor genehmigt",
+    "shellBefore": "Shell-Befehl vor Beginn des Fokus",
+    "shellAfter": "Shell-Befehl nach Ende des Fokus",
+    "appleScriptBefore": "AppleScript-Datei vor Beginn des Fokus",
+    "appleScriptAfter": "AppleScript-Datei nach Ende des Fokus"
+  },
   "selectHabitsLaterInfo": {
     "title": "Falls du dich irgendwann entscheidest, Gewohnheiten zu aktivieren, kannst du die Einstellungen über die Menüleiste öffnen und auf „Gewohnheiten bearbeiten“ klicken",
     "buttonContinueText": "Weiter",

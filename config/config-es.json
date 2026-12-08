@@ -4068,6 +4068,19 @@
         "buttonContinueText": "¡Sí!",
         "buttonDontShowAgainText": "No mostrar esto de nuevo"
     },
+    "commandApprovalInfo": {
+        "title": "Revisa este script antes de que se ejecute",
+        "message": "Tu lista de bloqueo “<FOCUSMODE>” está configurada para ejecutar el script de abajo. Focus Bear ahora pregunta una vez en cada Mac, y de nuevo cada vez que un script cambia, para que no se ejecute nada que no hayas visto. Apruébalo solo si lo reconoces.",
+        "buttonApprove": "Aprobar y ejecutar",
+        "buttonDecline": "No ejecutar",
+        "statusNew": "Aún no aprobado en este Mac",
+        "statusChanged": "Ha cambiado desde que lo aprobaste",
+        "labelPrevious": "Aprobado anteriormente",
+        "shellBefore": "Comando de shell antes de empezar el enfoque",
+        "shellAfter": "Comando de shell al terminar el enfoque",
+        "appleScriptBefore": "Archivo AppleScript antes de empezar el enfoque",
+        "appleScriptAfter": "Archivo AppleScript al terminar el enfoque"
+    },
     "selectHabitsLaterInfo": {
         "title": "Si alguna vez decides que quieres activar hábitos en el futuro, puedes abrir Preferencias en la barra de menús y hacer clic en Editar Hábitos",
         "buttonContinueText": "Continuar",
