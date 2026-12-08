@@ -9008,6 +9008,7 @@
     "quickAddUndoHelp": "Deshacer: añadir %@"
   },
   "editHabitsInfo": {
+    "habitsRegion": "Hábitos y rutinas",
     "title": "Editar hábitos",
     "afterCutoffBanner": "Ya pasó tu hora límite. Todavía puedes cambiar los hábitos de tu rutina matutina: añadirlos, quitarlos, reordenarlos o renombrarlos, y cambiar su duración y descripción. Las horas de inicio de las rutinas, tu hora límite, la rutina de esta noche, tus otras rutinas y los descansos quedan bloqueados hasta mañana.",
     "timingTitle": "Horarios",

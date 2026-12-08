@@ -8998,6 +8998,7 @@
     "quickAddUndoHelp": "Undo adding %@"
   },
   "editHabitsInfo": {
+    "habitsRegion": "Habits and routines",
     "title": "Edit habits",
     "afterCutoffBanner": "It's past your cutoff time. You can still change your morning routine's habits: add, remove, reorder or rename them, and change their durations and descriptions. Routine start times, your cutoff time, tonight's evening routine, your other routines and breaks stay locked until tomorrow.",
     "timingTitle": "Timing",
