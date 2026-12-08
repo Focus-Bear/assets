@@ -6873,7 +6873,8 @@
     "taskListTitle": "Otwórz Listę zadań:",
     "focusSessionTitle": "Otwórz Sesję skupienia:",
     "voiceInputTitle": "Rozpocznij wprowadzanie głosowe:",
-    "voiceInputMicrophoneNote": "Włącza się, gdy Focus Bear może używać mikrofonu. Do tego czasu inne aplikacje zachowują tę kombinację klawiszy."
+    "voiceInputMicrophoneNote": "Włącza się, gdy Focus Bear może używać mikrofonu. Do tego czasu inne aplikacje zachowują tę kombinację klawiszy.",
+    "voiceInputAllowMicrophoneButton": "Zezwól na dostęp do mikrofonu"
   },
   "discordUrl": "https://discord.gg/VZdv3ZjhSq",
   "whatsAppUrl": "https://chat.whatsapp.com/FV0oTbCUWpILBYif7CP6UD",

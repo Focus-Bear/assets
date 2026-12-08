@@ -7391,7 +7391,8 @@
         "taskListTitle": "Open Task List:",
         "focusSessionTitle": "Open Focus Session:",
         "voiceInputTitle": "Start Voice Input:",
-        "voiceInputMicrophoneNote": "Turns on once Focus Bear can use the microphone. Until then, other apps keep this key combination."
+        "voiceInputMicrophoneNote": "Turns on once Focus Bear can use the microphone. Until then, other apps keep this key combination.",
+        "voiceInputAllowMicrophoneButton": "Allow microphone access"
     },
     "discordUrl": "https://discord.gg/VZdv3ZjhSq",
     "whatsAppUrl": "https://chat.whatsapp.com/FV0oTbCUWpILBYif7CP6UD",
