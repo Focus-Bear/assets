@@ -4307,15 +4307,7 @@
     "breakStatsTakenText": "Przerwy dzisiaj",
     "breakStatsKindsText": "Focus Bear: %1$d · naturalne: %2$d",
     "breakStatsTimeText": "Czas przerw dzisiaj",
-    "breakStatsLongestStretchText": "Najdłuższy czas bez przerwy",
-    "breakQuoteUnplugText": "Prawie wszystko znów zadziała, jeśli odłączysz to na kilka minut. Ciebie też to dotyczy.",
-    "breakQuoteUnplugAuthor": "Anne Lamott",
-    "breakQuoteRestedFieldText": "Odpoczywaj; pole, które odpoczęło, daje obfity plon.",
-    "breakQuoteRestedFieldAuthor": "Owidiusz",
-    "breakQuotePartOfWorkText": "Chwila oderwania to część pracy, a nie czas jej odebrany.",
-    "breakQuoteClearerHeadText": "Kilka minut przerwy teraz to jaśniejsza głowa na następną godzinę.",
-    "breakQuoteRestedMindsText": "Zmęczony umysł krąży wokół problemu. Wypoczęty go rozwiązuje.",
-    "breakQuoteStretchText": "Wstań, przeciągnij się, odetchnij. Praca poczeka, a tobie będzie się lepiej myśleć."
+    "breakStatsLongestStretchText": "Najdłuższy czas bez przerwy"
   },
   "toDoListViewInfo": {
         "mergeProjectSharedNoteText": "Tego projektu nie można połączyć z innym, dopóki są w nim inne osoby: tylko osoba, która utworzyła zadanie, może przenieść je do innego projektu.",
