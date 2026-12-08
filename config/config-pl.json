@@ -7945,7 +7945,15 @@
     "chatClaudeDelegationReadyText": "„<TITLE>” czeka na Claude'a. Sprawdź instrukcje w oknie Przekaż Claude'owi, a potem naciśnij Przekaż.",
     "chatClaudeDelegationSettingOffText": "Aby przekazać „<TITLE>” Claude'owi, włącz „Zezwalaj na przekazywanie zadań Claude'owi” w Ustawienia → Funkcje AI, a potem naciśnij Przekaż Claude'owi przy zadaniu w swoim planie dnia.",
     "chatClaudeDelegationCliMissingText": "Aby przekazać „<TITLE>” Claude'owi, zainstaluj Claude Code na tym Macu, a potem naciśnij Przekaż Claude'owi przy zadaniu w swoim planie dnia.",
-    "buttonOpenClaudeDelegationFromChat": "Otwórz Przekaż Claude'owi"
+    "buttonOpenClaudeDelegationFromChat": "Otwórz Przekaż Claude'owi",
+    "emptyChatPlannerText": "Poproś mnie o zaplanowanie pracy: zamianę PDF-a z opisem w zadania, podzielenie zadania na kroki albo rozłożenie zadań na dni przed terminem. Wprowadzę zmiany, o które poprosisz, i zapytam tylko przed usunięciem czegokolwiek.",
+    "emptyChatProjectText": "Poproś mnie o zaplanowanie projektu <PROJECT>: zamianę planu w PDF-ie w zadania, rozplanowanie ich przed terminem albo sprawdzenie, co zostało do zrobienia. Wprowadzę zmiany, o które poprosisz, i zapytam tylko przed usunięciem czegokolwiek.",
+    "chatProjectScopeText": "Planowanie: <PROJECT>",
+    "chatEarlierDocumentText": "Nadal korzystam z <FILE> dodanego wcześniej w tym czacie",
+    "buttonStopUsingChatDocument": "Przestań używać tego PDF-a",
+    "buttonAIPlanner": "Planer AI",
+    "aiPlannerHelpText": "Planuj zadania i projekty z AI Focus Bear",
+    "aiPlannerProjectHelpText": "Zaplanuj ten projekt z AI Focus Bear"
   },
   "noteMediaInfo": {
     "pdfTitle": "PDF",

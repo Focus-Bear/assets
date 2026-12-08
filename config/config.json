@@ -7977,7 +7977,15 @@
         "chatClaudeDelegationReadyText": "“<TITLE>” is ready for Claude. Check the instructions in Delegate to Claude, then press Delegate.",
         "chatClaudeDelegationSettingOffText": "To hand “<TITLE>” to Claude, turn on “Allow delegating tasks to Claude” in Settings → AI Features, then press Delegate to Claude on the task in your Day Plan.",
         "chatClaudeDelegationCliMissingText": "To hand “<TITLE>” to Claude, install Claude Code on this Mac, then press Delegate to Claude on the task in your Day Plan.",
-        "buttonOpenClaudeDelegationFromChat": "Open Delegate to Claude"
+        "buttonOpenClaudeDelegationFromChat": "Open Delegate to Claude",
+        "emptyChatPlannerText": "Ask me to plan your work: turn a PDF brief into tasks, break a task into steps, or spread your tasks over the days before a deadline. I'll make the changes you ask for, and only check with you before deleting anything.",
+        "emptyChatProjectText": "Ask me to plan <PROJECT>: turn a PDF plan into its tasks, schedule them before the due date, or find what's left to do. I'll make the changes you ask for, and only check with you before deleting anything.",
+        "chatProjectScopeText": "Planning <PROJECT>",
+        "chatEarlierDocumentText": "Still using <FILE> from earlier in this chat",
+        "buttonStopUsingChatDocument": "Stop using this PDF",
+        "buttonAIPlanner": "AI planner",
+        "aiPlannerHelpText": "Plan your tasks and projects with Focus Bear's AI",
+        "aiPlannerProjectHelpText": "Plan this project with Focus Bear's AI"
     },
     "noteMediaInfo": {
         "pdfTitle": "PDF",
