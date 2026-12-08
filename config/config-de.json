@@ -6871,7 +6871,9 @@
     "brainDumpTitle": "Brain Dump öffnen:",
     "focusMusicTitle": "Fokus-Musik öffnen:",
     "taskListTitle": "Aufgabenliste öffnen:",
-    "focusSessionTitle": "Fokus-Sitzung öffnen:"
+    "focusSessionTitle": "Fokus-Sitzung öffnen:",
+    "voiceInputTitle": "Spracheingabe starten:",
+    "voiceInputMicrophoneNote": "Wird aktiv, sobald Focus Bear das Mikrofon verwenden darf. Bis dahin behalten andere Apps diese Tastenkombination."
   },
   "discordUrl": "https://discord.gg/VZdv3ZjhSq",
   "whatsAppUrl": "https://chat.whatsapp.com/FV0oTbCUWpILBYif7CP6UD",
