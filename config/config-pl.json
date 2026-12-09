@@ -8597,7 +8597,21 @@
         "updateSchedule": "Aktualizuj",
         "updateScheduleHelp": "Przekaż Claude te instrukcje, gdy zacznie.",
         "queuedEditUnsaved": "Naciśnij Aktualizuj, aby Claude otrzymał te zmiany przy starcie.",
-        "queuedEditSaved": "Zaktualizowano. Claude zacznie z tymi instrukcjami."
+        "queuedEditSaved": "Zaktualizowano. Claude zacznie z tymi instrukcjami.",
+        "sharedMemory": "Pamięć",
+        "sharedMemoryHelp": "Czego Claude nauczył się od ciebie i co dotyczy każdego przekazanego zadania i promptu nawyku. Otwórz, aby przeczytać lub zmienić.",
+        "sharedMemoryForEveryTask": "Wspólna pamięć (wszystkie zadania)",
+        "sharedMemoryForThisHabit": "Pamięć tego nawyku",
+        "sharedMemoryFileHeading": "# Co pamięta Claude\n\nLekcje, których nauczyłeś Claude’a i które dotyczą każdego przekazanego zadania i promptu nawyku. Claude dopisuje tu to, co poprawiasz lub prosisz go zapamiętać. Możesz też edytować ten plik.\n",
+        "habitMemoryHelp": "Czego Claude nauczył się od ciebie: wspólne lekcje i te dla tego nawyku. Claude czyta obie przed każdym uruchomieniem.",
+        "memorySheetTitle": "Pamięć Claude’a",
+        "memorySheetIntro": "Claude czyta obie przed każdym uruchomieniem: najpierw wspólną pamięć, potem pamięć tego nawyku. To, czego go uczysz, zapisuje we właściwej, a ty możesz edytować obie tutaj.",
+        "memorySharedSection": "Wspólna: wszystkie zadania i prompty nawyków",
+        "memoryHabitSection": "Tylko ten nawyk",
+        "memoryOpenInEditor": "Otwórz w edytorze",
+        "memorySheetSave": "Zapisz",
+        "memorySheetCancel": "Anuluj",
+        "memorySaveFailed": "Nie udało się zapisać. Otwórz w edytorze."
     },
     "browserExtensionCheckInfo": {
         "warningTitle": "Wyłącz '<EXTENSION>'",
