@@ -8938,6 +8938,7 @@
     "quickAddUndoHelp": "Annuler l'ajout de %@"
   },
   "editHabitsInfo": {
+    "habitsRegion": "Habitudes et routines",
     "title": "Modifier les habitudes",
     "afterCutoffBanner": "Ton heure limite est passée. Tu peux encore modifier les habitudes de ta routine du matin : en ajouter, en retirer, les réordonner ou les renommer, et changer leur durée et leur description. Les heures de début des routines, ton heure limite, la routine de ce soir, tes autres routines et les pauses restent verrouillées jusqu'à demain.",
     "timingTitle": "Horaires",
