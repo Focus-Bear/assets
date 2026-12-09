@@ -8634,7 +8634,16 @@
         "sharedMemoryHelp": "What Claude has learned from you that holds for every delegated task and habit prompt. Open it to read or change it.",
         "sharedMemoryForEveryTask": "Shared memory (every task)",
         "sharedMemoryForThisHabit": "This habit’s memory",
-        "sharedMemoryFileHeading": "# What Claude remembers\n\nLessons you taught Claude that hold for every delegated task and habit prompt. Claude adds to this file when you correct it or ask it to remember something. You can edit it too.\n"
+        "sharedMemoryFileHeading": "# What Claude remembers\n\nLessons you taught Claude that hold for every delegated task and habit prompt. Claude adds to this file when you correct it or ask it to remember something. You can edit it too.\n",
+        "habitMemoryHelp": "What Claude has learned from you: the shared lessons and this habit’s own. Claude reads both before every run.",
+        "memorySheetTitle": "Claude’s memory",
+        "memorySheetIntro": "Claude reads both before every run: the shared memory first, then this habit’s own. It adds what you teach it to the right one, and you can edit either here.",
+        "memorySharedSection": "Shared: every task and habit prompt",
+        "memoryHabitSection": "This habit only",
+        "memoryOpenInEditor": "Open in editor",
+        "memorySheetSave": "Save",
+        "memorySheetCancel": "Cancel",
+        "memorySaveFailed": "Couldn’t save. Try Open in editor instead."
     },
     "browserExtensionCheckInfo": {
         "warningTitle": "Turn off '<EXTENSION>'",

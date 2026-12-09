@@ -8602,7 +8602,16 @@
         "sharedMemoryHelp": "Was Claude von dir gelernt hat und für jede delegierte Aufgabe und jeden Gewohnheits-Prompt gilt. Öffne es, um es zu lesen oder zu ändern.",
         "sharedMemoryForEveryTask": "Gemeinsames Gedächtnis (alle Aufgaben)",
         "sharedMemoryForThisHabit": "Gedächtnis dieser Gewohnheit",
-        "sharedMemoryFileHeading": "# Was Claude sich merkt\n\nLektionen, die du Claude beigebracht hast und die für jede delegierte Aufgabe und jeden Gewohnheits-Prompt gelten. Claude ergänzt diese Datei, wenn du es korrigierst oder bittest, sich etwas zu merken. Du kannst sie auch selbst bearbeiten.\n"
+        "sharedMemoryFileHeading": "# Was Claude sich merkt\n\nLektionen, die du Claude beigebracht hast und die für jede delegierte Aufgabe und jeden Gewohnheits-Prompt gelten. Claude ergänzt diese Datei, wenn du es korrigierst oder bittest, sich etwas zu merken. Du kannst sie auch selbst bearbeiten.\n",
+        "habitMemoryHelp": "Was Claude von dir gelernt hat: die gemeinsamen Lektionen und die dieser Gewohnheit. Claude liest beide vor jedem Lauf.",
+        "memorySheetTitle": "Claudes Gedächtnis",
+        "memorySheetIntro": "Claude liest beide vor jedem Lauf: zuerst das gemeinsame Gedächtnis, dann das dieser Gewohnheit. Was du ihm beibringst, trägt es ins passende ein, und du kannst beide hier bearbeiten.",
+        "memorySharedSection": "Gemeinsam: alle Aufgaben und Gewohnheits-Prompts",
+        "memoryHabitSection": "Nur diese Gewohnheit",
+        "memoryOpenInEditor": "Im Editor öffnen",
+        "memorySheetSave": "Sichern",
+        "memorySheetCancel": "Abbrechen",
+        "memorySaveFailed": "Speichern fehlgeschlagen. Öffne es stattdessen im Editor."
     },
     "browserExtensionCheckInfo": {
         "warningTitle": "'<EXTENSION>' ausschalten",

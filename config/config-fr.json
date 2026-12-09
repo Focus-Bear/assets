@@ -8602,7 +8602,16 @@
         "sharedMemoryHelp": "Ce que Claude a appris de toi et qui vaut pour chaque tâche déléguée et chaque prompt d’habitude. Ouvre-le pour le lire ou le modifier.",
         "sharedMemoryForEveryTask": "Mémoire partagée (toutes les tâches)",
         "sharedMemoryForThisHabit": "Mémoire de cette habitude",
-        "sharedMemoryFileHeading": "# Ce dont Claude se souvient\n\nLes leçons que tu as apprises à Claude et qui valent pour chaque tâche déléguée et chaque prompt d’habitude. Claude complète ce fichier quand tu le corriges ou lui demandes de retenir quelque chose. Tu peux aussi le modifier.\n"
+        "sharedMemoryFileHeading": "# Ce dont Claude se souvient\n\nLes leçons que tu as apprises à Claude et qui valent pour chaque tâche déléguée et chaque prompt d’habitude. Claude complète ce fichier quand tu le corriges ou lui demandes de retenir quelque chose. Tu peux aussi le modifier.\n",
+        "habitMemoryHelp": "Ce que Claude a appris de toi : les leçons partagées et celles de cette habitude. Claude lit les deux avant chaque exécution.",
+        "memorySheetTitle": "Mémoire de Claude",
+        "memorySheetIntro": "Claude lit les deux avant chaque exécution : d’abord la mémoire partagée, puis celle de cette habitude. Il note ce que tu lui apprends au bon endroit, et tu peux modifier l’une ou l’autre ici.",
+        "memorySharedSection": "Partagée : toutes les tâches et prompts d’habitude",
+        "memoryHabitSection": "Cette habitude seulement",
+        "memoryOpenInEditor": "Ouvrir dans l’éditeur",
+        "memorySheetSave": "Enregistrer",
+        "memorySheetCancel": "Annuler",
+        "memorySaveFailed": "Échec de l’enregistrement. Ouvre-le plutôt dans l’éditeur."
     },
     "browserExtensionCheckInfo": {
         "warningTitle": "Désactive '<EXTENSION>'",
