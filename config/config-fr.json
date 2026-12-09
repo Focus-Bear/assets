@@ -5611,6 +5611,7 @@
     "eventProjectsLimit": "Un événement peut être associé à %d projets au maximum.",
     "eventLinkedProjectTaskHint": "Ici parce qu'elle est due ce jour-là dans l'un des projets de l'événement",
     "habitLinkedProjectTaskHint": "Ici parce qu'elle est due ce jour-là dans l'un des projets associés à l'habitude",
+    "habitTasksOverspill": "Les tâches demandent %1$@, mais %2$@ dure %3$@ — %4$@ de trop",
     "habitFieldLinkedProjects": "Projets associés",
     "habitLinkedProjectsHint": "Le jour où une tâche de l'un de ces projets est due, le Plan du jour la place sous cette habitude. Les tâches que vous avez placées vous-même restent où elles sont.",
     "habitLinkedProjectsEmpty": "Aucun projet actif à associer pour l'instant",

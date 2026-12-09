@@ -5608,6 +5608,7 @@
     "eventProjectsLimit": "Wydarzenie można powiązać z maksymalnie %d projektami.",
     "eventLinkedProjectTaskHint": "Tutaj, ponieważ termin przypada na ten dzień w jednym z projektów wydarzenia",
     "habitLinkedProjectTaskHint": "Tutaj, ponieważ termin przypada na ten dzień w jednym z projektów powiązanych z nawykiem",
+    "habitTasksOverspill": "Zadania wymagają %1$@, ale %2$@ trwa %3$@ — %4$@ za dużo",
     "habitFieldLinkedProjects": "Powiązane projekty",
     "habitLinkedProjectsHint": "W dniu, w którym przypada termin zadania z któregokolwiek z tych projektów, Plan dnia umieszcza je pod tym nawykiem. Zadania umieszczone przez Ciebie zostają tam, gdzie są.",
     "habitLinkedProjectsEmpty": "Nie ma jeszcze aktywnych projektów do powiązania",
