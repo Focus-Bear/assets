@@ -8614,7 +8614,10 @@
         "habitPromptStatusNotRun": "Not run yet",
         "habitPromptStatusNeedsApproval": "Approve the changed prompt",
         "habitPromptStatusCLIMissing": "Claude Code isn't installed",
-        "habitPromptStatusOffline": "Didn't run: offline"
+        "habitPromptStatusOffline": "Didn't run: offline",
+        "habitPromptMemory": "Memory",
+        "habitPromptMemoryHelp": "What Claude has learned about this prompt on earlier days. Open it to read or change it.",
+        "habitPromptMemoryHint": "Claude remembers between days. Correct it in the chat, or say “remember this”, and it notes it in this habit’s memory file for tomorrow."
     },
     "browserExtensionCheckInfo": {
         "warningTitle": "Turn off '<EXTENSION>'",

@@ -8624,7 +8624,10 @@
         "habitPromptStatusNotRun": "Aún no se ha ejecutado",
         "habitPromptStatusNeedsApproval": "Aprueba el prompt modificado",
         "habitPromptStatusCLIMissing": "Claude Code no está instalado",
-        "habitPromptStatusOffline": "No se ejecutó: sin conexión"
+        "habitPromptStatusOffline": "No se ejecutó: sin conexión",
+        "habitPromptMemory": "Memoria",
+        "habitPromptMemoryHelp": "Lo que Claude ha aprendido sobre este prompt en días anteriores. Ábrelo para leerlo o cambiarlo.",
+        "habitPromptMemoryHint": "Claude recuerda de un día para otro. Corrígelo en el chat o dile “recuerda esto”, y lo anotará en el archivo de memoria de este hábito para mañana."
     },
     "browserExtensionCheckInfo": {
         "warningTitle": "Desactiva '<EXTENSION>'",

@@ -8582,7 +8582,10 @@
         "habitPromptStatusNotRun": "Noch nicht ausgeführt",
         "habitPromptStatusNeedsApproval": "Geänderten Prompt freigeben",
         "habitPromptStatusCLIMissing": "Claude Code ist nicht installiert",
-        "habitPromptStatusOffline": "Nicht ausgeführt: offline"
+        "habitPromptStatusOffline": "Nicht ausgeführt: offline",
+        "habitPromptMemory": "Gedächtnis",
+        "habitPromptMemoryHelp": "Was Claude an früheren Tagen über diesen Prompt gelernt hat. Öffne es, um es zu lesen oder zu ändern.",
+        "habitPromptMemoryHint": "Claude erinnert sich von Tag zu Tag. Korrigiere es im Chat oder sag „merk dir das“, und es notiert es für morgen in der Gedächtnisdatei dieser Gewohnheit."
     },
     "browserExtensionCheckInfo": {
         "warningTitle": "'<EXTENSION>' ausschalten",
