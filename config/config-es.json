@@ -8639,7 +8639,12 @@
         "updateSchedule": "Actualizar",
         "updateScheduleHelp": "Dale a Claude estas instrucciones cuando empiece.",
         "queuedEditUnsaved": "Pulsa Actualizar para que Claude reciba estos cambios cuando empiece.",
-        "queuedEditSaved": "Actualizado. Claude empezará con estas instrucciones."
+        "queuedEditSaved": "Actualizado. Claude empezará con estas instrucciones.",
+        "sharedMemory": "Memoria",
+        "sharedMemoryHelp": "Lo que Claude ha aprendido de ti y sirve para cada tarea delegada y cada prompt de hábito. Ábrelo para leerlo o cambiarlo.",
+        "sharedMemoryForEveryTask": "Memoria compartida (todas las tareas)",
+        "sharedMemoryForThisHabit": "Memoria de este hábito",
+        "sharedMemoryFileHeading": "# Lo que Claude recuerda\n\nLecciones que le enseñaste a Claude y que sirven para cada tarea delegada y cada prompt de hábito. Claude añade aquí lo que le corriges o le pides que recuerde. También puedes editarlo tú.\n"
     },
     "browserExtensionCheckInfo": {
         "warningTitle": "Desactiva '<EXTENSION>'",
