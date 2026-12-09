@@ -1,4 +1,21 @@
 {
+  "cancelSubscriptionInfo": {
+    "buttonTitle": "Cancelar suscripción",
+    "confirmTitle": "¿Cancelar tu suscripción?",
+    "confirmMessage": "Tu suscripción dejará de renovarse. Mantendrás el acceso completo hasta el {date} y no se te volverá a cobrar.",
+    "confirmMessageNoDate": "Tu suscripción dejará de renovarse al final del período de facturación actual. No se te volverá a cobrar.",
+    "reasonPlaceholder": "Opcional: cuéntanos por qué cancelas",
+    "confirmButton": "Cancelar suscripción",
+    "keepButton": "Mantener suscripción",
+    "successMessage": "Tu suscripción está cancelada. Mantendrás el acceso hasta el {date}.",
+    "successMessageNoDate": "Tu suscripción está cancelada. Mantendrás el acceso hasta el final del período de facturación actual.",
+    "alreadyCancelledMessage": "Tu suscripción ya está cancelada. Mantendrás el acceso hasta el {date}.",
+    "errorMessage": "No pudimos cancelar tu suscripción. Inténtalo de nuevo o escribe a support@focusbear.io y la cancelaremos por ti.",
+    "appStoreMessage": "Te suscribiste a través de App Store. Apple solo permite cancelarla allí.",
+    "appStoreButton": "Gestionar en App Store",
+    "playStoreMessage": "Te suscribiste a través de Google Play. Cancélala en Google Play.",
+    "playStoreButton": "Gestionar en Google Play"
+  },
   "afterCutoffRoutineLockInfo": {
     "title": "El horario de tus rutinas está bloqueado hasta mañana",
     "bannerText": "Ya pasó tu hora límite. Aún puedes cambiar los hábitos de tu rutina de la mañana: añadirlos, quitarlos, reordenarlos o renombrarlos, y cambiar su duración y su descripción. Las horas de inicio de las rutinas, tu hora límite, la rutina de esta noche, tus otras rutinas y los descansos quedan bloqueados hasta mañana, y los cambios en ellos se deshacen al guardar.",
