@@ -7021,6 +7021,8 @@
         "joinFailedBody": "The class focus session is no longer active or could not be joined. Please ask your teacher to start it again.",
         "sessionEndedTitle": "Class focus session ended",
         "sessionEndedBody": "Your teacher has ended the class focus session.",
+        "sessionEndedNoBlockingPeriodBody": "Focus Bear is off during <PERIOD> — your school's assessment conditions apply.",
+        "sessionEndedNoBlockingPeriodUnnamedBody": "Focus Bear is off for an assessment period — your school's assessment conditions apply.",
         "lockedAlertTitle": "This session is controlled by your teacher",
         "lockedAlertBody": "You can't stop or pause this focus session early. It ends when your teacher ends it or the scheduled finish time is reached. Need an app or website unlocked? Send your teacher an unlock request.",
         "buttonRequestUnlock": "Request unlock",
