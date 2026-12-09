@@ -8981,6 +8981,7 @@
     "quickAddUndoHelp": "Cofnij dodanie %@"
   },
   "editHabitsInfo": {
+    "habitsRegion": "Nawyki i rutyny",
     "title": "Edytuj nawyki",
     "afterCutoffBanner": "Minęła Twoja godzina graniczna. Nadal możesz zmieniać nawyki porannej rutyny: dodawać, usuwać, zmieniać kolejność lub nazwy oraz zmieniać ich czas trwania i opisy. Godziny rozpoczęcia rutyn, Twoja godzina graniczna, dzisiejsza wieczorna rutyna, pozostałe rutyny i przerwy są zablokowane do jutra.",
     "timingTitle": "Godziny",

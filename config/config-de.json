@@ -8981,6 +8981,7 @@
     "quickAddUndoHelp": "Hinzufügen von %@ rückgängig machen"
   },
   "editHabitsInfo": {
+    "habitsRegion": "Gewohnheiten und Routinen",
     "title": "Gewohnheiten bearbeiten",
     "afterCutoffBanner": "Deine Schlusszeit ist vorbei. Du kannst die Gewohnheiten deiner Morgenroutine weiterhin ändern: hinzufügen, entfernen, umsortieren oder umbenennen und ihre Dauer und Beschreibung ändern. Die Startzeiten der Routinen, deine Schlusszeit, die heutige Abendroutine, deine anderen Routinen und die Pausen bleiben bis morgen gesperrt.",
     "timingTitle": "Zeiten",
