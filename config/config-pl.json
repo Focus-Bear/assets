@@ -5443,6 +5443,7 @@
     "tasksSnoozeTitle": "Przenieś zadanie na…",
     "tasksSnoozePlaceholder": "np. 2d, -1d, wt, jutro",
     "tasksSnoozeHelp": "2d = za 2 dni · 2w = za 2 tygodnie · wt = najbliższy wtorek · jutro = jutro · -1d = dzień wcześniej",
+    "tasksSnoozeTimeHelp": "30m = za 30 minut · 2h = za 2 godziny · 1h30m = za 90 minut",
     "tasksSnoozeConfirm": "Przenieś",
     "tasksSnoozeCancel": "Anuluj",
     "tasksSnoozeSmart": "Wybierz za mnie dobry moment",

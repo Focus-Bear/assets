@@ -5446,6 +5446,7 @@
     "tasksSnoozeTitle": "Déplacer la tâche au…",
     "tasksSnoozePlaceholder": "ex. 2d, -1d, mar, dem",
     "tasksSnoozeHelp": "2d = dans 2 jours · 2w = dans 2 semaines · mar = mardi prochain · dem = demain · -1d = un jour plus tôt",
+    "tasksSnoozeTimeHelp": "30m = dans 30 minutes · 2h = dans 2 heures · 1h30m = dans 90 minutes",
     "tasksSnoozeConfirm": "Déplacer",
     "tasksSnoozeCancel": "Annuler",
     "tasksSnoozeSmart": "Choisis un bon moment pour moi",
