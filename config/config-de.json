@@ -8597,7 +8597,11 @@
         "updateSchedule": "Aktualisieren",
         "updateScheduleHelp": "Claude bekommt diese Anweisungen, wenn es startet.",
         "queuedEditUnsaved": "Drücke „Aktualisieren“, damit Claude diese Änderungen beim Start bekommt.",
-        "queuedEditSaved": "Aktualisiert. Claude startet mit diesen Anweisungen."
+        "queuedEditSaved": "Aktualisiert. Claude startet mit diesen Anweisungen.",
+        "modelFallbackContinued": "<MODEL>-Limit erreicht – mit <FALLBACK> fortgesetzt bis <TIME>",
+        "modelFallbackActive": "<MODEL>-Limit erreicht – <FALLBACK> wird verwendet bis <TIME>",
+        "modelFallbackBothLimited": "Claude konnte das nicht erledigen: Dein <MODEL>-Limit (wird <TIME> zurückgesetzt) und dein <FALLBACK>-Limit (wird <FALLBACK_TIME> zurückgesetzt) sind beide aufgebraucht.",
+        "modelLimitResetUnknown": "bald"
     },
     "browserExtensionCheckInfo": {
         "warningTitle": "'<EXTENSION>' ausschalten",

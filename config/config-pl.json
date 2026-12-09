@@ -8597,7 +8597,11 @@
         "updateSchedule": "Aktualizuj",
         "updateScheduleHelp": "Przekaż Claude te instrukcje, gdy zacznie.",
         "queuedEditUnsaved": "Naciśnij Aktualizuj, aby Claude otrzymał te zmiany przy starcie.",
-        "queuedEditSaved": "Zaktualizowano. Claude zacznie z tymi instrukcjami."
+        "queuedEditSaved": "Zaktualizowano. Claude zacznie z tymi instrukcjami.",
+        "modelFallbackContinued": "Osiągnięto limit <MODEL> — kontynuowano z <FALLBACK> do <TIME>",
+        "modelFallbackActive": "Osiągnięto limit <MODEL> — używany jest <FALLBACK> do <TIME>",
+        "modelFallbackBothLimited": "Claude nie mógł tego zrobić: twój limit <MODEL> (odnowi się <TIME>) i limit <FALLBACK> (odnowi się <FALLBACK_TIME>) są wyczerpane.",
+        "modelLimitResetUnknown": "wkrótce"
     },
     "browserExtensionCheckInfo": {
         "warningTitle": "Wyłącz '<EXTENSION>'",

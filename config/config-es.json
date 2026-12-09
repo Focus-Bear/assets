@@ -8639,7 +8639,11 @@
         "updateSchedule": "Actualizar",
         "updateScheduleHelp": "Dale a Claude estas instrucciones cuando empiece.",
         "queuedEditUnsaved": "Pulsa Actualizar para que Claude reciba estos cambios cuando empiece.",
-        "queuedEditSaved": "Actualizado. Claude empezará con estas instrucciones."
+        "queuedEditSaved": "Actualizado. Claude empezará con estas instrucciones.",
+        "modelFallbackContinued": "Límite de <MODEL> alcanzado: se continuó con <FALLBACK> hasta el <TIME>",
+        "modelFallbackActive": "Límite de <MODEL> alcanzado: se usa <FALLBACK> hasta el <TIME>",
+        "modelFallbackBothLimited": "Claude no pudo hacer esto: tu límite de <MODEL> (se restablece el <TIME>) y tu límite de <FALLBACK> (se restablece el <FALLBACK_TIME>) están agotados.",
+        "modelLimitResetUnknown": "pronto"
     },
     "browserExtensionCheckInfo": {
         "warningTitle": "Desactiva '<EXTENSION>'",
