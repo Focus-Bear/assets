@@ -8405,6 +8405,15 @@
         "sleepStoppedNoticeText": "Aufnahme gespeichert – dein Computer ist in den Energiesparmodus gewechselt. Wenn das Meeting noch läuft, kannst du den Rest als neue Aufnahme aufnehmen."
     },
     "claudeDelegationInfo": {
+        "settingDescriptionWindows": "Fügt deinen Tagesplan-Aufgaben eine Schaltfläche „An Claude delegieren“ hinzu. Claude Code läuft auf diesem PC mit deinem eigenen Claude-Konto: Es stellt dir zuerst Fragen zur Aufgabe und arbeitet dann in einem eigenen Ordner daran.",
+        "cliMissingWindows": "Claude Code ist auf diesem PC nicht installiert.",
+        "safetyWorkWindows": "Sobald du auf Loslegen klickst, arbeitet Claude ohne nachzufragen in seinem Arbeitsordner. Focus Bear fragt dich jedes Mal zuerst, bevor Claude jemandem außerhalb deiner Organisation eine E-Mail oder Nachricht schickt, etwas löscht oder einen Force-Push auf einen Hauptbranch macht.",
+        "safetyAccountWindows": "Claude nutzt dein eigenes Claude-Code-Konto und deinen Tarif und nie die Administratorrechte von Focus Bear.",
+        "earlierConversationWindows": "Diese Aufgabe wurde schon einmal delegiert. Das Gespräch wird hier nicht angezeigt, aber Claude hat es noch: Mach unten weiter.",
+        "interruptedWindows": "Focus Bear wurde geschlossen, während Claude arbeitete. Setze fort, damit es weitermacht.",
+        "habitPromptDescriptionWindows": "Claude führt das im Hintergrund aus, wenn die Routine beginnt. Wenn du diese Gewohnheit erreichst, wartet die Antwort hinter der Claude-Schaltfläche oben im Gewohnheits-Player, und du kannst dort weiterchatten.",
+        "habitPromptCLIMissingWindows": "Claude Code ist auf diesem PC nicht installiert, daher läuft dieser Prompt nicht. Installiere es über claude.com/claude-code.",
+        "habitPromptNeedsApprovalBodyWindows": "Er wurde außerhalb dieses PCs geändert. Claude führt ihn erst aus, wenn du ihn gelesen und hier freigegeben hast.",
         "settingTitle": "Aufgaben an Claude delegieren erlauben",
         "settingDescription": "Fügt deinen Tagesplan-Aufgaben eine Schaltfläche „An Claude delegieren“ hinzu. Claude Code läuft auf diesem Mac mit deinem eigenen Claude-Konto: Es stellt dir zuerst Fragen zur Aufgabe und arbeitet dann in einem Ordner deiner Wahl daran.",
         "cliMissing": "Claude Code ist auf diesem Mac nicht installiert.",

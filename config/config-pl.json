@@ -8405,6 +8405,15 @@
         "sleepStoppedNoticeText": "Nagranie zapisane — komputer przeszedł w stan uśpienia. Jeśli spotkanie nadal trwa, możesz nagrać resztę jako nowe nagranie."
     },
     "claudeDelegationInfo": {
+        "settingDescriptionWindows": "Dodaje przycisk „Przekaż Claude'owi” do zadań w Planie dnia. Claude Code działa na tym komputerze z twoim własnym kontem Claude: najpierw zadaje pytania o zadanie, a potem pracuje nad nim we własnym folderze.",
+        "cliMissingWindows": "Claude Code nie jest zainstalowany na tym komputerze.",
+        "safetyWorkWindows": "Po kliknięciu Zacznij pracę Claude pracuje bez pytania, w swoim folderze roboczym. Focus Bear za każdym razem najpierw pyta ciebie, zanim Claude wyśle e-mail lub wiadomość do kogoś spoza twojej organizacji, cokolwiek usunie albo wymusi push na główną gałąź.",
+        "safetyAccountWindows": "Claude korzysta z twojego własnego konta i planu Claude Code i nigdy z uprawnień administratora Focus Bear.",
+        "earlierConversationWindows": "To zadanie zostało już wcześniej przekazane. Tamta rozmowa nie jest tu pokazana, ale Claude nadal ją ma: kontynuuj poniżej.",
+        "interruptedWindows": "Focus Bear został zamknięty, gdy Claude pracował. Wznów, aby kontynuował.",
+        "habitPromptDescriptionWindows": "Claude uruchamia go w tle, gdy zaczyna się rutyna. Gdy dojdziesz do tego nawyku, odpowiedź będzie czekać pod przyciskiem Claude u góry odtwarzacza nawyków i możesz tam dalej rozmawiać.",
+        "habitPromptCLIMissingWindows": "Claude Code nie jest zainstalowany na tym komputerze, więc ten prompt się nie uruchomi. Zainstaluj go ze strony claude.com/claude-code.",
+        "habitPromptNeedsApprovalBodyWindows": "Został zmieniony poza tym komputerem. Claude go nie uruchomi, dopóki go nie przeczytasz i nie zatwierdzisz tutaj.",
         "settingTitle": "Zezwalaj na przekazywanie zadań Claude'owi",
         "settingDescription": "Dodaje przycisk „Przekaż Claude'owi” do zadań w Planie dnia. Claude Code działa na tym Macu z twoim własnym kontem Claude: najpierw zadaje pytania o zadanie, a potem pracuje nad nim w wybranym przez ciebie folderze.",
         "cliMissing": "Claude Code nie jest zainstalowany na tym Macu.",

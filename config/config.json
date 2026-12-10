@@ -8437,6 +8437,15 @@
         "sleepStoppedNoticeText": "Recording saved — your computer went to sleep. If the meeting is still going, you can record the rest as a new recording."
     },
     "claudeDelegationInfo": {
+        "settingDescriptionWindows": "Adds a “Delegate to Claude” button to your Day Plan tasks. Claude Code runs on this PC with your own Claude account: it asks you questions about the task first, then works on it in its own folder.",
+        "cliMissingWindows": "Claude Code isn't installed on this PC.",
+        "safetyWorkWindows": "After you press Start work, Claude works without asking, in its working folder. Focus Bear asks you first, every time, before Claude emails or messages anyone outside your organisation, deletes anything, or force-pushes a main branch.",
+        "safetyAccountWindows": "Claude uses your own Claude Code account and plan, and never Focus Bear's administrator rights.",
+        "earlierConversationWindows": "This task was delegated earlier. That conversation isn't shown here, but Claude still has it: carry on below.",
+        "interruptedWindows": "Focus Bear closed while Claude was working. Resume to let it carry on.",
+        "habitPromptDescriptionWindows": "Claude runs this in the background when the routine starts. When you reach this habit, its answer is waiting behind the Claude button at the top of the habit player, and you can keep chatting there.",
+        "habitPromptCLIMissingWindows": "Claude Code isn't installed on this PC, so this prompt won't run. Install it from claude.com/claude-code.",
+        "habitPromptNeedsApprovalBodyWindows": "It was changed outside this PC. Claude won't run it until you've read it and approved it here.",
         "settingTitle": "Allow delegating tasks to Claude",
         "settingDescription": "Adds a “Delegate to Claude” button to your Day Plan tasks. Claude Code runs on this Mac with your own Claude account: it asks you questions about the task first, then works on it in a folder you choose.",
         "cliMissing": "Claude Code isn't installed on this Mac.",
