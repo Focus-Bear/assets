@@ -4420,7 +4420,8 @@
         "chipPlanned": "Planned",
         "accessibilityDueChip": "Due <DATE>",
         "accessibilityPlannedChip": "In today's Day Plan",
-      "headingProjects": "Projects"
+      "headingProjects": "Projects",
+      "warningVagueIntention": "Could you add more details to your focus goal? “<GOAL>” is a bit unclear."
     },
     "achieveWithFocusBearVcInfo":{
         "title": "What would you like to improve in your life by using Focus Bear?",

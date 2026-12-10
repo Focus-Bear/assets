@@ -3987,7 +3987,8 @@
     "chipDueOverdue": "En retard",
     "chipPlanned": "Prévue",
     "accessibilityDueChip": "Échéance : <DATE>",
-    "accessibilityPlannedChip": "Dans le Plan du jour d'aujourd’hui"
+    "accessibilityPlannedChip": "Dans le Plan du jour d'aujourd’hui",
+    "warningVagueIntention": "Pourrais-tu préciser ton objectif de concentration ? « <GOAL> » est un peu vague."
   },
   "achieveWithFocusBearVcInfo": {
     "title": "Qu'aimerais-tu améliorer dans ta vie en utilisant Focus Bear ?",
