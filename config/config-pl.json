@@ -9048,8 +9048,7 @@
       "waterPlantsDuration": "1 min 30 s",
       "habitReward": "+3",
       "gotIt": "Rozumiem",
-      "back": "Wstecz",
-      "skip": "Pomiń"
+      "back": "Wstecz"
     }
   }
 }
