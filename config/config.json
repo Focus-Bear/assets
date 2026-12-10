@@ -9078,9 +9078,6 @@
     "ok": "OK",
     "smallTitle": "Focus Bear",
     "stillConfused": "I’m still confused – why do I need hats?",
-    "earnedTitle": "Hats earned:",
-    "earnedGreeting": "Nice work!",
-    "earnedLine": "{emoji} {name}: +{hats}",
     "earnedOthers": "Everything else: +{hats}",
     "story": {
       "windowTitle": "Why do I need hats?",

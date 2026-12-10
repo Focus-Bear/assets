@@ -9018,9 +9018,6 @@
     "ok": "OK",
     "smallTitle": "Focus Bear",
     "stillConfused": "Nadal nie rozumiem – po co mi kapelusze?",
-    "earnedTitle": "Zdobyte kapelusze:",
-    "earnedGreeting": "Świetna robota!",
-    "earnedLine": "{emoji} {name}: +{hats}",
     "earnedOthers": "Wszystko inne: +{hats}",
     "story": {
       "windowTitle": "Po co mi kapelusze?",

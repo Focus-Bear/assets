@@ -9018,9 +9018,6 @@
     "ok": "OK",
     "smallTitle": "Focus Bear",
     "stillConfused": "Ich verstehe es immer noch nicht – wozu brauche ich Hüte?",
-    "earnedTitle": "Verdiente Hüte:",
-    "earnedGreeting": "Gut gemacht!",
-    "earnedLine": "{emoji} {name}: +{hats}",
     "earnedOthers": "Alles andere: +{hats}",
     "story": {
       "windowTitle": "Wozu brauche ich Hüte?",

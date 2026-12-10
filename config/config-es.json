@@ -9088,9 +9088,6 @@
     "ok": "OK",
     "smallTitle": "Focus Bear",
     "stillConfused": "Sigo sin entenderlo: ¿por qué necesito sombreros?",
-    "earnedTitle": "Sombreros ganados:",
-    "earnedGreeting": "¡Buen trabajo!",
-    "earnedLine": "{emoji} {name}: +{hats}",
     "earnedOthers": "Todo lo demás: +{hats}",
     "story": {
       "windowTitle": "¿Por qué necesito sombreros?",

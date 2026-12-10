@@ -9018,9 +9018,6 @@
     "ok": "OK",
     "smallTitle": "Focus Bear",
     "stillConfused": "Je ne comprends toujours pas : pourquoi ai-je besoin de chapeaux ?",
-    "earnedTitle": "Chapeaux gagnés :",
-    "earnedGreeting": "Bien joué !",
-    "earnedLine": "{emoji} {name} : +{hats}",
     "earnedOthers": "Tout le reste : +{hats}",
     "story": {
       "windowTitle": "Pourquoi ai-je besoin de chapeaux ?",
