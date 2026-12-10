@@ -8474,6 +8474,7 @@
         "waitingForApproval": "Waiting for your approval",
         "youAllowed": "You allowed: <TOOL>",
         "youDenied": "You denied: <TOOL>",
+        "approvalAfterInputClosed": "Claude's next step needed your approval after its turn had ended, so Claude Code turned it down before it reached you. You didn't decline anything: Claude will try it again.",
         "notificationTitle": "Claude needs your approval",
         "notificationBody": "<TASK>: <REQUEST>",
         "instructionsLabel": "Anything Claude should know? (optional)",

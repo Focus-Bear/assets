@@ -8442,6 +8442,7 @@
         "waitingForApproval": "Czeka na twoją zgodę",
         "youAllowed": "Zezwolono: <TOOL>",
         "youDenied": "Odmówiono: <TOOL>",
+        "approvalAfterInputClosed": "Kolejny krok Claude wymagał Twojej zgody już po zakończeniu jego tury, więc Claude Code odrzucił go, zanim do Ciebie dotarł. Niczego nie odrzuciłeś: Claude spróbuje ponownie.",
         "notificationTitle": "Claude potrzebuje twojej zgody",
         "notificationBody": "<TASK>: <REQUEST>",
         "instructionsLabel": "Coś, o czym Claude powinien wiedzieć? (opcjonalnie)",
