@@ -62,7 +62,12 @@
     "importUnclearLowConfidence": "No se pudieron identificar las columnas de este archivo. Elígelas abajo.",
     "importUnclearAiUnavailable": "No se pudieron identificar las columnas automáticamente. Elígelas abajo.",
     "importUpdatingColumns": "Actualizando…",
-    "importNoTasksWithColumns": "Aún no hay tareas. Elige la columna que tiene los nombres de las tareas."
+    "importNoTasksWithColumns": "Aún no hay tareas. Elige la columna que tiene los nombres de las tareas.",
+    "importDueWithPhrase": "Vence el <DATE> (<PHRASE>)",
+    "importNewProject": "Se creará el proyecto nuevo <NAMES>.",
+    "importNewProjects": "Se crearán los proyectos nuevos <NAMES>.",
+    "importCreateProjectsToggle": "Crear los proyectos que aún no existen",
+    "importProjectCreateFailed": "No se pudo crear el proyecto <NAME>, así que no se importó ninguna tarea. Vuelve a intentarlo o desmarca «Crear los proyectos que aún no existen»."
   },
   "afterCutoffRoutineLockInfo": {
     "title": "El horario de tus rutinas está bloqueado hasta mañana",

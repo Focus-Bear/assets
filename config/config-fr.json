@@ -62,7 +62,12 @@
     "importUnclearLowConfidence": "Impossible d'identifier les colonnes de ce fichier. Choisissez-les ci-dessous.",
     "importUnclearAiUnavailable": "Impossible d'identifier les colonnes automatiquement. Choisissez-les ci-dessous.",
     "importUpdatingColumns": "Mise à jour…",
-    "importNoTasksWithColumns": "Pas encore de tâches. Choisissez la colonne qui contient les noms des tâches."
+    "importNoTasksWithColumns": "Pas encore de tâches. Choisissez la colonne qui contient les noms des tâches.",
+    "importDueWithPhrase": "Échéance le <DATE> (<PHRASE>)",
+    "importNewProject": "Le nouveau projet <NAMES> sera créé.",
+    "importNewProjects": "Les nouveaux projets <NAMES> seront créés.",
+    "importCreateProjectsToggle": "Créer les projets qui n'existent pas encore",
+    "importProjectCreateFailed": "Impossible de créer le projet <NAME>, aucune tâche n'a donc été importée. Réessayez, ou décochez « Créer les projets qui n'existent pas encore »."
   },
   "afterCutoffRoutineLockInfo": {
     "title": "Les horaires de tes routines sont verrouillés jusqu'à demain",

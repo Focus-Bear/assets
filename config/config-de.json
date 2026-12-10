@@ -62,7 +62,12 @@
     "importUnclearLowConfidence": "Die Spalten dieser Datei konnten nicht ermittelt werden. Wähle sie unten aus.",
     "importUnclearAiUnavailable": "Die Spalten konnten nicht automatisch ermittelt werden. Wähle sie unten aus.",
     "importUpdatingColumns": "Wird aktualisiert…",
-    "importNoTasksWithColumns": "Noch keine Aufgaben. Wähle die Spalte mit den Aufgabennamen."
+    "importNoTasksWithColumns": "Noch keine Aufgaben. Wähle die Spalte mit den Aufgabennamen.",
+    "importDueWithPhrase": "Fällig am <DATE> (<PHRASE>)",
+    "importNewProject": "Das neue Projekt <NAMES> wird angelegt.",
+    "importNewProjects": "Die neuen Projekte <NAMES> werden angelegt.",
+    "importCreateProjectsToggle": "Projekte anlegen, die es noch nicht gibt",
+    "importProjectCreateFailed": "Das Projekt <NAME> konnte nicht angelegt werden, daher wurden keine Aufgaben importiert. Versuche es erneut oder entferne das Häkchen bei „Projekte anlegen, die es noch nicht gibt“."
   },
   "afterCutoffRoutineLockInfo": {
     "title": "Die Zeiten deiner Routinen sind bis morgen gesperrt",

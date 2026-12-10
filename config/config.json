@@ -62,7 +62,12 @@
     "importUnclearLowConfidence": "Couldn't work out this file's columns. Choose them below.",
     "importUnclearAiUnavailable": "Couldn't work out the columns automatically. Choose them below.",
     "importUpdatingColumns": "Updating…",
-    "importNoTasksWithColumns": "No tasks yet. Choose the column that has the task names."
+    "importNoTasksWithColumns": "No tasks yet. Choose the column that has the task names.",
+    "importDueWithPhrase": "Due <DATE> (<PHRASE>)",
+    "importNewProject": "New project <NAMES> will be created.",
+    "importNewProjects": "New projects <NAMES> will be created.",
+    "importCreateProjectsToggle": "Create projects that don't exist yet",
+    "importProjectCreateFailed": "Couldn't create the project <NAME>, so no tasks were imported. Try again, or untick “Create projects that don't exist yet”."
   },
   "afterCutoffRoutineLockInfo": {
     "title": "Routine timing is locked until tomorrow",

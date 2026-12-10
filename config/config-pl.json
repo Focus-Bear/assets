@@ -62,7 +62,12 @@
     "importUnclearLowConfidence": "Nie udało się ustalić kolumn tego pliku. Wybierz je poniżej.",
     "importUnclearAiUnavailable": "Nie udało się automatycznie ustalić kolumn. Wybierz je poniżej.",
     "importUpdatingColumns": "Aktualizowanie…",
-    "importNoTasksWithColumns": "Brak zadań. Wybierz kolumnę z nazwami zadań."
+    "importNoTasksWithColumns": "Brak zadań. Wybierz kolumnę z nazwami zadań.",
+    "importDueWithPhrase": "Termin: <DATE> (<PHRASE>)",
+    "importNewProject": "Zostanie utworzony nowy projekt <NAMES>.",
+    "importNewProjects": "Zostaną utworzone nowe projekty <NAMES>.",
+    "importCreateProjectsToggle": "Utwórz projekty, których jeszcze nie ma",
+    "importProjectCreateFailed": "Nie udało się utworzyć projektu <NAME>, więc nie zaimportowano żadnych zadań. Spróbuj ponownie albo odznacz „Utwórz projekty, których jeszcze nie ma”."
   },
   "afterCutoffRoutineLockInfo": {
     "title": "Godziny twoich rutyn są zablokowane do jutra",
