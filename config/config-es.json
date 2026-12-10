@@ -8447,6 +8447,15 @@
         "sleepStoppedNoticeText": "Grabación guardada: tu equipo entró en suspensión. Si la reunión sigue en curso, puedes grabar el resto como una grabación nueva."
     },
     "claudeDelegationInfo": {
+        "settingDescriptionWindows": "Añade un botón “Delegar a Claude” a las tareas de tu Plan del día. Claude Code se ejecuta en este PC con tu propia cuenta de Claude: primero te hace preguntas sobre la tarea y luego trabaja en ella en su propia carpeta.",
+        "cliMissingWindows": "Claude Code no está instalado en este PC.",
+        "safetyWorkWindows": "Cuando pulses Empezar, Claude trabaja sin preguntar, en su carpeta de trabajo. Focus Bear te pregunta primero, siempre, antes de que Claude envíe un correo o un mensaje a alguien de fuera de tu organización, elimine algo o fuerce un push a una rama principal.",
+        "safetyAccountWindows": "Claude usa tu propia cuenta y tu plan de Claude Code, y nunca los permisos de administrador de Focus Bear.",
+        "earlierConversationWindows": "Esta tarea ya se delegó antes. Esa conversación no se muestra aquí, pero Claude la conserva: continúa abajo.",
+        "interruptedWindows": "Focus Bear se cerró mientras Claude trabajaba. Reanuda para que continúe.",
+        "habitPromptDescriptionWindows": "Claude lo ejecuta en segundo plano cuando empieza la rutina. Cuando llegues a este hábito, su respuesta te estará esperando tras el botón Claude, en la parte superior del reproductor de hábitos, y podrás seguir conversando allí.",
+        "habitPromptCLIMissingWindows": "Claude Code no está instalado en este PC, así que este prompt no se ejecutará. Instálalo desde claude.com/claude-code.",
+        "habitPromptNeedsApprovalBodyWindows": "Se cambió fuera de este PC. Claude no lo ejecutará hasta que lo leas y lo apruebes aquí.",
         "settingTitle": "Permitir delegar tareas a Claude",
         "settingDescription": "Añade un botón “Delegar a Claude” a las tareas de tu Plan del día. Claude Code se ejecuta en este Mac con tu propia cuenta de Claude: primero te hace preguntas sobre la tarea y luego trabaja en ella en una carpeta que tú eliges.",
         "cliMissing": "Claude Code no está instalado en este Mac.",

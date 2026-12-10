@@ -8405,6 +8405,15 @@
         "sleepStoppedNoticeText": "Enregistrement sauvegardé — votre ordinateur s'est mis en veille. Si la réunion continue, vous pouvez enregistrer la suite dans un nouvel enregistrement."
     },
     "claudeDelegationInfo": {
+        "settingDescriptionWindows": "Ajoute un bouton « Déléguer à Claude » aux tâches de ton Plan de la journée. Claude Code s'exécute sur ce PC avec ton propre compte Claude : il te pose d'abord des questions sur la tâche, puis y travaille dans son propre dossier.",
+        "cliMissingWindows": "Claude Code n'est pas installé sur ce PC.",
+        "safetyWorkWindows": "Quand tu appuies sur Commencer, Claude travaille sans demander, dans son dossier de travail. Focus Bear te demande d'abord, à chaque fois, avant que Claude envoie un e-mail ou un message à quelqu'un d'extérieur à ton organisation, supprime quoi que ce soit ou force un push sur une branche principale.",
+        "safetyAccountWindows": "Claude utilise ton propre compte et ton abonnement Claude Code, et jamais les droits d'administrateur de Focus Bear.",
+        "earlierConversationWindows": "Cette tâche a déjà été déléguée. Cette conversation n'est pas affichée ici, mais Claude l'a toujours : continue ci-dessous.",
+        "interruptedWindows": "Focus Bear s'est fermé pendant que Claude travaillait. Reprends pour qu'il continue.",
+        "habitPromptDescriptionWindows": "Claude l’exécute en arrière-plan quand la routine commence. Quand tu arrives à cette habitude, sa réponse t’attend derrière le bouton Claude, en haut du lecteur d’habitudes, et tu peux y continuer la discussion.",
+        "habitPromptCLIMissingWindows": "Claude Code n’est pas installé sur ce PC, donc ce prompt ne s’exécutera pas. Installe-le depuis claude.com/claude-code.",
+        "habitPromptNeedsApprovalBodyWindows": "Il a été modifié en dehors de ce PC. Claude ne l’exécutera pas avant que tu l’aies lu et approuvé ici.",
         "settingTitle": "Autoriser la délégation de tâches à Claude",
         "settingDescription": "Ajoute un bouton « Déléguer à Claude » aux tâches de ton Plan de la journée. Claude Code s'exécute sur ce Mac avec ton propre compte Claude : il te pose d'abord des questions sur la tâche, puis y travaille dans un dossier que tu choisis.",
         "cliMissing": "Claude Code n'est pas installé sur ce Mac.",
