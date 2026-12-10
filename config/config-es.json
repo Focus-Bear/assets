@@ -8484,6 +8484,7 @@
         "waitingForApproval": "Esperando tu aprobación",
         "youAllowed": "Permitiste: <TOOL>",
         "youDenied": "Rechazaste: <TOOL>",
+        "approvalAfterInputClosed": "El siguiente paso de Claude necesitaba tu aprobación después de que terminara su turno, así que Claude Code lo rechazó antes de que te llegara. No rechazaste nada: Claude lo intentará de nuevo.",
         "notificationTitle": "Claude necesita tu aprobación",
         "notificationBody": "<TASK>: <REQUEST>",
         "instructionsLabel": "¿Algo que Claude deba saber? (opcional)",

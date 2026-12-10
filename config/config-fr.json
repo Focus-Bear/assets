@@ -8442,6 +8442,7 @@
         "waitingForApproval": "En attente de ton accord",
         "youAllowed": "Tu as autorisé : <TOOL>",
         "youDenied": "Tu as refusé : <TOOL>",
+        "approvalAfterInputClosed": "L'étape suivante de Claude demandait ton accord après la fin de son tour, donc Claude Code l'a refusée avant qu'elle t'arrive. Tu n'as rien refusé : Claude va réessayer.",
         "notificationTitle": "Claude a besoin de ton accord",
         "notificationBody": "<TASK> : <REQUEST>",
         "instructionsLabel": "Quelque chose que Claude devrait savoir ? (facultatif)",

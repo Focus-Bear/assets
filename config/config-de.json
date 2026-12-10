@@ -8442,6 +8442,7 @@
         "waitingForApproval": "Wartet auf deine Freigabe",
         "youAllowed": "Du hast erlaubt: <TOOL>",
         "youDenied": "Du hast abgelehnt: <TOOL>",
+        "approvalAfterInputClosed": "Claudes nächster Schritt brauchte deine Freigabe, nachdem sein Zug schon beendet war, deshalb hat Claude Code ihn abgelehnt, bevor er dich erreicht hat. Du hast nichts abgelehnt: Claude versucht es noch einmal.",
         "notificationTitle": "Claude braucht deine Freigabe",
         "notificationBody": "<TASK>: <REQUEST>",
         "instructionsLabel": "Sollte Claude noch etwas wissen? (optional)",
