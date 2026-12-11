@@ -292,7 +292,16 @@
         "portsDetected": "Puertos detectados: <PORTS>",
         "connectingWithPorts": "Conectando…\nPuertos detectados: <PORTS>",
         "noDeviceFound": "No se encontró ningún Botón de enfoque.\nPuertos detectados: <PORTS>\nConecta el dispositivo por USB y vuelve a hacer clic en Conectar.",
-        "stillConnecting": "Todavía conectando a <PORTS>…\nSi no termina, puede que otra app esté usando el dispositivo o que haya que volver a conectarlo. Haz clic en Cancelar para reintentar."
+        "stillConnecting": "Todavía conectando a <PORTS>…\nSi no termina, puede que otra app esté usando el dispositivo o que haya que volver a conectarlo. Haz clic en Cancelar para reintentar.",
+        "connectViaBluetooth": "Conectar por Bluetooth",
+        "connectedViaUSB": "Conectado por USB",
+        "connectedViaBluetooth": "Conectado por Bluetooth a <DEVICE>",
+        "searchingBluetooth": "Buscando tu Botón de enfoque por Bluetooth…",
+        "firmwareUpdateNeedsUSB": "Conecta el Botón de enfoque por USB para actualizar su firmware.",
+        "bluetoothOff": "El Bluetooth está desactivado. Actívalo en el Centro de control para conectar tu Botón de enfoque.",
+        "bluetoothDenied": "Focus Bear no tiene permiso para usar el Bluetooth. Permítelo en Ajustes del Sistema → Privacidad y seguridad → Bluetooth.",
+        "bluetoothUnsupported": "Este Mac no es compatible con Bluetooth de bajo consumo. Conecta el Botón de enfoque por USB.",
+        "bluetoothNotFound": "No se encontró ningún Botón de enfoque por Bluetooth. Asegúrate de que esté encendido y cerca, y vuelve a intentarlo."
     },
     "externalToolInfo": {
         "statusRunning": "En ejecución",
