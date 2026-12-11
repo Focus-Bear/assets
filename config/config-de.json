@@ -4352,7 +4352,11 @@
     "breakHeldSharingScreenText": "Du teilst deinen Bildschirm, deshalb wartet deine Pause. Sie beginnt, sobald du die Freigabe beendest.",
     "breakHeldSmallMeetingText": "Du bist in einem kleinen Meeting, deshalb wartet deine Pause, bis es vorbei ist.",
     "breakHeldMeetingText": "Du bist in einem Anruf, deshalb wartet deine Pause, bis er vorbei ist.",
-    "breakNextTitleText": "Pausen sind eingeschaltet"
+    "breakNextTitleText": "Pausen sind eingeschaltet",
+    "breakStatsTakenText": "Pausen heute",
+    "breakStatsKindsText": "%1$d Focus Bear · %2$d natürlich",
+    "breakStatsTimeText": "Pausenzeit heute",
+    "breakStatsLongestStretchText": "Längste Strecke ohne Pause"
   },
   "toDoListViewInfo": {
         "mergeProjectSharedNoteText": "Dieses Projekt kann nicht mit einem anderen zusammengeführt werden, solange andere Personen daran beteiligt sind: Nur wer eine Aufgabe erstellt hat, kann sie in ein anderes Projekt verschieben.",

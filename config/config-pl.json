@@ -4352,7 +4352,11 @@
     "breakHeldSharingScreenText": "Udostępniasz ekran, więc przerwa czeka. Zacznie się, gdy przestaniesz udostępniać.",
     "breakHeldSmallMeetingText": "Jesteś na małym spotkaniu, więc przerwa czeka, aż się skończy.",
     "breakHeldMeetingText": "Jesteś na rozmowie, więc przerwa czeka, aż się skończy.",
-    "breakNextTitleText": "Przerwy są włączone"
+    "breakNextTitleText": "Przerwy są włączone",
+    "breakStatsTakenText": "Przerwy dzisiaj",
+    "breakStatsKindsText": "Focus Bear: %1$d · naturalne: %2$d",
+    "breakStatsTimeText": "Czas przerw dzisiaj",
+    "breakStatsLongestStretchText": "Najdłuższy czas bez przerwy"
   },
   "toDoListViewInfo": {
         "mergeProjectSharedNoteText": "Tego projektu nie można połączyć z innym, dopóki są w nim inne osoby: tylko osoba, która utworzyła zadanie, może przenieść je do innego projektu.",
