@@ -8027,7 +8027,17 @@
     "chatClaudeDelegationReadyText": "« <TITLE> » est prête pour Claude. Vérifie les instructions dans Déléguer à Claude, puis appuie sur Déléguer.",
     "chatClaudeDelegationSettingOffText": "Pour confier « <TITLE> » à Claude, active « Autoriser la délégation de tâches à Claude » dans Réglages → Fonctionnalités IA, puis appuie sur Déléguer à Claude sur la tâche dans ton plan du jour.",
     "chatClaudeDelegationCliMissingText": "Pour confier « <TITLE> » à Claude, installe Claude Code sur ce Mac, puis appuie sur Déléguer à Claude sur la tâche dans ton plan du jour.",
-    "buttonOpenClaudeDelegationFromChat": "Ouvrir Déléguer à Claude"
+    "buttonOpenClaudeDelegationFromChat": "Ouvrir Déléguer à Claude",
+    "emptyChatPlannerText": "Demande-moi de planifier ton travail : transformer un PDF de consignes en tâches, découper une tâche en étapes ou répartir tes tâches sur les jours avant une échéance. J'effectue les changements que tu demandes et je ne te demande confirmation qu'avant de supprimer quelque chose.",
+    "emptyChatProjectText": "Demande-moi de planifier <PROJECT> : transformer un plan PDF en tâches, les programmer avant l'échéance ou voir ce qu'il reste à faire. J'effectue les changements que tu demandes et je ne te demande confirmation qu'avant de supprimer quelque chose.",
+    "chatProjectScopeText": "Planification : <PROJECT>",
+    "chatEarlierDocumentText": "J'utilise toujours <FILE>, ajouté plus tôt dans cette conversation",
+    "buttonStopUsingChatDocument": "Ne plus utiliser ce PDF",
+    "buttonAIPlanner": "Planificateur IA",
+    "aiPlannerHelpText": "Planifie tes tâches et tes projets avec l'IA de Focus Bear",
+    "aiPlannerProjectHelpText": "Planifie ce projet avec l'IA de Focus Bear",
+    "chatWarmingUpPlannerText": "Le planificateur démarre… cela prend quelques secondes. En attendant, décris en détail ce que tu veux : plus tu lui en dis, meilleur sera le plan.",
+    "chatWarmingUpHelpText": "L'assistant de Focus Bear démarre… cela prend quelques secondes. En attendant, décris ta question en détail : plus tu lui en dis, meilleure sera la réponse."
   },
   "noteMediaInfo": {
     "pdfTitle": "PDF",
