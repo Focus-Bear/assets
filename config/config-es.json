@@ -6555,6 +6555,7 @@
       "reworkNeeded": "Necesita revisión",
       "reworkNeededDetail": "Añadiste comentarios después de la última revisión, así que vuelve a estar con nosotros.",
       "screenshotOpenFailed": "No se pudo abrir esa captura. Actualiza los informes e inténtalo de nuevo.",
+      "noteFileOpenFailed": "No se pudo abrir <FILE> desde la carpeta de este informe. Actualiza los informes e inténtalo de nuevo.",
       "fixEvidenceScreenshots": "Capturas de evidencia de la corrección",
     "screenshots": "Capturas de pantalla del problema",
       "searchPlaceholder": "Buscar informes",
