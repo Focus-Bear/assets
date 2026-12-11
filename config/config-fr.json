@@ -8622,7 +8622,13 @@
         "updateSchedule": "Mettre à jour",
         "updateScheduleHelp": "Donner ces instructions à Claude quand il commence.",
         "queuedEditUnsaved": "Appuie sur Mettre à jour pour que Claude reçoive ces modifications au démarrage.",
-        "queuedEditSaved": "Mis à jour. Claude commencera avec ces instructions."
+        "queuedEditSaved": "Mis à jour. Claude commencera avec ces instructions.",
+        "historyMissing": "Claude Code n’a plus cette conversation, donc les messages précédents ne peuvent pas s’afficher. Il supprime les conversations inutilisées depuis 30 jours. Ton prochain message commence une nouvelle conversation, et Claude reçoit un résumé du travail précédent.",
+        "historyMissingRestarted": "Claude Code n’avait plus cette conversation (il supprime celles inutilisées depuis 30 jours). Une nouvelle a commencé et Claude a reçu un résumé du travail précédent.",
+        "exitStatus": "Claude Code s’est arrêté avec le statut <COUNT>.",
+        "noErrorDetail": "Claude Code n’a pas dit pourquoi.",
+        "retry": "Réessayer",
+        "retryHelp": "Renvoie ton dernier message à Claude."
     },
     "browserExtensionCheckInfo": {
         "warningTitle": "Désactive '<EXTENSION>'",

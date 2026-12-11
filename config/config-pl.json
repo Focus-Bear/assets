@@ -8622,7 +8622,13 @@
         "updateSchedule": "Aktualizuj",
         "updateScheduleHelp": "Przekaż Claude te instrukcje, gdy zacznie.",
         "queuedEditUnsaved": "Naciśnij Aktualizuj, aby Claude otrzymał te zmiany przy starcie.",
-        "queuedEditSaved": "Zaktualizowano. Claude zacznie z tymi instrukcjami."
+        "queuedEditSaved": "Zaktualizowano. Claude zacznie z tymi instrukcjami.",
+        "historyMissing": "Claude Code nie ma już tej rozmowy, więc wcześniejszych wiadomości nie da się pokazać. Usuwa rozmowy nieużywane przez 30 dni. Twoja następna wiadomość zaczyna nową rozmowę, a Claude dostaje podsumowanie wcześniejszej pracy.",
+        "historyMissingRestarted": "Claude Code nie miał już tej rozmowy (usuwa rozmowy nieużywane przez 30 dni). Zaczęto nową i przekazano Claude podsumowanie wcześniejszej pracy.",
+        "exitStatus": "Claude Code zakończył działanie ze statusem <COUNT>.",
+        "noErrorDetail": "Claude Code nie podał powodu.",
+        "retry": "Spróbuj ponownie",
+        "retryHelp": "Wyślij ponownie swoją ostatnią wiadomość do Claude."
     },
     "browserExtensionCheckInfo": {
         "warningTitle": "Wyłącz '<EXTENSION>'",

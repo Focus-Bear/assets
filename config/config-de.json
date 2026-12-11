@@ -8622,7 +8622,13 @@
         "updateSchedule": "Aktualisieren",
         "updateScheduleHelp": "Claude bekommt diese Anweisungen, wenn es startet.",
         "queuedEditUnsaved": "Drücke „Aktualisieren“, damit Claude diese Änderungen beim Start bekommt.",
-        "queuedEditSaved": "Aktualisiert. Claude startet mit diesen Anweisungen."
+        "queuedEditSaved": "Aktualisiert. Claude startet mit diesen Anweisungen.",
+        "historyMissing": "Claude Code hat diese Unterhaltung nicht mehr, daher können die früheren Nachrichten nicht angezeigt werden. Es löscht Unterhaltungen, die 30 Tage lang nicht benutzt wurden. Deine nächste Nachricht beginnt eine neue Unterhaltung, und Claude bekommt eine Zusammenfassung der bisherigen Arbeit.",
+        "historyMissingRestarted": "Claude Code hatte diese Unterhaltung nicht mehr (es löscht Unterhaltungen, die 30 Tage lang nicht benutzt wurden). Eine neue wurde begonnen, und Claude hat eine Zusammenfassung der bisherigen Arbeit bekommen.",
+        "exitStatus": "Claude Code wurde mit Status <COUNT> beendet.",
+        "noErrorDetail": "Claude Code hat keinen Grund genannt.",
+        "retry": "Erneut versuchen",
+        "retryHelp": "Schicke deine letzte Nachricht noch einmal an Claude."
     },
     "browserExtensionCheckInfo": {
         "warningTitle": "'<EXTENSION>' ausschalten",
