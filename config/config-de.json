@@ -259,7 +259,16 @@
     "portsDetected": "Erkannte Anschlüsse: <PORTS>",
     "connectingWithPorts": "Verbinde …\nErkannte Anschlüsse: <PORTS>",
     "noDeviceFound": "Kein Focus Button gefunden.\nErkannte Anschlüsse: <PORTS>\nSchließe das Gerät per USB an und klicke erneut auf Verbinden.",
-    "stillConnecting": "Verbindung mit <PORTS> läuft noch …\nWenn das nicht fertig wird, belegt vielleicht eine andere App das Gerät oder es muss neu eingesteckt werden. Klicke auf Abbrechen, um es erneut zu versuchen."
+    "stillConnecting": "Verbindung mit <PORTS> läuft noch …\nWenn das nicht fertig wird, belegt vielleicht eine andere App das Gerät oder es muss neu eingesteckt werden. Klicke auf Abbrechen, um es erneut zu versuchen.",
+    "connectViaBluetooth": "Über Bluetooth verbinden",
+    "connectedViaUSB": "Über USB verbunden",
+    "connectedViaBluetooth": "Über Bluetooth mit <DEVICE> verbunden",
+    "searchingBluetooth": "Suche deinen Focus Button über Bluetooth …",
+    "firmwareUpdateNeedsUSB": "Verbinde den Focus Button über USB, um seine Firmware zu aktualisieren.",
+    "bluetoothOff": "Bluetooth ist ausgeschaltet. Schalte es im Kontrollzentrum ein, um deinen Focus Button zu verbinden.",
+    "bluetoothDenied": "Focus Bear darf Bluetooth nicht verwenden. Erlaube es unter Systemeinstellungen → Datenschutz & Sicherheit → Bluetooth.",
+    "bluetoothUnsupported": "Dieser Mac unterstützt kein Bluetooth Low Energy. Verbinde den Focus Button stattdessen über USB.",
+    "bluetoothNotFound": "Kein Focus Button über Bluetooth gefunden. Achte darauf, dass er eingeschaltet und in der Nähe ist, und versuche es erneut."
   },
   "externalToolInfo": {
     "statusRunning": "Läuft",
