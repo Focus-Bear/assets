@@ -6105,7 +6105,8 @@
     "taskListEmbed": "Liste de tâches",
     "checklist": "Liste à cocher",
     "checklistItem": "Élément de liste à cocher",
-    "insertEmoji": "Insérer un emoji"
+    "insertEmoji": "Insérer un emoji",
+    "offlineCopy": "Vous êtes hors ligne. Voici la copie enregistrée sur ce Mac, en lecture seule jusqu'à votre retour en ligne."
   },
   "menuView": {
     "blockingPermissionsLimitedWindows": "Focus Bear ne s'exécute pas en tant qu'administrateur, il ne peut donc pas fermer les applications exécutées en tant qu'administrateur. Les autres blocages peuvent continuer.",

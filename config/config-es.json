@@ -6592,7 +6592,8 @@
       "taskListEmbed": "Lista de tareas",
       "checklist": "Lista de verificación",
       "checklistItem": "Elemento de la lista de verificación",
-      "insertEmoji": "Insertar emoji"
+      "insertEmoji": "Insertar emoji",
+      "offlineCopy": "Estás sin conexión. Esta es la copia guardada en este Mac, solo de lectura hasta que vuelvas a estar en línea."
     },
     "noteRecordingInfo": {
         "addVoiceNoteText": "Añadir nota de voz",
