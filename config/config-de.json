@@ -6105,7 +6105,8 @@
     "taskListEmbed": "Aufgabenliste",
     "checklist": "Checkliste",
     "checklistItem": "Checklisten-Eintrag",
-    "insertEmoji": "Emoji einfügen"
+    "insertEmoji": "Emoji einfügen",
+    "offlineCopy": "Du bist offline. Das ist die auf diesem Mac gespeicherte Kopie, schreibgeschützt, bis du wieder online bist."
   },
   "menuView": {
     "blockingPermissionsLimitedWindows": "Focus Bear läuft nicht als Administrator und kann daher keine Apps schließen, die als Administrator laufen. Andere Blockierungen funktionieren weiterhin.",

@@ -6582,7 +6582,8 @@
       "taskListEmbed": "Task list",
       "checklist": "Checklist",
       "checklistItem": "Checklist item",
-      "insertEmoji": "Insert emoji"
+      "insertEmoji": "Insert emoji",
+      "offlineCopy": "You're offline. This is the copy saved on this Mac, read only until you're back online."
     },
     "noteRecordingInfo": {
         "addVoiceNoteText": "Add voice note",
