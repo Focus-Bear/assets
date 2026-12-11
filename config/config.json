@@ -8654,7 +8654,13 @@
         "updateSchedule": "Update",
         "updateScheduleHelp": "Give Claude these instructions when it starts.",
         "queuedEditUnsaved": "Press Update to give Claude these changes when it starts.",
-        "queuedEditSaved": "Updated. Claude will start with these instructions."
+        "queuedEditSaved": "Updated. Claude will start with these instructions.",
+        "historyMissing": "Claude Code no longer has this conversation, so the earlier messages can't be shown. It deletes conversations that haven't been used for 30 days. Your next message starts a new conversation, and Claude gets a summary of the earlier work.",
+        "historyMissingRestarted": "Claude Code no longer had this conversation (it deletes conversations that haven't been used for 30 days). Started a new one and gave Claude a summary of the earlier work.",
+        "exitStatus": "Claude Code exited with status <COUNT>.",
+        "noErrorDetail": "Claude Code didn't say why.",
+        "retry": "Retry",
+        "retryHelp": "Send your last message to Claude again."
     },
     "browserExtensionCheckInfo": {
         "warningTitle": "Turn off '<EXTENSION>'",

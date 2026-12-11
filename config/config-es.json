@@ -8664,7 +8664,13 @@
         "updateSchedule": "Actualizar",
         "updateScheduleHelp": "Dale a Claude estas instrucciones cuando empiece.",
         "queuedEditUnsaved": "Pulsa Actualizar para que Claude reciba estos cambios cuando empiece.",
-        "queuedEditSaved": "Actualizado. Claude empezará con estas instrucciones."
+        "queuedEditSaved": "Actualizado. Claude empezará con estas instrucciones.",
+        "historyMissing": "Claude Code ya no tiene esta conversación, así que no se pueden mostrar los mensajes anteriores. Borra las conversaciones que no se usan durante 30 días. Tu próximo mensaje empieza una conversación nueva y Claude recibe un resumen del trabajo anterior.",
+        "historyMissingRestarted": "Claude Code ya no tenía esta conversación (borra las que no se usan durante 30 días). Se empezó una nueva y se le dio a Claude un resumen del trabajo anterior.",
+        "exitStatus": "Claude Code terminó con el estado <COUNT>.",
+        "noErrorDetail": "Claude Code no dijo por qué.",
+        "retry": "Reintentar",
+        "retryHelp": "Envía de nuevo tu último mensaje a Claude."
     },
     "browserExtensionCheckInfo": {
         "warningTitle": "Desactiva '<EXTENSION>'",
