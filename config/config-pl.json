@@ -6068,6 +6068,7 @@
     "reworkNeeded": "Wymaga poprawek",
     "reworkNeededDetail": "Po ostatnim przeglądzie dodano twoją opinię, więc zgłoszenie wróciło do nas.",
     "screenshotOpenFailed": "Nie udało się otworzyć tego zrzutu ekranu. Odśwież zgłoszenia i spróbuj ponownie.",
+    "noteFileOpenFailed": "Nie udało się otworzyć <FILE> z folderu tego zgłoszenia. Odśwież zgłoszenia i spróbuj ponownie.",
     "fixEvidenceScreenshots": "Zrzuty ekranu potwierdzające poprawkę",
     "screenshots": "Zrzuty ekranu problemu",
     "searchPlaceholder": "Szukaj zgłoszeń",

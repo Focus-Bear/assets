@@ -6545,6 +6545,7 @@
       "reworkNeeded": "Rework needed",
       "reworkNeededDetail": "You added feedback after the last review, so this is back with us.",
       "screenshotOpenFailed": "Couldn't open that screenshot. Refresh the reports and try again.",
+      "noteFileOpenFailed": "Couldn't open <FILE> from this report's folder. Refresh the reports and try again.",
       "fixEvidenceScreenshots": "Fix Evidence Screenshots",
     "screenshots": "Problem Screenshots",
       "searchPlaceholder": "Search reports",

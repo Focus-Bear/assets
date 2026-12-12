@@ -6068,6 +6068,7 @@
     "reworkNeeded": "Nacharbeit nötig",
     "reworkNeededDetail": "Du hast nach der letzten Prüfung Feedback hinzugefügt, deshalb liegt das wieder bei uns.",
     "screenshotOpenFailed": "Der Screenshot konnte nicht geöffnet werden. Aktualisiere die Meldungen und versuch es erneut.",
+    "noteFileOpenFailed": "<FILE> konnte nicht aus dem Ordner dieses Berichts geöffnet werden. Aktualisiere die Berichte und versuche es erneut.",
     "fixEvidenceScreenshots": "Screenshots als Nachweis der Korrektur",
     "screenshots": "Screenshots des Problems",
     "searchPlaceholder": "Meldungen durchsuchen",
