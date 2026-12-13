@@ -260,6 +260,7 @@
         "checkingHabitIcons": "Checking habit icons…",
         "checkingFocusIcons": "Checking focus icons…",
         "focusIconsSyncIncomplete": "⚠️ Couldn't sync all focus icons — try again",
+        "nextHabitLabel": "NEXT HABIT",
         "connected": "Connected",
         "notConnected": "Not connected",
         "connect": "Connect",

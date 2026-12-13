@@ -227,6 +227,7 @@
     "checkingHabitIcons": "Vérification des icônes d’habitudes…",
     "checkingFocusIcons": "Vérification des icônes de concentration…",
     "focusIconsSyncIncomplete": "⚠️ Impossible de synchroniser toutes les icônes de concentration — réessaie",
+    "nextHabitLabel": "PROCHAINE HABITUDE",
     "connected": "Connecté",
     "notConnected": "Non connecté",
     "connect": "Connecter",

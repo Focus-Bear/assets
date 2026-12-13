@@ -227,6 +227,7 @@
     "checkingHabitIcons": "Sprawdzanie ikon nawyków…",
     "checkingFocusIcons": "Sprawdzanie ikon skupienia…",
     "focusIconsSyncIncomplete": "⚠️ Nie udało się zsynchronizować wszystkich ikon skupienia — spróbuj ponownie",
+    "nextHabitLabel": "NASTĘPNY NAWYK",
     "connected": "Połączono",
     "notConnected": "Nie połączono",
     "connect": "Połącz",
