@@ -220,6 +220,7 @@
   "focusButtonInfo": {
     "focusSessionEmoji": "Emoji de session de concentration",
     "focusEmojiHint": "Choisis jusqu'à 5 emojis — le bouton en affiche un au hasard en grand quand tu démarres une session de concentration.",
+    "quantityHint": "TOURNE POUR RÉGLER, APPUIE POUR ENREGISTRER",
     "save": "Enregistrer",
     "habitIconsLabel": "Icônes d’habitudes",
     "focusIconsLabel": "Icônes de session de concentration",

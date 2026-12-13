@@ -253,6 +253,7 @@
     "focusButtonInfo":{
         "focusSessionEmoji": "Emoji de sesión de enfoque",
         "focusEmojiHint": "Elige hasta 5 emoji: el botón muestra uno al azar como protagonista cuando inicias una sesión de enfoque.",
+        "quantityHint": "GIRA PARA AJUSTAR, PULSA PARA REGISTRAR",
         "save": "Guardar",
         "habitIconsLabel": "Iconos de hábitos",
         "focusIconsLabel": "Iconos de sesión de enfoque",

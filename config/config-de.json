@@ -220,6 +220,7 @@
   "focusButtonInfo": {
     "focusSessionEmoji": "Fokus-Sitzung-Emoji",
     "focusEmojiHint": "Wähle bis zu 5 Emojis — die Schaltfläche zeigt beim Start einer Fokus-Sitzung zufällig eines davon groß an.",
+    "quantityHint": "DREHEN ZUM EINSTELLEN, DRÜCKEN ZUM SPEICHERN",
     "save": "Speichern",
     "habitIconsLabel": "Gewohnheits-Symbole",
     "focusIconsLabel": "Fokus-Sitzung-Symbole",
