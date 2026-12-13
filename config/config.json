@@ -5779,6 +5779,7 @@
         "noCalendarsDismiss": "Not now",
         "today": "Today",
         "backToToday": "Back to today",
+        "habitPlayerTabShort": "Habits",
         "addEvent": "Add event",
         "eventTitlePlaceholder": "Event title",
         "eventCalendarLabel": "Calendar",

@@ -5795,6 +5795,7 @@
         "noCalendarsDismiss": "Ahora no",
         "today": "Hoy",
         "backToToday": "Volver a hoy",
+        "habitPlayerTabShort": "Hábitos",
         "addEvent": "Añadir evento",
         "eventTitlePlaceholder": "Título del evento",
         "eventCalendarLabel": "Calendario",
