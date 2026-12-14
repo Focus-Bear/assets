@@ -1720,6 +1720,8 @@
     "existingTagsCountText": "<COUNT> étiquettes existantes",
     "existingTagsHelpText": "Affiche les étiquettes que tu as utilisées dans d'autres notes. En choisir une l'ajoute à cette note.",
     "noMatchingTagsText": "Aucune étiquette correspondante",
+    "searchTagsPlaceholderText": "Rechercher des étiquettes...",
+    "createTagText": "Créer l'étiquette « <TAG> »",
     "addExistingTagText": "Ajouter l'étiquette <TAG>",
     "linkedToHabitText": "Liée à l’habitude",
     "noNotesFoundText": "Aucune note trouvée",

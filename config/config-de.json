@@ -1720,6 +1720,8 @@
     "existingTagsCountText": "<COUNT> vorhandene Tags",
     "existingTagsHelpText": "Zeigt die Tags, die du in anderen Notizen verwendet hast. Wenn du einen auswählst, wird er dieser Notiz hinzugefügt.",
     "noMatchingTagsText": "Keine passenden Tags",
+    "searchTagsPlaceholderText": "Tags durchsuchen...",
+    "createTagText": "Tag „<TAG>“ erstellen",
     "addExistingTagText": "Tag <TAG> hinzufügen",
     "linkedToHabitText": "Mit Gewohnheit verknüpft",
     "noNotesFoundText": "Keine Notizen gefunden",
