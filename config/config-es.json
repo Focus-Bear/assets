@@ -7879,6 +7879,8 @@
         "menuCloseTabsToRight": "Cerrar las pestañas de la derecha",
         "tabStateLoading": "Cargando",
         "tabStateBlocked": "Bloqueada por Focus Bear",
+        "meetingLiveBadge": "En vivo",
+        "meetingInProgress": "reunión en curso",
         "buttonBookmark": "Añadir esta página a marcadores",
         "buttonRemoveBookmark": "Quitar marcador",
         "buttonBookmarks": "Marcadores",

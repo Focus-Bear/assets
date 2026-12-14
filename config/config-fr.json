@@ -7837,6 +7837,8 @@
     "menuCloseTabsToRight": "Fermer les onglets à droite",
     "tabStateLoading": "Chargement",
     "tabStateBlocked": "Bloqué par Focus Bear",
+    "meetingLiveBadge": "En direct",
+    "meetingInProgress": "réunion en cours",
     "buttonBookmark": "Ajouter cette page aux favoris",
     "buttonRemoveBookmark": "Retirer le favori",
     "buttonBookmarks": "Favoris",

@@ -7869,6 +7869,8 @@
         "menuCloseTabsToRight": "Close tabs to the right",
         "tabStateLoading": "Loading",
         "tabStateBlocked": "Blocked by Focus Bear",
+        "meetingLiveBadge": "Live",
+        "meetingInProgress": "meeting in progress",
         "buttonBookmark": "Bookmark this page",
         "buttonRemoveBookmark": "Remove bookmark",
         "buttonBookmarks": "Bookmarks",
