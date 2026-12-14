@@ -2363,6 +2363,9 @@
   },
   "popUpBlockConfirmVcInfo": {
     "title": "Musst du <URL> nutzen, während du dich auf <FOCUSTYPE> fokussierst?",
+    "titleInMeeting": "Musst du <URL> nutzen, während du in deinem Meeting „<MEETING>“ bist?",
+    "titleInUntitledMeeting": "Musst du <URL> nutzen, während du in deinem Meeting bist?",
+    "titleNoSession": "Musst du <URL> gerade jetzt nutzen?",
     "buttonAllowText": "Ja",
     "buttonBlockText": "Nein – ich habe mich ablenken lassen",
     "buttonEditSettingsText": "Einstellungen bearbeiten",
