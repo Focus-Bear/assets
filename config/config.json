@@ -5329,6 +5329,7 @@
         "noteNoLongerAvailableText": "This note is no longer available",
         "emptyNoteText": "This note is empty.",
         "showInTaskListText": "Show in task list",
+        "moreProjectActionsText": "More project actions",
         "assignedToText": "Assigned to <NAME>",
         "subtaskProgressText": "<DONE> of <TOTAL> subtasks done",
         "cardDurationSpokenText": "Duration <COUNT> minutes",

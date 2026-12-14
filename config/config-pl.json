@@ -4843,6 +4843,7 @@
     "noteNoLongerAvailableText": "Ta notatka nie jest już dostępna",
     "emptyNoteText": "Ta notatka jest pusta.",
     "showInTaskListText": "Pokaż na liście zadań",
+        "moreProjectActionsText": "Więcej działań w projekcie",
         "assignedToText": "Przypisane do: <NAME>",
         "subtaskProgressText": "Ukończone podzadania: <DONE> z <TOTAL>",
         "cardDurationSpokenText": "Czas trwania w minutach: <COUNT>",

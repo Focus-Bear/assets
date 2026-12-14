@@ -4845,6 +4845,7 @@
     "noteNoLongerAvailableText": "Diese Notiz ist nicht mehr verfügbar",
     "emptyNoteText": "Diese Notiz ist leer.",
     "showInTaskListText": "In der Aufgabenliste anzeigen",
+        "moreProjectActionsText": "Weitere Projektaktionen",
         "assignedToText": "Zugewiesen an <NAME>",
         "subtaskProgressText": "<DONE> von <TOTAL> Teilaufgaben erledigt",
         "cardDurationSpokenText": "Dauer <COUNT> Minuten",
