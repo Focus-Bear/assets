@@ -266,6 +266,7 @@
     "searchingBluetooth": "Szukanie Twojego Focus Button przez Bluetooth…",
     "firmwareUpdateNeedsUSB": "Podłącz Focus Button przez USB, aby zaktualizować jego oprogramowanie.",
     "openBluetoothPrivacySettings": "Otwórz ustawienia prywatności",
+    "bluetoothPermissionStandAside": "Wyłączam pełny ekran, aby umożliwić zezwolenie na Bluetooth dla Twojego Focus Button",
     "bluetoothOff": "Bluetooth jest wyłączony. Włącz go w Centrum sterowania, aby połączyć Focus Button.",
     "bluetoothDenied": "Focus Bear potrzebuje dostępu do Bluetooth, aby znaleźć Twój Focus Button.",
     "bluetoothUnsupported": "Ten Mac nie obsługuje Bluetooth Low Energy. Podłącz Focus Button przez USB.",
