@@ -1720,6 +1720,8 @@
     "existingTagsCountText": "Istniejące tagi: <COUNT>",
     "existingTagsHelpText": "Pokazuje tagi, których używasz w innych notatkach. Wybrany tag zostanie dodany do tej notatki.",
     "noMatchingTagsText": "Brak pasujących tagów",
+    "searchTagsPlaceholderText": "Szukaj tagów...",
+    "createTagText": "Utwórz tag „<TAG>”",
     "addExistingTagText": "Dodaj tag <TAG>",
     "linkedToHabitText": "Powiązane z nawykiem",
     "noNotesFoundText": "Nie znaleziono notatek",

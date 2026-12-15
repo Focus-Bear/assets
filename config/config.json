@@ -1732,6 +1732,8 @@
         "existingTagsCountText": "<COUNT> existing tags",
         "existingTagsHelpText": "Show the tags you've used on other notes. Choosing one adds it to this note.",
         "noMatchingTagsText": "No matching tags",
+        "searchTagsPlaceholderText": "Search tags...",
+        "createTagText": "Create tag '<TAG>'",
         "addExistingTagText": "Add tag <TAG>",
         "linkedToHabitText": "Linked to habit",
         "noNotesFoundText": "No notes found",

@@ -1744,6 +1744,8 @@
         "existingTagsCountText": "<COUNT> etiquetas existentes",
         "existingTagsHelpText": "Muestra las etiquetas que has usado en otras notas. Si eliges una, se agrega a esta nota.",
         "noMatchingTagsText": "No hay etiquetas que coincidan",
+        "searchTagsPlaceholderText": "Buscar etiquetas...",
+        "createTagText": "Crear la etiqueta «<TAG>»",
         "addExistingTagText": "Agregar la etiqueta <TAG>",
         "linkedToHabitText": "Vinculado al hábito",
         "noNotesFoundText": "No se encontraron notas",
