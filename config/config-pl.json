@@ -6503,6 +6503,8 @@
     "joinFailedBody": "Sesja skupienia klasy nie jest już aktywna lub dołączenie się nie powiodło. Poproś nauczyciela o ponowne jej rozpoczęcie.",
     "sessionEndedTitle": "Sesja skupienia klasy zakończona",
     "sessionEndedBody": "Twój nauczyciel zakończył sesję skupienia klasy.",
+    "sessionEndedNoBlockingPeriodBody": "Focus Bear jest wyłączony podczas <PERIOD> – obowiązują warunki oceniania twojej szkoły.",
+    "sessionEndedNoBlockingPeriodUnnamedBody": "Focus Bear jest wyłączony na czas okresu oceniania – obowiązują warunki oceniania twojej szkoły.",
     "lockedAlertTitle": "Tą sesją zarządza Twój nauczyciel",
     "lockedAlertBody": "Nie możesz przedwcześnie zatrzymać ani wstrzymać tej sesji skupienia. Kończy się ona, gdy zakończy ją nauczyciel lub gdy nadejdzie zaplanowana godzina zakończenia. Potrzebujesz odblokować aplikację lub stronę? Wyślij nauczycielowi prośbę o odblokowanie.",
     "buttonRequestUnlock": "Poproś o odblokowanie",
