@@ -2178,7 +2178,7 @@
     "titleSignInSuccessful": "Logowanie zakończone sukcesem",
     "signinSuccessText": "Świetnie, jesteś już zalogowany. Zanim zaczniesz korzystać z aplikacji, podam ci kilka wskazówek.",
     "privacyText": "Prywatność i bezpieczeństwo",
-    "privacyDescription": "Bardzo poważnie traktujemy twoją prywatność i bezpieczeństwo. Nie rejestrujemy, z jakich stron czy aplikacji korzystasz. Synchronizujemy dane o nawykach, aby umożliwić blokowanie rozpraszaczy na różnych urządzeniach. Twoje dane są szyfrowane i nikt inny ich nie widzi. Po więcej szczegółów napisz śmiało na support@focusbear.io albo zapoznaj się z naszą polityką prywatności:",
+    "privacyDescription": "Bardzo poważnie traktujemy twoją prywatność i bezpieczeństwo. Nigdy nie sprzedajemy ani nie udostępniamy reklamodawcom tego, co przeglądasz. Synchronizujemy dane o nawykach, aby umożliwić blokowanie rozpraszaczy na różnych urządzeniach. Twoje dane są zaszyfrowane. Po więcej szczegółów napisz śmiało na support@focusbear.io albo zapoznaj się z naszą polityką prywatności:",
     "buttonPrivacyText": "Kliknij tutaj, aby zobaczyć politykę prywatności"
   },
   "breakWarningVcInfo": {
@@ -2806,8 +2806,8 @@
   },
   "onboardingPrivacyTipVcInfo": {
     "title": "Prywatność i bezpieczeństwo",
-    "subTitle": "Bardzo poważnie traktujemy twoją prywatność i bezpieczeństwo i nigdy nie udostępnimy twoich danych.",
-    "descriptionText": "🙈 Nie rejestrujemy, z jakich stron i aplikacji korzystasz.\n\n🔄 Synchronizujemy dane o twoich nawykach z naszym serwerem, ale tylko po to, by wspierać blokowanie rozpraszaczy na wielu urządzeniach.\n\n🔒 Twoje dane są zaszyfrowane i nikomu innemu nie pozwalamy ich zobaczyć.",
+    "subTitle": "Nigdy nie sprzedajemy twoich danych.",
+    "descriptionText": "🙈 Nigdy nie sprzedajemy ani nie udostępniamy reklamodawcom tego, co przeglądasz.\n\n🔄 Synchronizujemy dane o twoich nawykach z naszym serwerem, ale tylko po to, by wspierać blokowanie rozpraszaczy na wielu urządzeniach.\n\n🔒 Twoje dane są zaszyfrowane.",
     "moreDetailText": "Więcej informacji znajdziesz w naszej polityce prywatności lub napisz do nas na support@focusbear.io.",
     "buttonViewPrivacyText": "Kliknij tutaj, aby zobaczyć politykę prywatności",
     "buttonContinueText": "Kontynuuj",
@@ -2820,9 +2820,9 @@
     "buttonAcceptTermsNewText": "Akceptuję warunki",
     "buttonAcceptPrivacyPolicyNewText": "Akceptuję",
     "buttonViewPrivacyPolicyNewText": "politykę prywatności",
-    "pointFirstText": "Nigdy nie śledzimy, jakie strony czy aplikacje odwiedzasz.",
+    "pointFirstText": "Nigdy nie sprzedajemy ani nie udostępniamy reklamodawcom tego, co przeglądasz.",
     "pointSecondText": "Twoje dane synchronizują się między urządzeniami, dzięki czemu blokowanie działa wszędzie.",
-    "pointThirdText": "Twoje dane są zaszyfrowane i należą tylko do ciebie.",
+    "pointThirdText": "Twoje dane są zaszyfrowane.",
     "andText": "i",
     "bubbleText": "Nigdy nie pójdziemy na kompromis w kwestii twojej prywatności!"
   },

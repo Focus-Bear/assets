@@ -2178,7 +2178,7 @@
     "titleSignInSuccessful": "Connexion réussie",
     "signinSuccessText": "Super, tu es bien connecté. Je vais te donner quelques astuces avant que tu commences à l'utiliser.",
     "privacyText": "Confidentialité et sécurité",
-    "privacyDescription": "Nous prenons ta confidentialité et ta sécurité très au sérieux. Nous n'enregistrons pas les sites ou applis que tu utilises. Nous synchronisons tes données d’habitudes pour permettre le blocage des distractions sur plusieurs appareils. Tes données sont chiffrées et personne d'autre ne peut les voir. Pour plus de détails, n'hésite pas à écrire à support@focusbear.io ou à consulter notre politique de confidentialité :",
+    "privacyDescription": "Nous prenons ta confidentialité et ta sécurité très au sérieux. Nous ne vendons ni ne partageons jamais ta navigation avec des annonceurs. Nous synchronisons tes données d’habitudes pour permettre le blocage des distractions sur plusieurs appareils. Tes données sont chiffrées. Pour plus de détails, n'hésite pas à écrire à support@focusbear.io ou à consulter notre politique de confidentialité :",
     "buttonPrivacyText": "Clique ici pour consulter la politique de confidentialité"
   },
   "breakWarningVcInfo": {
@@ -2806,8 +2806,8 @@
   },
   "onboardingPrivacyTipVcInfo": {
     "title": "Confidentialité et sécurité",
-    "subTitle": "Nous prenons ta confidentialité et ta sécurité très au sérieux et ne partagerons jamais tes données.",
-    "descriptionText": "🙈 Nous n'enregistrons pas les sites web ou applis que tu utilises.\n\n🔄 Nous synchronisons tes données d’habitudes sur notre serveur, mais uniquement pour permettre le blocage des distractions sur plusieurs appareils.\n\n🔒 Tes données sont chiffrées et nous ne laissons personne d'autre les voir.",
+    "subTitle": "Nous ne vendons jamais tes données.",
+    "descriptionText": "🙈 Nous ne vendons ni ne partageons jamais ta navigation avec des annonceurs.\n\n🔄 Nous synchronisons tes données d’habitudes sur notre serveur, mais uniquement pour permettre le blocage des distractions sur plusieurs appareils.\n\n🔒 Tes données sont chiffrées.",
     "moreDetailText": "Pour plus de détails, consulte notre politique de confidentialité ou envoie-nous un e-mail à support@focusbear.io.",
     "buttonViewPrivacyText": "Clique ici pour consulter la politique de confidentialité",
     "buttonContinueText": "Continuer",
@@ -2820,9 +2820,9 @@
     "buttonAcceptTermsNewText": "J'accepte les conditions du",
     "buttonAcceptPrivacyPolicyNewText": "J'accepte la",
     "buttonViewPrivacyPolicyNewText": "politique de confidentialité",
-    "pointFirstText": "Nous ne suivons jamais les sites ou applis que tu visites.",
+    "pointFirstText": "Nous ne vendons ni ne partageons jamais ta navigation avec des annonceurs.",
     "pointSecondText": "Tes données se synchronisent entre appareils afin que le blocage fonctionne partout.",
-    "pointThirdText": "Tes données sont chiffrées et n'appartiennent qu'à toi.",
+    "pointThirdText": "Tes données sont chiffrées.",
     "andText": "et",
     "bubbleText": "Nous ne ferons jamais de compromis sur ta vie privée !"
   },
