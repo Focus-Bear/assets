@@ -2634,7 +2634,7 @@
         "titleSignInSuccessful": "Inicio de sesión exitosa",
         "signinSuccessText": "Genial, ya has iniciado sesión. Te daré algunos consejos antes de que empieces a usar la app.",
         "privacyText": "Privacidad y Seguridad",
-        "privacyDescription": "Nos tomamos muy en serio tu privacidad y seguridad. No registramos qué sitios web o aplicaciones utilizas. Sincronizamos los datos de tus hábitos con nuestro servidor, pero solo para poder bloquear las distracciones entre dispositivos. Tus datos están encriptados y no permitimos que nadie más los vea. Para más información, envía un correo electrónico a support@focusbear.io o consulta nuestra política de privacidad:",
+        "privacyDescription": "Nos tomamos muy en serio tu privacidad y seguridad. Nunca vendemos ni compartimos tu navegación con anunciantes. Sincronizamos los datos de tus hábitos con nuestro servidor, pero solo para poder bloquear las distracciones entre dispositivos. Tus datos están encriptados y no permitimos que nadie más los vea. Para más información, envía un correo electrónico a support@focusbear.io o consulta nuestra política de privacidad:",
         "buttonPrivacyText": "Haz clic aquí para ver la Política de Privacidad"
     },
     "breakWarningVcInfo": {
@@ -3260,8 +3260,8 @@
     },
     "onboardingPrivacyTipVcInfo": {
         "title": "Privacidad y Seguridad",
-        "subTitle": "Nos tomamos muy en serio tu privacidad y seguridad y nunca compartiremos tus datos.",
-        "descriptionText": "🙈 No registramos qué sitios web o aplicaciones usas.\n\n🔄 Sí sincronizamos tus datos de hábitos con nuestro servidor, pero sólo para permitir el bloqueo de distracciones entre dispositivos.\n\n🔒 Tus datos está encriptados y no permitimos que nadie más los vea.",
+        "subTitle": "Nunca vendemos tus datos.",
+        "descriptionText": "🙈 Nunca vendemos ni compartimos tu navegación con anunciantes.\n\n🔄 Sí sincronizamos tus datos de hábitos con nuestro servidor, pero sólo para permitir el bloqueo de distracciones entre dispositivos.\n\n🔒 Tus datos está encriptados y no permitimos que nadie más los vea.",
         "moreDetailText": "Para más información, consulta nuestra política de privacidad o envía un correo electrónico a support@focusbear.io.",
         "buttonViewPrivacyText": "Haz clic aquí para ver la Política de Privacidad",
         "buttonContinueText": "Continuar",
@@ -3274,7 +3274,7 @@
         "buttonAcceptTermsNewText": "Acepto los términos del",
         "buttonAcceptPrivacyPolicyNewText": "Acepto la",
         "buttonViewPrivacyPolicyNewText": "Política de Privacidad",
-        "pointFirstText": "Nunca rastreamos qué sitios o apps visitas.",
+        "pointFirstText": "Nunca vendemos ni compartimos tu navegación con anunciantes.",
         "pointSecondText": "Tus datos se sincronizan entre dispositivos, para que el bloqueo funcione en todas partes.",
         "pointThirdText": "Tus datos están encriptados y son solo tuyos.",
         "andText": "y",

@@ -2622,7 +2622,7 @@
         "titleSignInSuccessful": "Sign in successful",
         "signinSuccessText": "Great you're all signed in. I'll just give you a few tips before you start using it.",
         "privacyText": "Privacy and Security",
-        "privacyDescription": "We take your privacy and security very seriously. We do not log which websites or apps you use. We do sync your habit data to support cross device distraction blocking. Your data is encrypted and we don't let anyone else see it. For more details, feel free to email support@focusbear.io or refer to our privacy policy:",
+        "privacyDescription": "We take your privacy and security very seriously. We never sell or share your browsing with advertisers. We do sync your habit data to support cross device distraction blocking. Your data is encrypted and we don't let anyone else see it. For more details, feel free to email support@focusbear.io or refer to our privacy policy:",
         "buttonPrivacyText": "Click here to view Privacy Policy"
     },
     "breakWarningVcInfo": {
@@ -3249,8 +3249,8 @@
     },
     "onboardingPrivacyTipVcInfo": {
         "title": "Privacy and Security",
-        "subTitle": "We take your privacy and security very seriously and will never share your data ever.",
-        "descriptionText": "🙈 We do not log which websites or apps you use.\n\n🔄 We do sync your habit data to our server but this is only to support cross device distraction blocking.\n\n🔒 Your data is encrypted and we don't let anyone else see it.",
+        "subTitle": "We never sell your data.",
+        "descriptionText": "🙈 We never sell or share your browsing with advertisers.\n\n🔄 We do sync your habit data to our server but this is only to support cross device distraction blocking.\n\n🔒 Your data is encrypted and we don't let anyone else see it.",
         "moreDetailText": "For more details, refer to our privacy policy or feel free to email support@focusbear.io.",
         "buttonViewPrivacyText": "Click here to view Privacy Policy",
         "buttonContinueText": "Continue",
@@ -3263,7 +3263,7 @@
         "buttonAcceptTermsNewText": "I agree to the terms of the",
         "buttonAcceptPrivacyPolicyNewText": "I accept the",
         "buttonViewPrivacyPolicyNewText": "Privacy Policy",
-        "pointFirstText": "We never track which sites or apps you visit.",
+        "pointFirstText": "We never sell or share your browsing with advertisers.",
         "pointSecondText": "Your data syncs across devices so blocking works everywhere.",
         "pointThirdText": "Your data is encrypted and yours alone.",
         "andText": "and",
