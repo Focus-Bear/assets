@@ -6585,6 +6585,8 @@
     "joinFailedBody": "La session de concentration de classe n'est plus active ou n'a pas pu être rejointe. Demande à ton enseignant de la redémarrer.",
     "sessionEndedTitle": "Session de concentration de classe terminée",
     "sessionEndedBody": "Ton enseignant a mis fin à la session de concentration de classe.",
+    "sessionEndedNoBlockingPeriodBody": "Focus Bear est désactivé pendant <PERIOD> : les conditions d'évaluation de ton école s'appliquent.",
+    "sessionEndedNoBlockingPeriodUnnamedBody": "Focus Bear est désactivé pendant une période d'évaluation : les conditions d'évaluation de ton école s'appliquent.",
     "lockedAlertTitle": "Cette session est contrôlée par ton enseignant",
     "lockedAlertBody": "Tu ne peux pas arrêter ou mettre en pause cette session de concentration avant la fin. Elle se termine quand ton enseignant y met fin ou à l'heure de fin prévue. Besoin de débloquer une application ou un site ? Envoie une demande de déblocage à ton enseignant.",
     "buttonRequestUnlock": "Demander le déblocage",
