@@ -2176,7 +2176,7 @@
     "titleSignInSuccessful": "Anmeldung erfolgreich",
     "signinSuccessText": "Super, du bist jetzt angemeldet. Ich gebe dir noch ein paar Tipps, bevor du loslegst.",
     "privacyText": "Datenschutz und Sicherheit",
-    "privacyDescription": "Wir nehmen deinen Datenschutz und deine Sicherheit sehr ernst. Wir verkaufen oder teilen dein Surfverhalten niemals mit Werbetreibenden. Wir synchronisieren deine Habit-Daten, um geräteübergreifende Ablenkungsblockierung zu ermöglichen. Deine Daten sind verschlüsselt und niemand sonst kann sie einsehen. Für mehr Details schreib gern eine E-Mail an support@focusbear.io oder lies unsere Datenschutzrichtlinie:",
+    "privacyDescription": "Wir nehmen deinen Datenschutz und deine Sicherheit sehr ernst. Wir verkaufen oder teilen dein Surfverhalten niemals mit Werbetreibenden. Wir synchronisieren deine Habit-Daten, um geräteübergreifende Ablenkungsblockierung zu ermöglichen. Deine Daten sind verschlüsselt. Für mehr Details schreib gern eine E-Mail an support@focusbear.io oder lies unsere Datenschutzrichtlinie:",
     "buttonPrivacyText": "Hier klicken, um die Datenschutzrichtlinie anzusehen"
   },
   "breakWarningVcInfo": {
@@ -2805,7 +2805,7 @@
   "onboardingPrivacyTipVcInfo": {
     "title": "Datenschutz und Sicherheit",
     "subTitle": "Wir verkaufen deine Daten niemals.",
-    "descriptionText": "🙈 Wir verkaufen oder teilen dein Surfverhalten niemals mit Werbetreibenden.\n\n🔄 Wir synchronisieren deine Gewohnheitsdaten mit unserem Server, aber nur, um die geräteübergreifende Ablenkungsblockierung zu ermöglichen.\n\n🔒 Deine Daten sind verschlüsselt und wir lassen niemanden sonst sie sehen.",
+    "descriptionText": "🙈 Wir verkaufen oder teilen dein Surfverhalten niemals mit Werbetreibenden.\n\n🔄 Wir synchronisieren deine Gewohnheitsdaten mit unserem Server, aber nur, um die geräteübergreifende Ablenkungsblockierung zu ermöglichen.\n\n🔒 Deine Daten sind verschlüsselt.",
     "moreDetailText": "Weitere Details findest du in unserer Datenschutzrichtlinie, oder schreib uns gerne eine E-Mail an support@focusbear.io.",
     "buttonViewPrivacyText": "Klicke hier, um die Datenschutzrichtlinie anzuzeigen",
     "buttonContinueText": "Weiter",
@@ -2820,7 +2820,7 @@
     "buttonViewPrivacyPolicyNewText": "Datenschutzrichtlinie",
     "pointFirstText": "Wir verkaufen oder teilen dein Surfverhalten niemals mit Werbetreibenden.",
     "pointSecondText": "Deine Daten werden geräteübergreifend synchronisiert, damit die Blockierung überall funktioniert.",
-    "pointThirdText": "Deine Daten sind verschlüsselt und gehören nur dir.",
+    "pointThirdText": "Deine Daten sind verschlüsselt.",
     "andText": "und",
     "bubbleText": "Bei deiner Privatsphäre machen wir keine Kompromisse!"
   },
