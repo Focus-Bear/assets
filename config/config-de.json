@@ -5163,6 +5163,8 @@
     "eventDurationHoursWindows": "%d Std.",
     "eventLateNoMoreHintWindows": "Late No More erinnert dich vor Beginn, wie bei jedem Meeting.",
     "addEventTooltipWindows": "Füge einen Anruf oder Termin zu einer festen Uhrzeit hinzu. Er landet in deinem Kalender, und Late No More erinnert dich vor Beginn.",
+    "eventRepeatRuleUnknownHintWindows": "Die Wiederholung kann erst geändert werden, wenn die Regel der Serie geladen ist.",
+    "tasksReorderKeysHintWindows": "Klicke auf eine Aufgabe, dann verschieben Alt+Pfeil nach oben und Alt+Pfeil nach unten sie, auch während du ihren Namen tippst. Pfeil nach oben und unten springen zur Aufgabe darüber oder darunter.",
     "habitPlayerTab": "Gewohnheits-Player",
     "dayPlanTab": "Tagesplan",
     "tasksSnoozeExplainTitle": "Warum dieser Vorschlag",

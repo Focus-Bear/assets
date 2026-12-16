@@ -5650,6 +5650,8 @@
     "eventDurationHoursWindows": "%d h",
     "eventLateNoMoreHintWindows": "Late No More te avisa antes de que empiece, como con cualquier reunión.",
     "addEventTooltipWindows": "Añade una llamada o cita a una hora fija. Se guarda en tu calendario y Late No More te avisa antes de que empiece.",
+    "eventRepeatRuleUnknownHintWindows": "No se puede cambiar la repetición hasta que se cargue la regla de la serie.",
+    "tasksReorderKeysHintWindows": "Haz clic en una tarea y luego Alt+Arriba y Alt+Abajo la mueven, incluso mientras escribes su nombre. Arriba y Abajo van a la tarea anterior o siguiente.",
     "habitPlayerTab": "Reproductor de hábitos",
     "dayPlanTab": "Plan del día",
     "tasksSnoozeExplainTitle": "Por qué esta sugerencia",

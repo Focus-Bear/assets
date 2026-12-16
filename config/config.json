@@ -5640,6 +5640,8 @@
     "eventDurationHoursWindows": "%d h",
     "eventLateNoMoreHintWindows": "Late No More reminds you before it starts, like any meeting.",
     "addEventTooltipWindows": "Add a call or appointment at a set time. It goes in your calendar, and Late No More reminds you before it starts.",
+    "eventRepeatRuleUnknownHintWindows": "Repeat can't be changed until the series rule is loaded.",
+    "tasksReorderKeysHintWindows": "Click a task, then Alt+Up and Alt+Down move it, even while you type its name. Up and Down go to the task above or below.",
     "habitPlayerTab": "Habit Player",
     "dayPlanTab": "Day Plan",
     "tasksSnoozeExplainTitle": "Why this suggestion",
