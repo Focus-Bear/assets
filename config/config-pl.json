@@ -5157,6 +5157,14 @@
       "themeFollowsWindowsLightWindows": "Wróć do trybu jasnego"
   },
   "scheduleViewInfo": {
+    "eventDurationLabelWindows": "Czas trwania",
+    "eventDurationCustomWindows": "Własny",
+    "eventDurationMinutesWindows": "%d min",
+    "eventDurationHoursWindows": "%d godz.",
+    "eventLateNoMoreHintWindows": "Late No More przypomni ci przed rozpoczęciem, jak przy każdym spotkaniu.",
+    "addEventTooltipWindows": "Dodaj rozmowę lub wizytę o stałej godzinie. Trafi do twojego kalendarza, a Late No More przypomni ci przed rozpoczęciem.",
+    "eventRepeatRuleUnknownHintWindows": "Powtarzania nie można zmienić, dopóki reguła serii nie zostanie wczytana.",
+    "tasksReorderKeysHintWindows": "Kliknij zadanie, a potem Alt+Strzałka w górę i Alt+Strzałka w dół je przesuwają, nawet gdy wpisujesz jego nazwę. Strzałki w górę i w dół przechodzą do zadania powyżej lub poniżej.",
     "habitPlayerTab": "Odtwarzacz nawyków",
     "dayPlanTab": "Plan dnia",
     "tasksSnoozeExplainTitle": "Dlaczego ta propozycja",

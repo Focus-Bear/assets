@@ -5157,6 +5157,14 @@
       "themeFollowsWindowsLightWindows": "Revenir au mode clair"
   },
   "scheduleViewInfo": {
+    "eventDurationLabelWindows": "Durée",
+    "eventDurationCustomWindows": "Personnalisée",
+    "eventDurationMinutesWindows": "%d min",
+    "eventDurationHoursWindows": "%d h",
+    "eventLateNoMoreHintWindows": "Late No More te prévient avant le début, comme pour n'importe quelle réunion.",
+    "addEventTooltipWindows": "Ajoute un appel ou un rendez-vous à une heure précise. Il est enregistré dans ton calendrier, et Late No More te prévient avant le début.",
+    "eventRepeatRuleUnknownHintWindows": "La répétition ne peut pas être modifiée tant que la règle de la série n'est pas chargée.",
+    "tasksReorderKeysHintWindows": "Clique sur une tâche, puis Alt+Haut et Alt+Bas la déplacent, même pendant que tu tapes son nom. Haut et Bas passent à la tâche au-dessus ou en dessous.",
     "habitPlayerTab": "Lecteur d’habitudes",
     "dayPlanTab": "Plan de la journée",
     "tasksSnoozeExplainTitle": "Pourquoi cette suggestion",
