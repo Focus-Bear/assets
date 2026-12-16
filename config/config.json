@@ -294,6 +294,7 @@
         "searching": "Searching for a connected Focus Button…",
         "openFailed": "Found the device but couldn't open the connection — try unplugging and replugging it.",
         "notFound": "No Focus Button found. Make sure it's plugged in with a data USB cable (not charge-only), then tap Connect again.",
+        "connectFailed": "Couldn't find your Focus Button by USB or Bluetooth. Plug it in with a data USB cable (not charge-only), or switch it on and bring it close to this Mac, then tap Connect again.",
         "shopPitch": "Don't have a Focus Button yet? It's a physical timer for your desk that triggers focus sessions here.",
         "shopLink": "Get yours from button.focusbear.io",
         "connectedStatus": "✓ Connected.",

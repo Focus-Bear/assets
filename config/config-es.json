@@ -294,6 +294,7 @@
         "searching": "Buscando un Botón de enfoque conectado…",
         "openFailed": "Se encontró el dispositivo, pero no se pudo abrir la conexión. Prueba a desconectarlo y volver a conectarlo.",
         "notFound": "No se encontró ningún Botón de enfoque. Asegúrate de que esté conectado con un cable USB de datos (no solo de carga) y vuelve a pulsar Conectar.",
+        "connectFailed": "No se encontró tu Botón de enfoque por USB ni por Bluetooth. Conéctalo con un cable USB de datos (no solo de carga), o enciéndelo y acércalo a este Mac, y vuelve a pulsar Conectar.",
         "shopPitch": "¿Aún no tienes un Botón de enfoque? Es un temporizador físico para tu escritorio que inicia aquí las sesiones de enfoque.",
         "shopLink": "Consigue el tuyo en button.focusbear.io",
         "connectedStatus": "✓ Conectado.",

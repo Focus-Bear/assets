@@ -261,6 +261,7 @@
     "searching": "Recherche d'un Focus Button connecté…",
     "openFailed": "Appareil trouvé, mais impossible d'ouvrir la connexion — essaie de le débrancher puis de le rebrancher.",
     "notFound": "Aucun Focus Button trouvé. Vérifie qu'il est branché avec un câble USB de données (pas uniquement de charge), puis appuie à nouveau sur Connecter.",
+    "connectFailed": "Ton Focus Button est introuvable en USB comme en Bluetooth. Branche-le avec un câble USB de données (pas seulement de charge), ou allume-le et rapproche-le de ce Mac, puis appuie à nouveau sur Connecter.",
     "shopPitch": "Tu n'as pas encore de Focus Button ? C'est un minuteur physique pour ton bureau qui lance ici des sessions de concentration.",
     "shopLink": "Procure-toi le tien sur button.focusbear.io",
     "connectedStatus": "✓ Connecté.",
