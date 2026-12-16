@@ -6643,6 +6643,7 @@
       "queuedLateNightDetail": "Enviado de madrugada, así que Claude espera 2 horas antes de empezar.",
       "reviewOpensAt": "La revisión se abre a las <TIME>",
       "reviewLockedExplanation": "Puedes seguir informando de problemas nuevos y añadir detalles a los informes abiertos.",
+      "reportsHiddenUntil": "Tus informes están ocultos hasta las <TIME>. Puedes seguir informando de problemas nuevos.",
       "reportNumber": "#<NUMBER>",
       "reportNumberAccessibility": "Informe número <NUMBER>",
       "copyReportNumber": "Copiar número de informe",
