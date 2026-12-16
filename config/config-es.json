@@ -8587,6 +8587,8 @@
         "waitingForApproval": "Esperando tu aprobación",
         "youAllowed": "Permitiste: <TOOL>",
         "youDenied": "Rechazaste: <TOOL>",
+        "autoAllowedCleanupDeletion": "Eliminado <NAME> (caché, dentro de la carpeta de la tarea)",
+        "autoAllowedCleanupAndOwnDeletion": "Eliminado <NAME> (caché o archivos que había creado, dentro de la carpeta de la tarea)",
         "notificationTitle": "Claude necesita tu aprobación",
         "notificationBody": "<TASK>: <REQUEST>",
         "instructionsLabel": "¿Algo que Claude deba saber? (opcional)",
