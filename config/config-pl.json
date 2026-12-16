@@ -6039,6 +6039,8 @@
   },
   "localReportStatus": {
     "reportDocuments": "Dokumenty",
+    "reviewFiles": "Pliki do sprawdzenia",
+    "reviewFileOpenHint": "Otwiera się w domyślnej aplikacji",
     "documentReadFailed": "Nie udało się odczytać tego dokumentu. Odśwież zgłoszenia i spróbuj ponownie.",
     "commentOnPassage": "Skomentuj ten fragment",
     "documentCommentPrompt": "Twój komentarz do tego fragmentu",

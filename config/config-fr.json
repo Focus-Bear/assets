@@ -6039,6 +6039,8 @@
   },
   "localReportStatus": {
     "reportDocuments": "Documents",
+    "reviewFiles": "Fichiers à vérifier",
+    "reviewFileOpenHint": "S'ouvre dans l'application par défaut",
     "documentReadFailed": "Impossible de lire ce document. Actualise les rapports et réessaie.",
     "commentOnPassage": "Commenter ce passage",
     "documentCommentPrompt": "Ton commentaire sur ce passage",

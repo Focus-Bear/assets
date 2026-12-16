@@ -6039,6 +6039,8 @@
   },
   "localReportStatus": {
     "reportDocuments": "Dokumente",
+    "reviewFiles": "Dateien zur Prüfung",
+    "reviewFileOpenHint": "Wird in der Standard-App geöffnet",
     "documentReadFailed": "Dieses Dokument konnte nicht gelesen werden. Aktualisiere die Meldungen und versuch es erneut.",
     "commentOnPassage": "Diese Passage kommentieren",
     "documentCommentPrompt": "Dein Kommentar zu dieser Passage",

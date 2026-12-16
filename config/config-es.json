@@ -6526,6 +6526,8 @@
     },
     "localReportStatus": {
       "reportDocuments": "Documentos",
+      "reviewFiles": "Archivos para revisar",
+      "reviewFileOpenHint": "Se abre en su aplicación predeterminada",
       "documentReadFailed": "No se pudo leer ese documento. Actualiza los informes e inténtalo de nuevo.",
       "commentOnPassage": "Comentar este fragmento",
       "documentCommentPrompt": "Tu comentario sobre este fragmento",

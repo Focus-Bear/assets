@@ -6516,6 +6516,8 @@
     },
     "localReportStatus": {
       "reportDocuments": "Documents",
+      "reviewFiles": "Files to review",
+      "reviewFileOpenHint": "Opens in its default app",
       "documentReadFailed": "Couldn't read that document. Refresh the reports and try again.",
       "commentOnPassage": "Comment on this passage",
       "documentCommentPrompt": "Your comment on this passage",
