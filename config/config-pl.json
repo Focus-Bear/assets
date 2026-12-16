@@ -1,4 +1,21 @@
 {
+  "cancelSubscriptionInfo": {
+    "buttonTitle": "Anuluj subskrypcję",
+    "confirmTitle": "Anulować subskrypcję?",
+    "confirmMessage": "Twoja subskrypcja przestanie się odnawiać. Zachowasz pełny dostęp do {date}. Nie pobierzemy już od Ciebie opłat.",
+    "confirmMessageNoDate": "Twoja subskrypcja przestanie się odnawiać z końcem bieżącego okresu rozliczeniowego. Nie pobierzemy już od Ciebie opłat.",
+    "reasonPlaceholder": "Opcjonalnie: napisz nam, dlaczego anulujesz",
+    "confirmButton": "Anuluj subskrypcję",
+    "keepButton": "Zachowaj subskrypcję",
+    "successMessage": "Twoja subskrypcja została anulowana. Zachowasz dostęp do {date}.",
+    "successMessageNoDate": "Twoja subskrypcja została anulowana. Zachowasz dostęp do końca bieżącego okresu rozliczeniowego.",
+    "alreadyCancelledMessage": "Twoja subskrypcja jest już anulowana. Zachowasz dostęp do {date}.",
+    "errorMessage": "Nie udało się anulować subskrypcji. Spróbuj ponownie albo napisz na support@focusbear.io, a anulujemy ją za Ciebie.",
+    "appStoreMessage": "Subskrypcja została wykupiona w App Store. Apple pozwala anulować ją tylko tam.",
+    "appStoreButton": "Zarządzaj w App Store",
+    "playStoreMessage": "Subskrypcja została wykupiona w Google Play. Anuluj ją w Google Play.",
+    "playStoreButton": "Zarządzaj w Google Play"
+  },
   "afterCutoffRoutineLockInfo": {
     "title": "Godziny twoich rutyn są zablokowane do jutra",
     "bannerText": "Minęła twoja godzina graniczna. Nadal możesz zmieniać nawyki porannej rutyny: dodawać je, usuwać, zmieniać ich kolejność i nazwy, a także czas trwania i opis. Godziny rozpoczęcia rutyn, twoja godzina graniczna, dzisiejsza wieczorna rutyna, pozostałe rutyny i przerwy pozostają zablokowane do jutra, a ich zmiany zostaną cofnięte przy zapisie.",

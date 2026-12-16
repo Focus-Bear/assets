@@ -1,4 +1,21 @@
 {
+  "cancelSubscriptionInfo": {
+    "buttonTitle": "Cancel subscription",
+    "confirmTitle": "Cancel your subscription?",
+    "confirmMessage": "Your subscription will stop renewing. You keep full access until {date} and won't be charged again.",
+    "confirmMessageNoDate": "Your subscription will stop renewing at the end of the current billing period. You won't be charged again.",
+    "reasonPlaceholder": "Optional: tell us why you're cancelling",
+    "confirmButton": "Cancel subscription",
+    "keepButton": "Keep subscription",
+    "successMessage": "Your subscription is cancelled. You keep access until {date}.",
+    "successMessageNoDate": "Your subscription is cancelled. You keep access until the end of the current billing period.",
+    "alreadyCancelledMessage": "Your subscription is already cancelled. You keep access until {date}.",
+    "errorMessage": "We couldn't cancel your subscription. Please try again, or email support@focusbear.io and we'll cancel it for you.",
+    "appStoreMessage": "You subscribed through the App Store. Apple only lets you cancel it there.",
+    "appStoreButton": "Manage in the App Store",
+    "playStoreMessage": "You subscribed through Google Play. Cancel it in Google Play.",
+    "playStoreButton": "Manage in Google Play"
+  },
   "afterCutoffRoutineLockInfo": {
     "title": "Routine timing is locked until tomorrow",
     "bannerText": "It's past your cutoff time. You can still change your morning routine's habits: add, remove, reorder or rename them, and change their durations and descriptions. Routine start times, your cutoff time, tonight's evening routine, your other routines and breaks stay locked until tomorrow, and changes to them are undone when you save.",

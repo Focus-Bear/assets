@@ -1,4 +1,21 @@
 {
+  "cancelSubscriptionInfo": {
+    "buttonTitle": "Abo kündigen",
+    "confirmTitle": "Dein Abo kündigen?",
+    "confirmMessage": "Dein Abo verlängert sich dann nicht mehr. Du behältst vollen Zugriff bis {date} und zahlst nichts mehr.",
+    "confirmMessageNoDate": "Dein Abo verlängert sich am Ende des aktuellen Abrechnungszeitraums nicht mehr. Du zahlst nichts mehr.",
+    "reasonPlaceholder": "Optional: Sag uns, warum du kündigst",
+    "confirmButton": "Abo kündigen",
+    "keepButton": "Abo behalten",
+    "successMessage": "Dein Abo ist gekündigt. Du behältst den Zugriff bis {date}.",
+    "successMessageNoDate": "Dein Abo ist gekündigt. Du behältst den Zugriff bis zum Ende des aktuellen Abrechnungszeitraums.",
+    "alreadyCancelledMessage": "Dein Abo ist bereits gekündigt. Du behältst den Zugriff bis {date}.",
+    "errorMessage": "Wir konnten dein Abo nicht kündigen. Versuch es noch einmal oder schreib an support@focusbear.io, dann kündigen wir es für dich.",
+    "appStoreMessage": "Du hast über den App Store abonniert. Apple lässt dich nur dort kündigen.",
+    "appStoreButton": "Im App Store verwalten",
+    "playStoreMessage": "Du hast über Google Play abonniert. Kündige es in Google Play.",
+    "playStoreButton": "In Google Play verwalten"
+  },
   "afterCutoffRoutineLockInfo": {
     "title": "Die Zeiten deiner Routinen sind bis morgen gesperrt",
     "bannerText": "Deine Grenzzeit ist vorbei. Die Gewohnheiten deiner Morgenroutine kannst du weiterhin ändern: hinzufügen, entfernen, umsortieren oder umbenennen und ihre Dauer und Beschreibung anpassen. Die Startzeiten der Routinen, deine Grenzzeit, die heutige Abendroutine, deine anderen Routinen und die Pausen bleiben bis morgen gesperrt, und Änderungen daran werden beim Speichern rückgängig gemacht.",
