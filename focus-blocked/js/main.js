@@ -187,7 +187,8 @@ try {
     );
   }
 
-  if (current_url) {
+  // A class session's block isn't the student's own to-do list's business.
+  if (current_url && !isClassSession) {
     const save_page_url_btn = document.createElement('a');
     save_page_url_btn.innerHTML = selected_lang.save_this_page_for_later(
       truncateUrlForDisplay(current_url)

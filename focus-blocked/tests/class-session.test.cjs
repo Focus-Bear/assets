@@ -10,6 +10,7 @@ const root = path.resolve(__dirname, '..');
 const REFRESH_WAIT_MS = 1200;
 const LESSON_MINUTES_LEFT = 35;
 const BLOCKED_URL = 'https://www.youtube.com/watch?v=r1917rev';
+const SAVE_FOR_LATER_ID = 'save_page_url_btn';
 
 function render(params) {
   const dom = new JSDOM(fs.readFileSync(path.join(root, 'index.html'), 'utf8'), {
@@ -42,6 +43,7 @@ for (const [lang, need, lesson] of [['en', 'I need this for my task', /end of th
       assert.equal(doc.getElementById('cuddlyBearBtn').textContent, need);
       assert.match(doc.getElementById('focusAdditionalInfo').textContent, lesson);
       assert.equal(doc.getElementById('originalUrl').style.display, 'none');
+      assert.equal(doc.getElementById(SAVE_FOR_LATER_ID), null, 'no personal to-do from a class block');
     } finally { dom.window.close(); }
   });
 }
@@ -54,5 +56,6 @@ test('a focus session page without the parameter keeps its link and wording', as
     assert.equal(doc.getElementById('cuddlyBearBtn').textContent, 'Oops I actually need this - unblock it for me');
     assert.match(doc.getElementById('focusAdditionalInfo').textContent, /end of your focus session/);
     assert.equal(doc.getElementById('originalUrl').style.display, 'inline-block');
+    assert.notEqual(doc.getElementById(SAVE_FOR_LATER_ID), null);
   } finally { dom.window.close(); }
 });
