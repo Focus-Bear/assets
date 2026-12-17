@@ -52,7 +52,9 @@ try {
     cuddlyBearBtn.classList.remove('btn');
   } else {
     cuddlyBearBtn.classList.add('btn');
-    cuddlyBearBtn.textContent = selected_lang.oops_i_actually_need_this;
+    cuddlyBearBtn.textContent = isClassSession
+      ? selected_lang.i_need_this_for_my_task
+      : selected_lang.oops_i_actually_need_this;
   }
 
   if (longTermGoalsTitle) {
@@ -88,7 +90,7 @@ try {
           selected_lang.click_here_to_re_open_the_original_url(old_url);
       };
     }
-    if (old_url) {
+    if (old_url && !isClassSession) {
       focusBlockedOriginalUrl.style.display = 'inline-block';
       focusBlockedOriginalUrl.setAttribute('href', current_url);
       focusBlockedOriginalUrl.textContent = selected_lang.original_url(
@@ -134,7 +136,7 @@ try {
             focusProgressWrapper.appendChild(focusAdditionalInfo);
           }
 
-          if (old_url) {
+          if (old_url && !isClassSession) {
             focusBlockedOriginalUrl.style.display = 'inline-block';
             focusBlockedOriginalUrl.setAttribute('href', current_url);
             focusBlockedOriginalUrl.textContent =
