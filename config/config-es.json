@@ -298,10 +298,13 @@
         "connectedViaBluetooth": "Conectado por Bluetooth a <DEVICE>",
         "searchingBluetooth": "Buscando tu Botón de enfoque por Bluetooth…",
         "firmwareUpdateNeedsUSB": "Conecta el Botón de enfoque por USB para actualizar su firmware.",
+        "openBluetoothPrivacySettings": "Abrir ajustes de privacidad",
+        "bluetoothPermissionStandAside": "Quitando pantalla completa para que puedas permitir el Bluetooth de tu Focus Button",
         "bluetoothOff": "El Bluetooth está desactivado. Actívalo en el Centro de control para conectar tu Botón de enfoque.",
-        "bluetoothDenied": "Focus Bear no tiene permiso para usar el Bluetooth. Permítelo en Ajustes del Sistema → Privacidad y seguridad → Bluetooth.",
+        "bluetoothDenied": "Focus Bear necesita permiso de Bluetooth para encontrar tu Botón de enfoque.",
         "bluetoothUnsupported": "Este Mac no es compatible con Bluetooth de bajo consumo. Conecta el Botón de enfoque por USB.",
-        "bluetoothNotFound": "No se encontró ningún Botón de enfoque por Bluetooth. Asegúrate de que esté encendido y cerca, y vuelve a intentarlo."
+        "bluetoothNotFound": "No se encontró ningún Botón de enfoque cerca. Asegúrate de que esté encendido, cerca de este Mac y con el firmware 1.10 o posterior. Se conecta a dos dispositivos como máximo, así que si ya hay dos conectados, desconecta uno.",
+        "bluetoothNotResponding": "El Bluetooth no responde. Desactívalo y vuelve a activarlo en el Centro de control, y vuelve a intentarlo."
     },
     "externalToolInfo": {
         "statusRunning": "En ejecución",

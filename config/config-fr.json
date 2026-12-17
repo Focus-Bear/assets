@@ -265,10 +265,13 @@
     "connectedViaBluetooth": "Connecté en Bluetooth à <DEVICE>",
     "searchingBluetooth": "Recherche de ton Focus Button en Bluetooth…",
     "firmwareUpdateNeedsUSB": "Connecte le Focus Button en USB pour mettre à jour son firmware.",
+    "openBluetoothPrivacySettings": "Ouvrir les réglages de confidentialité",
+    "bluetoothPermissionStandAside": "Sortie du plein écran pour que tu puisses autoriser le Bluetooth de ton Focus Button",
     "bluetoothOff": "Le Bluetooth est désactivé. Active-le dans le Centre de contrôle pour connecter ton Focus Button.",
-    "bluetoothDenied": "Focus Bear n'est pas autorisé à utiliser le Bluetooth. Autorise-le dans Réglages Système → Confidentialité et sécurité → Bluetooth.",
+    "bluetoothDenied": "Focus Bear a besoin de l'autorisation Bluetooth pour trouver ton Focus Button.",
     "bluetoothUnsupported": "Ce Mac ne prend pas en charge le Bluetooth basse consommation. Connecte plutôt le Focus Button en USB.",
-    "bluetoothNotFound": "Aucun Focus Button trouvé en Bluetooth. Vérifie qu'il est allumé et à proximité, puis réessaie."
+    "bluetoothNotFound": "Aucun Focus Button trouvé à proximité. Vérifie qu'il est allumé, près de ce Mac et en firmware 1.10 ou plus récent. Il se connecte à deux appareils au maximum : si deux sont déjà connectés, déconnectes-en un.",
+    "bluetoothNotResponding": "Le Bluetooth ne répond pas. Désactive-le puis réactive-le dans le Centre de contrôle, puis réessaie."
   },
   "externalToolInfo": {
     "statusRunning": "En cours d'exécution",
