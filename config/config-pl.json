@@ -237,6 +237,7 @@
   "focusButtonInfo": {
     "focusSessionEmoji": "Emoji sesji skupienia",
     "focusEmojiHint": "Wybierz do 5 emoji — przycisk losowo pokazuje jedno z nich jako główne, gdy rozpoczynasz sesję skupienia.",
+    "quantityHint": "OBRÓĆ, ABY USTAWIĆ, NACIŚNIJ, ABY ZAPISAĆ",
     "save": "Zapisz",
     "habitIconsLabel": "Ikony nawyków",
     "focusIconsLabel": "Ikony sesji skupienia",

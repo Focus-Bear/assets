@@ -270,6 +270,7 @@
     "focusButtonInfo":{
         "focusSessionEmoji": "Focus session emoji",
         "focusEmojiHint": "Pick up to 5 emoji — the button shows a random one as the hero when you start a focus session.",
+        "quantityHint": "TURN TO SET, PRESS TO LOG",
         "save": "Save",
         "habitIconsLabel": "Habit icons",
         "focusIconsLabel": "Focus session icons",
