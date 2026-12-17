@@ -8700,6 +8700,8 @@
         "waitingForApproval": "Esperando tu aprobación",
         "youAllowed": "Permitiste: <TOOL>",
         "youDenied": "Rechazaste: <TOOL>",
+        "autoAllowedCleanupDeletion": "Eliminado <NAME> (caché, dentro de la carpeta de la tarea)",
+        "autoAllowedCleanupAndOwnDeletion": "Eliminado <NAME> (caché o archivos que había creado, dentro de la carpeta de la tarea)",
         "approvalAfterInputClosed": "El siguiente paso de Claude necesitaba tu aprobación después de que terminara su turno, así que Claude Code lo rechazó antes de que te llegara. No rechazaste nada: Claude lo intentará de nuevo.",
         "autoAllowedFileDeletion": "Permitido automáticamente: borró un archivo que había creado (<NAME>)",
         "autoAllowedFilesDeletion": "Permitido automáticamente: borró <COUNT> archivos que había creado (<NAME>)",

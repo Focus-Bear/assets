@@ -8658,6 +8658,8 @@
         "waitingForApproval": "En attente de ton accord",
         "youAllowed": "Tu as autorisé : <TOOL>",
         "youDenied": "Tu as refusé : <TOOL>",
+        "autoAllowedCleanupDeletion": "Supprimé <NAME> (cache, dans le dossier de la tâche)",
+        "autoAllowedCleanupAndOwnDeletion": "Supprimé <NAME> (cache ou fichiers qu’il avait créés, dans le dossier de la tâche)",
         "approvalAfterInputClosed": "L'étape suivante de Claude demandait ton accord après la fin de son tour, donc Claude Code l'a refusée avant qu'elle t'arrive. Tu n'as rien refusé : Claude va réessayer.",
         "autoAllowedFileDeletion": "Autorisé automatiquement : a supprimé un fichier qu’il avait créé (<NAME>)",
         "autoAllowedFilesDeletion": "Autorisé automatiquement : a supprimé <COUNT> fichiers qu’il avait créés (<NAME>)",

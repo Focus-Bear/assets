@@ -8658,6 +8658,8 @@
         "waitingForApproval": "Wartet auf deine Freigabe",
         "youAllowed": "Du hast erlaubt: <TOOL>",
         "youDenied": "Du hast abgelehnt: <TOOL>",
+        "autoAllowedCleanupDeletion": "<NAME> entfernt (Cache, im Aufgabenordner)",
+        "autoAllowedCleanupAndOwnDeletion": "<NAME> entfernt (Cache oder selbst erstellte Dateien, im Aufgabenordner)",
         "approvalAfterInputClosed": "Claudes nächster Schritt brauchte deine Freigabe, nachdem sein Zug schon beendet war, deshalb hat Claude Code ihn abgelehnt, bevor er dich erreicht hat. Du hast nichts abgelehnt: Claude versucht es noch einmal.",
         "autoAllowedFileDeletion": "Automatisch erlaubt: eine selbst erstellte Datei gelöscht (<NAME>)",
         "autoAllowedFilesDeletion": "Automatisch erlaubt: <COUNT> selbst erstellte Dateien gelöscht (<NAME>)",

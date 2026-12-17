@@ -8658,6 +8658,8 @@
         "waitingForApproval": "Czeka na twoją zgodę",
         "youAllowed": "Zezwolono: <TOOL>",
         "youDenied": "Odmówiono: <TOOL>",
+        "autoAllowedCleanupDeletion": "Usunięto <NAME> (pamięć podręczna, w folderze zadania)",
+        "autoAllowedCleanupAndOwnDeletion": "Usunięto <NAME> (pamięć podręczna lub utworzone przez niego pliki, w folderze zadania)",
         "approvalAfterInputClosed": "Kolejny krok Claude wymagał Twojej zgody już po zakończeniu jego tury, więc Claude Code odrzucił go, zanim do Ciebie dotarł. Niczego nie odrzuciłeś: Claude spróbuje ponownie.",
         "autoAllowedFileDeletion": "Zezwolono automatycznie: usunięto utworzony przez niego plik (<NAME>)",
         "autoAllowedFilesDeletion": "Zezwolono automatycznie: usunięto utworzone przez niego pliki: <COUNT> (<NAME>)",

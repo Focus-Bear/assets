@@ -8690,6 +8690,8 @@
         "waitingForApproval": "Waiting for your approval",
         "youAllowed": "You allowed: <TOOL>",
         "youDenied": "You denied: <TOOL>",
+        "autoAllowedCleanupDeletion": "Removed <NAME> (cache, inside the task folder)",
+        "autoAllowedCleanupAndOwnDeletion": "Removed <NAME> (cache or files it created, inside the task folder)",
         "approvalAfterInputClosed": "Claude's next step needed your approval after its turn had ended, so Claude Code turned it down before it reached you. You didn't decline anything: Claude will try it again.",
         "autoAllowedFileDeletion": "Auto-allowed: deleted a file it created (<NAME>)",
         "autoAllowedFilesDeletion": "Auto-allowed: deleted <COUNT> files it created (<NAME>)",
