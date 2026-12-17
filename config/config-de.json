@@ -8545,6 +8545,8 @@
         "waitingForApproval": "Wartet auf deine Freigabe",
         "youAllowed": "Du hast erlaubt: <TOOL>",
         "youDenied": "Du hast abgelehnt: <TOOL>",
+        "autoAllowedCleanupDeletion": "<NAME> entfernt (Cache, im Aufgabenordner)",
+        "autoAllowedCleanupAndOwnDeletion": "<NAME> entfernt (Cache oder selbst erstellte Dateien, im Aufgabenordner)",
         "notificationTitle": "Claude braucht deine Freigabe",
         "notificationBody": "<TASK>: <REQUEST>",
         "instructionsLabel": "Sollte Claude noch etwas wissen? (optional)",

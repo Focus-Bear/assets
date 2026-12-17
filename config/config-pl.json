@@ -8545,6 +8545,8 @@
         "waitingForApproval": "Czeka na twoją zgodę",
         "youAllowed": "Zezwolono: <TOOL>",
         "youDenied": "Odmówiono: <TOOL>",
+        "autoAllowedCleanupDeletion": "Usunięto <NAME> (pamięć podręczna, w folderze zadania)",
+        "autoAllowedCleanupAndOwnDeletion": "Usunięto <NAME> (pamięć podręczna lub utworzone przez niego pliki, w folderze zadania)",
         "notificationTitle": "Claude potrzebuje twojej zgody",
         "notificationBody": "<TASK>: <REQUEST>",
         "instructionsLabel": "Coś, o czym Claude powinien wiedzieć? (opcjonalnie)",

@@ -8545,6 +8545,8 @@
         "waitingForApproval": "En attente de ton accord",
         "youAllowed": "Tu as autorisé : <TOOL>",
         "youDenied": "Tu as refusé : <TOOL>",
+        "autoAllowedCleanupDeletion": "Supprimé <NAME> (cache, dans le dossier de la tâche)",
+        "autoAllowedCleanupAndOwnDeletion": "Supprimé <NAME> (cache ou fichiers qu’il avait créés, dans le dossier de la tâche)",
         "notificationTitle": "Claude a besoin de ton accord",
         "notificationBody": "<TASK> : <REQUEST>",
         "instructionsLabel": "Quelque chose que Claude devrait savoir ? (facultatif)",
