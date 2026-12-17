@@ -279,7 +279,19 @@
     "portsDetected": "Erkannte Anschlüsse: <PORTS>",
     "connectingWithPorts": "Verbinde …\nErkannte Anschlüsse: <PORTS>",
     "noDeviceFound": "Kein Focus Button gefunden.\nErkannte Anschlüsse: <PORTS>\nSchließe das Gerät per USB an und klicke erneut auf Verbinden.",
-    "stillConnecting": "Verbindung mit <PORTS> läuft noch …\nWenn das nicht fertig wird, belegt vielleicht eine andere App das Gerät oder es muss neu eingesteckt werden. Klicke auf Abbrechen, um es erneut zu versuchen."
+    "stillConnecting": "Verbindung mit <PORTS> läuft noch …\nWenn das nicht fertig wird, belegt vielleicht eine andere App das Gerät oder es muss neu eingesteckt werden. Klicke auf Abbrechen, um es erneut zu versuchen.",
+    "connectViaBluetooth": "Über Bluetooth verbinden",
+    "connectedViaUSB": "Über USB verbunden",
+    "connectedViaBluetooth": "Über Bluetooth mit <DEVICE> verbunden",
+    "searchingBluetooth": "Suche deinen Focus Button über Bluetooth …",
+    "firmwareUpdateNeedsUSB": "Verbinde den Focus Button über USB, um seine Firmware zu aktualisieren.",
+    "openBluetoothPrivacySettings": "Datenschutzeinstellungen öffnen",
+    "bluetoothPermissionStandAside": "Vollbild wird beendet, damit du Bluetooth für deinen Focus Button erlauben kannst",
+    "bluetoothOff": "Bluetooth ist ausgeschaltet. Schalte es im Kontrollzentrum ein, um deinen Focus Button zu verbinden.",
+    "bluetoothDenied": "Focus Bear braucht die Bluetooth-Berechtigung, um deinen Focus Button zu finden.",
+    "bluetoothUnsupported": "Dieser Mac unterstützt kein Bluetooth Low Energy. Verbinde den Focus Button stattdessen über USB.",
+    "bluetoothNotFound": "Kein Focus Button in der Nähe gefunden. Achte darauf, dass er eingeschaltet ist, nah an diesem Mac liegt und Firmware 1.10 oder neuer hat. Er verbindet sich mit höchstens zwei Geräten – sind schon zwei verbunden, trenne eines.",
+    "bluetoothNotResponding": "Bluetooth reagiert nicht. Schalte es im Kontrollzentrum aus und wieder ein und versuche es dann erneut."
   },
   "externalToolInfo": {
     "statusRunning": "Läuft",
