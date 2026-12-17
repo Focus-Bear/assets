@@ -263,6 +263,7 @@
     "searching": "Szukanie podłączonego Focus Button…",
     "openFailed": "Znaleziono urządzenie, ale nie udało się otworzyć połączenia — spróbuj je odłączyć i podłączyć ponownie.",
     "notFound": "Nie znaleziono Focus Button. Upewnij się, że jest podłączony kablem USB do transmisji danych (nie tylko do ładowania), a potem ponownie kliknij Połącz.",
+    "connectFailed": "Nie znaleziono Focus Button ani przez USB, ani przez Bluetooth. Podłącz go kablem USB do transmisji danych (nie tylko do ładowania) albo włącz go i zbliż do tego Maca, a potem ponownie naciśnij Połącz.",
     "shopPitch": "Nie masz jeszcze Focus Button? To fizyczny minutnik na biurko, który uruchamia tutaj sesje skupienia.",
     "shopLink": "Kup swój na button.focusbear.io",
     "connectedStatus": "✓ Połączono.",

@@ -263,6 +263,7 @@
     "searching": "Suche nach einem verbundenen Focus Button …",
     "openFailed": "Gerät gefunden, aber die Verbindung konnte nicht geöffnet werden — versuche, es aus- und wieder einzustecken.",
     "notFound": "Kein Focus Button gefunden. Stelle sicher, dass er mit einem USB-Datenkabel (nicht nur zum Laden) angeschlossen ist, und tippe dann erneut auf Verbinden.",
+    "connectFailed": "Dein Focus Button wurde weder über USB noch über Bluetooth gefunden. Schließe ihn mit einem USB-Datenkabel an (nicht nur zum Laden) oder schalte ihn ein und lege ihn nah an diesen Mac. Tippe dann erneut auf Verbinden.",
     "shopPitch": "Du hast noch keinen Focus Button? Er ist ein physischer Timer für deinen Schreibtisch, der hier Fokus-Sitzungen startet.",
     "shopLink": "Hol dir deinen auf button.focusbear.io",
     "connectedStatus": "✓ Verbunden.",
