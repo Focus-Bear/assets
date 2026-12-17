@@ -278,6 +278,7 @@
         "checkingHabitIcons": "Comprobando iconos de hábitos…",
         "checkingFocusIcons": "Comprobando iconos de enfoque…",
         "focusIconsSyncIncomplete": "⚠️ No se pudieron sincronizar todos los iconos de enfoque — inténtalo de nuevo",
+        "nextHabitLabel": "PRÓXIMO HÁBITO",
         "connected": "Conectado",
         "notConnected": "No conectado",
         "connect": "Conectar",

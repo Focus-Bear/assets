@@ -245,6 +245,7 @@
     "checkingHabitIcons": "Gewohnheits-Symbole werden geprüft …",
     "checkingFocusIcons": "Fokus-Symbole werden geprüft …",
     "focusIconsSyncIncomplete": "⚠️ Nicht alle Fokus-Symbole konnten synchronisiert werden — versuche es erneut",
+    "nextHabitLabel": "NÄCHSTE GEWOHNHEIT",
     "connected": "Verbunden",
     "notConnected": "Nicht verbunden",
     "connect": "Verbinden",
