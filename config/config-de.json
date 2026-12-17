@@ -8815,6 +8815,8 @@
         "cancelDelegationHelp": "Diese Delegierung nicht starten. Deine Anweisungen bleiben hier als Entwurf, damit du später erneut delegieren kannst.",
         "updateSchedule": "Aktualisieren",
         "updateScheduleHelp": "Claude bekommt diese Anweisungen, wenn es startet.",
+        "draftRestored": "Entwurf wiederhergestellt",
+        "draftRestoredHelp": "Was du hier geschrieben hast, ist wieder da. Sende es ab oder leere das Feld, um es zu verwerfen.",
         "taskDetailsLabel": "Claude",
         "taskDetailsDelegateHelp": "Speichert deine Änderungen an dieser Aufgabe und öffnet dann „An Claude delegieren“.",
         "openDelegation": "Delegation öffnen",

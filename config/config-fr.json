@@ -8815,6 +8815,8 @@
         "cancelDelegationHelp": "Ne pas lancer cette délégation. Tes instructions restent ici comme brouillon, pour que tu puisses déléguer à nouveau plus tard.",
         "updateSchedule": "Mettre à jour",
         "updateScheduleHelp": "Donner ces instructions à Claude quand il commence.",
+        "draftRestored": "Brouillon restauré",
+        "draftRestoredHelp": "Ce que tu étais en train d’écrire ici est revenu. Envoie-le, ou vide le champ pour l’effacer.",
         "taskDetailsLabel": "Claude",
         "taskDetailsDelegateHelp": "Enregistre tes modifications de cette tâche, puis ouvre Déléguer à Claude.",
         "openDelegation": "Ouvrir la délégation",
