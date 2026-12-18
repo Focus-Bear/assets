@@ -2254,7 +2254,7 @@
       "aiUpgrade": "Mejorar plan",
       "imageSearchOpen": "Buscar imágenes",
       "imageSearchTitle": "Imágenes de Wikimedia Commons",
-      "imageSearchIntro": "De uso libre citando al autor. Al añadir una, también se añade a la tarjeta una línea de crédito.",
+      "imageSearchIntro": "De uso libre con atribución. Al añadir una, también se añade a la tarjeta una línea de atribución.",
       "imageSearchPlaceholder": "¿Qué debería mostrar la imagen?",
       "imageSearchButton": "Buscar",
       "imageSearchSearching": "Buscando…",

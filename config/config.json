@@ -2242,7 +2242,7 @@
       "aiUpgrade": "Upgrade",
       "imageSearchOpen": "Find images",
       "imageSearchTitle": "Images from Wikimedia Commons",
-      "imageSearchIntro": "Free to use with credit. Adding one also adds a credit line to the card.",
+      "imageSearchIntro": "Free to use with attribution. Adding one also adds an attribution line to the card.",
       "imageSearchPlaceholder": "What should the image show?",
       "imageSearchButton": "Search",
       "imageSearchSearching": "Searching…",
