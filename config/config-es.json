@@ -4676,6 +4676,16 @@
         "descriptionText": "¡Ya lo tienes! Sigue tu rutina personalizada y marca cada paso a medida que avanzas.",
         "buttonStartRoutineText": "Iniciar <ROUTINE> ahora"
     },
+    "quickNoteInfo":{
+        "windowTitle": "Nota rápida",
+        "titlePlaceholder": "Título (opcional)",
+        "bodyLabel": "Nota",
+        "save": "Guardar",
+        "saving": "Guardando…",
+        "saved": "Guardada en Notas",
+        "saveFailed": "No se pudo guardar la nota. Tu texto se conserva; inténtalo de nuevo.",
+        "buttonTooltip": "Nota rápida"
+    },
     "nudgeFocusAlignmentScoreDippingVcInfo":{
         "arrayAlignmentScoreDown": [
             "Nos desviamos del tema, volvamos a él.",

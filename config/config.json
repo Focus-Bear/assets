@@ -4666,6 +4666,16 @@
         "descriptionText": "You’ve got this! Follow your custom routine and check off each step as you go.",
         "buttonStartRoutineText": "Start <ROUTINE> now"
     },
+    "quickNoteInfo":{
+        "windowTitle": "Quick note",
+        "titlePlaceholder": "Title (optional)",
+        "bodyLabel": "Note",
+        "save": "Save",
+        "saving": "Saving…",
+        "saved": "Saved to Notes",
+        "saveFailed": "Couldn't save the note. Your text is kept; try again.",
+        "buttonTooltip": "Quick note"
+    },
     "nudgeFocusAlignmentScoreDippingVcInfo":{
         "arrayAlignmentScoreDown": [
             "Drifting off track—let’s bring it back.",
