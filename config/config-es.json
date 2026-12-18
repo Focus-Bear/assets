@@ -7140,6 +7140,7 @@
       "taskSavedForLater": "Tarea guardada para más tarde ({0})",
       "blockPageTaskSavedHeadline": "Tarea guardada para más tarde",
         "couldWaitTitle": "Parece que esto puede esperar...",
+        "workingOnTitle": "¿En qué estás trabajando?",
         "lowerPriority": "Oye — parece que estás trabajando en algo de menor prioridad ({0}).",
         "topTasksIntro": "Un recordatorio de las tareas principales de tu Plan del día:",
         "noTasks": "Aún no tienes tareas en tu Plan del día. Añade un par para que tu compañero pueda ayudarte a priorizar.",

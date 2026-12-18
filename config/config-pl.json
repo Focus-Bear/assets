@@ -6612,6 +6612,7 @@
     "taskSavedForLater": "Zadanie zapisane na później ({0})",
     "blockPageTaskSavedHeadline": "Zadanie zapisane na później",
     "couldWaitTitle": "Wygląda na to, że to może poczekać...",
+    "workingOnTitle": "Nad czym teraz pracujesz?",
     "lowerPriority": "Hej — wygląda na to, że pracujesz nad czymś o niższym priorytecie ({0}).",
     "topTasksIntro": "Przypomnienie najważniejszych zadań z twojego Planu dnia:",
     "noTasks": "Nie masz jeszcze żadnych zadań w Planie dnia. Dodaj kilka, żeby twój kompan mógł pomóc ci ustalić priorytety.",
