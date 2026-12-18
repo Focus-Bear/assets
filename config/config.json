@@ -3960,6 +3960,7 @@
         "arrayCommunityOptions": ["Sub-Reddit", "Facebook Messenger Community", "Facebook Group", "Other"],
         "titleWhatsAppGroup": "Join the Focus Bear WhatsApp group to exchange ideas, organize co-working/body doubling sessions, and get support with the app!",
         "buttonJoinWhatsAppGroupText": "Join WhatsApp Group",
+        "buttonOurManifestoText": "Our manifesto",
         "tabGetSupport": "Get Support",
         "titleAddScreenshots": "Drag and drop screenshots here that you want to share",
         "buttonSelectScreenshots": "Select Screenshots",
