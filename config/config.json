@@ -8220,6 +8220,7 @@
         "buttonAttachChatPdf": "Attach a PDF",
         "buttonRemoveChatAttachment": "Remove attachment",
         "buttonNewChat": "New chat",
+        "buttonChatJumpToLatest": "Jump to latest",
         "buttonCloseChat": "Close",
         "chatThinkingText": "Thinking…",
         "chatWorkingText": "Working on it…",

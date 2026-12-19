@@ -8188,6 +8188,7 @@
     "buttonAttachChatPdf": "Joindre un PDF",
     "buttonRemoveChatAttachment": "Retirer la pièce jointe",
     "buttonNewChat": "Nouvelle discussion",
+    "buttonChatJumpToLatest": "Aller au dernier message",
     "buttonCloseChat": "Fermer",
     "chatThinkingText": "Réflexion…",
     "chatWorkingText": "En cours…",
