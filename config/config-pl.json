@@ -5427,6 +5427,8 @@
     "eventRemoveFailedTitle": "Nie udało się usunąć tego wydarzenia",
     "eventRemoveFailedMessage": "Twój kalendarz nie pozwolił Focus Bear usunąć tego wydarzenia. Może znajdować się w kalendarzu tylko do odczytu albo zostało już usunięte w innym miejscu.",
     "eventRemoveFailedOk": "OK",
+    "eventEditRevertedTitle": "Kalendarz cofnął tę zmianę",
+    "eventEditRevertedMessage": "Kalendarz zapisał zmianę, a potem przywrócił poprzednią godzinę, zwykle dlatego, że tylko organizator może zmienić to wydarzenie. Twój plan dnia zachowuje nową godzinę, ale dla pozostałych osób wydarzenie się nie zmienia.",
     "removeRepeatingInfo": "Chcesz usunąć tylko to wydarzenie, czy wszystkie wydarzenia z serii?",
     "showEarlierEvents": "Pokaż wcześniejsze dzisiejsze wydarzenia",
     "hideHabitBlocks": "Ukryj nawyki",
