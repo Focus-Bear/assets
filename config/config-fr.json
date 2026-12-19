@@ -6250,6 +6250,7 @@
     "queuedLateNightDetail": "Envoyé tard dans la nuit, donc Claude attend 2 heures avant de commencer.",
     "reviewOpensAt": "La relecture ouvre à <TIME>",
     "reviewLockedExplanation": "Vous pouvez toujours signaler de nouveaux problèmes et compléter les rapports ouverts.",
+    "reportsHiddenUntil": "Vos rapports sont masqués jusqu'à <TIME>. Vous pouvez toujours signaler de nouveaux problèmes.",
     "reportNumber": "#<NUMBER>",
     "reportNumberAccessibility": "Rapport numéro <NUMBER>",
     "copyReportNumber": "Copier le numéro du rapport",

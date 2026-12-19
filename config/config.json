@@ -6727,6 +6727,7 @@
       "queuedLateNightDetail": "Filed late at night, so Claude waits 2 hours before starting.",
       "reviewOpensAt": "Reviewing opens at <TIME>",
       "reviewLockedExplanation": "You can still report new problems and add detail to open reports.",
+      "reportsHiddenUntil": "Your reports are hidden until <TIME>. You can still report new problems.",
       "reportNumber": "#<NUMBER>",
       "reportNumberAccessibility": "Report number <NUMBER>",
       "copyReportNumber": "Copy report number",
