@@ -6158,6 +6158,12 @@
   },
   "localReportStatus": {
     "reportDocuments": "Dokumente",
+    "reviewFiles": "Dateien zur Prüfung",
+    "reviewFileOpenHint": "Vorschau dieser Datei anzeigen",
+    "reviewFileMissing": "<FILE> ist nicht mehr im Ordner dieser Meldung. Aktualisiere die Meldungen, um die Datei zu finden.",
+    "previewOpenInApp": "In <APP> öffnen",
+    "previewOpenInDefaultApp": "Öffnen",
+    "previewShowInFinder": "Im Finder zeigen",
     "documentReadFailed": "Dieses Dokument konnte nicht gelesen werden. Aktualisiere die Meldungen und versuch es erneut.",
     "commentOnPassage": "Diese Passage kommentieren",
     "documentCommentPrompt": "Dein Kommentar zu dieser Passage",

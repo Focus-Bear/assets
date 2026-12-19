@@ -6635,6 +6635,12 @@
     },
     "localReportStatus": {
       "reportDocuments": "Documents",
+      "reviewFiles": "Files to review",
+      "reviewFileOpenHint": "Preview this file",
+      "reviewFileMissing": "<FILE> is no longer in this report's folder. Refresh the reports to find it.",
+      "previewOpenInApp": "Open in <APP>",
+      "previewOpenInDefaultApp": "Open",
+      "previewShowInFinder": "Show in Finder",
       "documentReadFailed": "Couldn't read that document. Refresh the reports and try again.",
       "commentOnPassage": "Comment on this passage",
       "documentCommentPrompt": "Your comment on this passage",
