@@ -89,4 +89,10 @@ const FOCUS_VERIFY_PARAMS = {
 };
 
 const URL_TRUE = String(true);
+
+/** A PACT class session blocked the page (the Mac app adds `class_session=1`). */
+const CLASS_SESSION_PARAM = {
+  NAME: 'class_session',
+  PRESENT: '1',
+};
 const URL_FALSE = String(false);

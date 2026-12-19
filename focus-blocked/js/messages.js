@@ -31,8 +31,9 @@ const getFocusTitle = (
         remainingTime,
         focus_block_completed
       ),
-      additional_info:
-        selected_lang.focus_block_inprogress_additionalInfo(remainingTime),
+      additional_info: isClassSession
+        ? selected_lang.class_session_additionalInfo(remainingTime)
+        : selected_lang.focus_block_inprogress_additionalInfo(remainingTime),
     };
   } else if (block_type === FOCUS_BLOCK_OPTION.FOCUS_BLOCK_OVER)
     return {
