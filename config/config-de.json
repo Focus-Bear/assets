@@ -8372,6 +8372,16 @@
     "zoomOutText": "Verkleinern (Strg+Minus)",
     "fitWidthHelpText": "Seite an die Breite anpassen (Strg+0)"
   },
+  "quickNoteInfo": {
+    "windowTitle": "Schnellnotiz",
+    "titlePlaceholder": "Titel (optional)",
+    "bodyLabel": "Notiz",
+    "save": "Speichern",
+    "saving": "Wird gespeichert …",
+    "saved": "In Notizen gespeichert",
+    "saveFailed": "Die Notiz konnte nicht gespeichert werden. Dein Text bleibt erhalten; versuch es erneut.",
+    "buttonTooltip": "Schnellnotiz"
+  },
   "meetingRecordingInfo": {
     "promptTitle": "Möchtest du dieses Meeting aufnehmen?",
     "promptMessageText": "Focus Bear kann den Ton und deinen Bildschirm aufnehmen und die Transkription in einer Notiz speichern, damit du sie später durchsehen kannst.",
@@ -8602,6 +8612,8 @@
     "feedbackDeveloperOptionsText": "Entwickleroptionen",
     "feedbackMicrophoneSilentText": "Dein Mikrofon ist nicht zu hören",
     "feedbackMicrophoneSilentNoteText": "Dein Mikrofon sendet Focus Bear nur Stille, daher kann es dein Sprechen nicht auswerten. Ein Anruf im Browser von Focus Bear kann das beim eingebauten Mikrofon verursachen; ein Headset oder USB-Mikrofon vermeidet es.",
+    "feedbackMicrophoneQuietText": "Bisher nur Hintergrundgeräusche",
+    "feedbackMicrophoneQuietNoteText": "Focus Bear hört auf <NAME>, hat aber seit einer Minute nichts gehört, das nach Sprache klingt. Wenn du sprichst, bist du vielleicht im Anruf stummgeschaltet, oder der Anruf nutzt ein anderes Mikrofon: Wähle in den Aufnahmeeinstellungen das Mikrofon, in das du sprichst.",
     "feedbackHeardWordsText": "Gehört: bisher <NUMBER> Wörter",
     "feedbackHeardOneWordText": "Gehört: bisher 1 Wort",
     "feedbackHeardNoWordsYetText": "Gehört: wird transkribiert…",

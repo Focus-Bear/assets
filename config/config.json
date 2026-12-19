@@ -4666,6 +4666,16 @@
         "descriptionText": "You’ve got this! Follow your custom routine and check off each step as you go.",
         "buttonStartRoutineText": "Start <ROUTINE> now"
     },
+    "quickNoteInfo":{
+        "windowTitle": "Quick note",
+        "titlePlaceholder": "Title (optional)",
+        "bodyLabel": "Note",
+        "save": "Save",
+        "saving": "Saving…",
+        "saved": "Saved to Notes",
+        "saveFailed": "Couldn't save the note. Your text is kept; try again.",
+        "buttonTooltip": "Quick note"
+    },
     "nudgeFocusAlignmentScoreDippingVcInfo":{
         "arrayAlignmentScoreDown": [
             "Drifting off track—let’s bring it back.",
@@ -8634,6 +8644,8 @@
         "feedbackDeveloperOptionsText": "Developer options",
         "feedbackMicrophoneSilentText": "Can't hear your microphone",
         "feedbackMicrophoneSilentNoteText": "Your microphone is sending Focus Bear only silence, so it can't follow your speaking. A call in Focus Bear's browser can do this to the built-in microphone; a headset or USB microphone avoids it.",
+        "feedbackMicrophoneQuietText": "Only background noise so far",
+        "feedbackMicrophoneQuietNoteText": "Focus Bear is listening to <NAME>, but it has heard nothing like speech for a minute. If you are talking, you may be muted in the call, or the call may be using a different microphone: pick the one you speak into in Recording settings.",
         "feedbackHeardWordsText": "Heard you: <NUMBER> words so far",
         "feedbackHeardOneWordText": "Heard you: 1 word so far",
         "feedbackHeardNoWordsYetText": "Heard you: transcribing…",
