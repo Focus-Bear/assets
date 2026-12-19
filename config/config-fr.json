@@ -8355,6 +8355,16 @@
     "zoomOutText": "Zoom arrière (Ctrl+Moins)",
     "fitWidthHelpText": "Ajuster la page à la largeur (Ctrl+0)"
   },
+  "quickNoteInfo": {
+    "windowTitle": "Note rapide",
+    "titlePlaceholder": "Titre (facultatif)",
+    "bodyLabel": "Note",
+    "save": "Enregistrer",
+    "saving": "Enregistrement…",
+    "saved": "Enregistrée dans Notes",
+    "saveFailed": "Impossible d'enregistrer la note. Ton texte est conservé ; réessaie.",
+    "buttonTooltip": "Note rapide"
+  },
   "meetingRecordingInfo": {
     "promptTitle": "Voulez-vous enregistrer cette réunion ?",
     "promptMessageText": "Focus Bear peut enregistrer le son et votre écran, et enregistrer la transcription dans une note pour que vous la relisiez plus tard.",
@@ -8585,6 +8595,8 @@
     "feedbackDeveloperOptionsText": "Options pour les développeurs",
     "feedbackMicrophoneSilentText": "Votre micro est inaudible",
     "feedbackMicrophoneSilentNoteText": "Votre micro n'envoie que du silence à Focus Bear, qui ne peut donc pas suivre votre prise de parole. Un appel dans le navigateur de Focus Bear peut provoquer cela avec le micro intégré ; un casque ou un micro USB l'évite.",
+    "feedbackMicrophoneQuietText": "Seulement du bruit de fond pour l'instant",
+    "feedbackMicrophoneQuietNoteText": "Focus Bear écoute <NAME>, mais n'a rien entendu qui ressemble à de la parole depuis une minute. Si vous parlez, vous êtes peut-être en sourdine dans l'appel, ou l'appel utilise un autre micro : choisissez celui que vous utilisez dans les réglages d'enregistrement.",
     "feedbackHeardWordsText": "Entendu : <NUMBER> mots pour l'instant",
     "feedbackHeardOneWordText": "Entendu : 1 mot pour l'instant",
     "feedbackHeardNoWordsYetText": "Entendu : transcription en cours…",

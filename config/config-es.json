@@ -8637,6 +8637,8 @@
         "feedbackDeveloperOptionsText": "Opciones de desarrollador",
         "feedbackMicrophoneSilentText": "No se oye tu micrófono",
         "feedbackMicrophoneSilentNoteText": "Tu micrófono solo le envía silencio a Focus Bear, así que no puede seguir lo que dices. Una llamada en el navegador de Focus Bear puede provocarlo con el micrófono integrado; unos auriculares con micrófono o un micrófono USB lo evitan.",
+        "feedbackMicrophoneQuietText": "Solo se oye ruido de fondo",
+        "feedbackMicrophoneQuietNoteText": "Focus Bear está escuchando <NAME>, pero lleva un minuto sin oír nada parecido a voz. Si estás hablando, puede que estés silenciado en la llamada o que la llamada use otro micrófono: elige el que usas en Ajustes de grabación.",
         "feedbackHeardWordsText": "Te he oído: <NUMBER> palabras hasta ahora",
         "feedbackHeardOneWordText": "Te he oído: 1 palabra hasta ahora",
         "feedbackHeardNoWordsYetText": "Te he oído: transcribiendo…",
