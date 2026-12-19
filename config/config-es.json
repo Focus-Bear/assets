@@ -5184,6 +5184,8 @@
         "websitesDeletedText": "Sitios web eliminados correctamente",
         "couldNotDeleteWebsitesText": "No se pudieron eliminar los sitios web guardados",
         "viewWhatMattersText": "Lo que importa",
+        "showTimelineText": "Mostrar la cronología",
+        "hideTimelineText": "Ocultar la cronología",
         "viewAllProjectsText": "Todos los proyectos",
         "browseAllProjectsText": "Ver todos los proyectos",
         "focusEmptyTitle": "Nada requiere atención esta semana",
