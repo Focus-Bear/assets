@@ -5917,6 +5917,8 @@
         "eventRemoveFailedTitle": "Couldn't remove this event",
         "eventRemoveFailedMessage": "Your calendar wouldn't let Focus Bear remove this event. It may live in a read-only calendar, or have already been deleted elsewhere.",
         "eventRemoveFailedOk": "OK",
+        "eventEditRevertedTitle": "Your calendar undid that change",
+        "eventEditRevertedMessage": "The calendar saved your change and then put the old time back, usually because only the organiser can change this event. Your Day Plan keeps your new time, but the event is unchanged for everyone else.",
         "removeRepeatingInfo": "Do you want to remove only this event, or all events in the series?",
         "showDismissedEvents": "Show dismissed events",
         "showSkippedHabits": "Show skipped habits",
