@@ -6156,6 +6156,7 @@
     "queuedLateNightDetail": "Zgłoszone późno w nocy, więc Claude odczeka 2 godziny przed rozpoczęciem.",
     "reviewOpensAt": "Przeglądanie otwiera się o <TIME>",
     "reviewLockedExplanation": "Nadal możesz zgłaszać nowe problemy i dodawać szczegóły do otwartych zgłoszeń.",
+    "reportsHiddenUntil": "Twoje zgłoszenia są ukryte do <TIME>. Nadal możesz zgłaszać nowe problemy.",
     "reportNumber": "#<NUMBER>",
     "reportNumberAccessibility": "Zgłoszenie numer <NUMBER>",
     "copyReportNumber": "Kopiuj numer zgłoszenia",

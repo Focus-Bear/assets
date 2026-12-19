@@ -6156,6 +6156,7 @@
     "queuedLateNightDetail": "Spät in der Nacht eingereicht, daher wartet Claude 2 Stunden, bevor es beginnt.",
     "reviewOpensAt": "Die Überprüfung beginnt um <TIME>",
     "reviewLockedExplanation": "Du kannst weiterhin neue Probleme melden und offenen Berichten Details hinzufügen.",
+    "reportsHiddenUntil": "Deine Meldungen sind bis <TIME> ausgeblendet. Du kannst weiterhin neue Probleme melden.",
     "reportNumber": "#<NUMBER>",
     "reportNumberAccessibility": "Bericht Nummer <NUMBER>",
     "copyReportNumber": "Berichtsnummer kopieren",
