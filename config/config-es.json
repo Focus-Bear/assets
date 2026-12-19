@@ -6527,7 +6527,11 @@
     "localReportStatus": {
       "reportDocuments": "Documentos",
       "reviewFiles": "Archivos para revisar",
-      "reviewFileOpenHint": "Se abre en su aplicación predeterminada",
+      "reviewFileOpenHint": "Previsualizar este archivo",
+      "reviewFileMissing": "<FILE> ya no está en la carpeta de este informe. Actualiza los informes para encontrarlo.",
+      "previewOpenInApp": "Abrir en <APP>",
+      "previewOpenInDefaultApp": "Abrir",
+      "previewShowInFinder": "Mostrar en el Finder",
       "documentReadFailed": "No se pudo leer ese documento. Actualiza los informes e inténtalo de nuevo.",
       "commentOnPassage": "Comentar este fragmento",
       "documentCommentPrompt": "Tu comentario sobre este fragmento",

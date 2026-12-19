@@ -6040,7 +6040,11 @@
   "localReportStatus": {
     "reportDocuments": "Documents",
     "reviewFiles": "Fichiers à vérifier",
-    "reviewFileOpenHint": "S'ouvre dans l'application par défaut",
+    "reviewFileOpenHint": "Afficher un aperçu de ce fichier",
+    "reviewFileMissing": "<FILE> n'est plus dans le dossier de ce rapport. Actualise les rapports pour le retrouver.",
+    "previewOpenInApp": "Ouvrir dans <APP>",
+    "previewOpenInDefaultApp": "Ouvrir",
+    "previewShowInFinder": "Afficher dans le Finder",
     "documentReadFailed": "Impossible de lire ce document. Actualise les rapports et réessaie.",
     "commentOnPassage": "Commenter ce passage",
     "documentCommentPrompt": "Ton commentaire sur ce passage",
