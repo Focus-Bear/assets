@@ -5451,6 +5451,8 @@
     "eventRemoveFailedTitle": "Impossible de supprimer cet événement",
     "eventRemoveFailedMessage": "Ton calendrier n’a pas autorisé Focus Bear à supprimer cet événement. Il est peut-être dans un calendrier en lecture seule, ou déjà supprimé ailleurs.",
     "eventRemoveFailedOk": "OK",
+    "eventEditRevertedTitle": "Votre calendrier a annulé cette modification",
+    "eventEditRevertedMessage": "Le calendrier a enregistré votre modification, puis a remis l'ancien horaire, généralement parce que seul l'organisateur peut modifier cet événement. Votre plan de la journée garde le nouvel horaire, mais l'événement reste inchangé pour les autres.",
     "removeRepeatingInfo": "Veux-tu supprimer uniquement cet événement ou toute la série ?",
     "showEarlierEvents": "Afficher les événements passés du jour",
     "hideHabitBlocks": "Masquer les habitudes",

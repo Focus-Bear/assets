@@ -5448,6 +5448,8 @@
     "eventRemoveFailedTitle": "Dieser Termin konnte nicht entfernt werden",
     "eventRemoveFailedMessage": "Dein Kalender hat Focus Bear nicht erlaubt, diesen Termin zu entfernen. Vielleicht liegt er in einem schreibgeschützten Kalender oder wurde anderswo schon gelöscht.",
     "eventRemoveFailedOk": "OK",
+    "eventEditRevertedTitle": "Dein Kalender hat diese Änderung rückgängig gemacht",
+    "eventEditRevertedMessage": "Der Kalender hat deine Änderung gespeichert und dann die alte Uhrzeit wiederhergestellt, meist weil nur der Organisator diesen Termin ändern kann. Dein Tagesplan behält die neue Uhrzeit, aber für alle anderen bleibt der Termin unverändert.",
     "removeRepeatingInfo": "Möchtest du nur diesen Termin entfernen oder alle Termine der Serie?",
     "showEarlierEvents": "Termine von früher heute anzeigen",
     "hideHabitBlocks": "Gewohnheiten ausblenden",
