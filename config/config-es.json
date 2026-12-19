@@ -5381,6 +5381,7 @@
         "noteNoLongerAvailableText": "Esta nota ya no está disponible",
         "emptyNoteText": "Esta nota está vacía.",
         "showInTaskListText": "Ver en la lista de tareas",
+        "moreProjectActionsText": "Más acciones del proyecto",
         "assignedToText": "Asignada a <NAME>",
         "subtaskProgressText": "<DONE> de <TOTAL> subtareas hechas",
         "cardDurationSpokenText": "Duración <COUNT> minutos",
