@@ -5933,6 +5933,8 @@
         "eventRemoveFailedTitle": "No se pudo eliminar este evento",
         "eventRemoveFailedMessage": "Tu calendario no permitió que Focus Bear eliminara este evento. Puede que esté en un calendario de solo lectura o que ya se haya eliminado en otro lugar.",
         "eventRemoveFailedOk": "Aceptar",
+        "eventOldVersionCameBackTitle": "Tu calendario volvió a poner la copia anterior",
+        "eventOldVersionCameBackMessage": "Tu cambio se guardó, pero el calendario restauró la copia anterior de esta reunión, así que puede aparecer dos veces. Abre la copia anterior y muévela o elimínala; si sigue volviendo, cámbiala en tu aplicación de calendario.",
         "removeRepeatingInfo": "¿Quieres eliminar solo este evento o todos los eventos de la serie?",
         "showDismissedEvents": "Mostrar eventos descartados",
         "showSkippedHabits": "Mostrar hábitos omitidos",
