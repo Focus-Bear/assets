@@ -5460,6 +5460,8 @@
     "eventRepeatDaysAtLeastOne": "Choisissez au moins un jour.",
     "eventRepeatServerCopyHint": "Ceci est la copie d'une seule journée d'un événement venant d'un autre appareil : sa répétition ne peut être modifiée que là-bas.",
     "eventRepeatNotOwnedHint": "Seul l'organisateur peut modifier la répétition de cet événement.",
+    "eventOldVersionCameBackTitle": "Votre calendrier a remis l'ancienne copie",
+    "eventOldVersionCameBackMessage": "Votre modification a été enregistrée, mais votre calendrier a ensuite restauré l'ancienne copie de cette réunion : elle peut donc apparaître deux fois. Ouvrez l'ancienne copie, puis déplacez-la ou supprimez-la ; si elle revient encore, modifiez-la dans votre application de calendrier.",
     "tasksForToday": "Tâches du jour",
     "tasksAddNew": "Ajouter une tâche",
     "tasksAddFromList": "Depuis la liste de tâches",

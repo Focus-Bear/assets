@@ -5457,6 +5457,8 @@
     "eventRepeatDaysAtLeastOne": "Wähle mindestens einen Tag.",
     "eventRepeatServerCopyHint": "Dies ist die Kopie eines einzelnen Tages eines Termins von einem anderen Gerät, daher lässt sich die Wiederholung nur dort ändern.",
     "eventRepeatNotOwnedHint": "Nur der Organisator kann ändern, wie dieser Termin wiederholt wird.",
+    "eventOldVersionCameBackTitle": "Dein Kalender hat die alte Kopie wiederhergestellt",
+    "eventOldVersionCameBackMessage": "Deine Änderung wurde gespeichert, aber dein Kalender hat danach die alte Kopie dieses Meetings wiederhergestellt, sodass es eventuell doppelt erscheint. Öffne die alte Kopie und verschiebe oder lösche sie. Wenn sie immer wieder auftaucht, ändere sie in deiner Kalender-App.",
     "tasksForToday": "Aufgaben für heute",
     "tasksAddNew": "Aufgabe hinzufügen",
     "tasksAddFromList": "Aus der Aufgabenliste",

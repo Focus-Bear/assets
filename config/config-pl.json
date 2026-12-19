@@ -5457,6 +5457,8 @@
     "eventRepeatDaysAtLeastOne": "Wybierz co najmniej jeden dzień.",
     "eventRepeatServerCopyHint": "To kopia jednego dnia wydarzenia z innego urządzenia, więc sposób jego powtarzania można zmienić tylko tam.",
     "eventRepeatNotOwnedHint": "Tylko organizator może zmienić sposób powtarzania tego wydarzenia.",
+    "eventOldVersionCameBackTitle": "Kalendarz przywrócił starą kopię",
+    "eventOldVersionCameBackMessage": "Zmiana została zapisana, ale kalendarz przywrócił potem starą kopię tego spotkania, więc może być widoczne dwa razy. Otwórz starą kopię i przenieś ją lub usuń. Jeśli nadal wraca, zmień ją w aplikacji kalendarza.",
     "tasksForToday": "Zadania na dziś",
     "tasksAddNew": "Dodaj zadanie",
     "tasksAddFromList": "Z listy zadań",
