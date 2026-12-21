@@ -548,6 +548,8 @@
     "secondsSText": "s",
     "otherReasonText": "Inny",
     "loadingText": "Wczytywanie…",
+    "launchCantReachText": "Nie można połączyć się z Focus Bear – sprawdź połączenie",
+    "launchRetryText": "Spróbuj ponownie",
     "cutOffTimePassedText": "Czasu jest mało – skupmy się na najważniejszych nawykach przez resztę wieczoru.",
     "cutOffTimePassedSubText": "Twoje nawyki o wysokim priorytecie zaczną się za 5 sekund.",
     "noHighPriorityActivityText": "Nie znaleziono działań o wysokim priorytecie.",

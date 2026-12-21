@@ -548,6 +548,8 @@
     "secondsSText": "Sek.",
     "otherReasonText": "Sonstiges",
     "loadingText": "Wird geladen …",
+    "launchCantReachText": "Focus Bear ist nicht erreichbar – prüfe deine Verbindung",
+    "launchRetryText": "Erneut versuchen",
     "cutOffTimePassedText": "Die Zeit wird knapp – konzentrieren wir uns für den Rest des Abends auf die wichtigsten Gewohnheiten.",
     "cutOffTimePassedSubText": "Deine Gewohnheiten mit hoher Priorität starten in 5 Sekunden.",
     "noHighPriorityActivityText": "Keine Aktivitäten mit hoher Priorität gefunden.",
