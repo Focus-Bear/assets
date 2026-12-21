@@ -8839,6 +8839,7 @@
         "outcomeNeedsYou": "Braucht dich. Claude konnte das nicht allein fertigstellen.",
         "statusWaitingForYou": "Wartet auf dich",
         "statusReplyHeld": "Deine Antwort wartet bis <TIME>",
+        "statusFollowUpQueued": "Eingereiht bis <TIME>",
         "replyHeldHelp": "Sie geht an Claude, wenn dein Tag beginnt. Öffne die Unterhaltung, um sie zu bearbeiten oder abzubrechen.",
         "waitingForYouHelp": "Claude hat dich etwas gefragt. Öffne die Unterhaltung und antworte, damit es weitermachen kann.",
         "outcomeWaitingForYou": "Wartet auf dich. Claude hat dich oben etwas gefragt und macht weiter, sobald du antwortest.",
