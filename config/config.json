@@ -581,6 +581,8 @@
         "secondsSText": "s",
         "otherReasonText": "Other",
         "loadingText": "Loading...",
+        "launchCantReachText": "Can't reach Focus Bear — check your connection",
+        "launchRetryText": "Retry",
         "cutOffTimePassedText": "Running low on time - let's just focus on the high priority habits for the rest of the evening.",
         "cutOffTimePassedSubText": "Your high priority habits will start in 5 seconds.",
         "noHighPriorityActivityText": "No activities with high Priority found.",

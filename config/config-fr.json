@@ -548,6 +548,8 @@
     "secondsSText": "s",
     "otherReasonText": "Autre",
     "loadingText": "Chargement…",
+    "launchCantReachText": "Impossible de joindre Focus Bear – vérifie ta connexion",
+    "launchRetryText": "Réessayer",
     "cutOffTimePassedText": "Le temps manque – concentrons-nous sur les habitudes prioritaires pour le reste de la soirée.",
     "cutOffTimePassedSubText": "Tes habitudes prioritaires commenceront dans 5 secondes.",
     "noHighPriorityActivityText": "Aucune activité prioritaire trouvée.",
