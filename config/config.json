@@ -7192,6 +7192,8 @@
         "argueThinking": "Checking against your top task…",
         "argueInputPlaceholder": "Why does this help your top task?",
         "argueSend": "Send",
+        "argueRecentReasonsLabel": "Reasons you gave earlier for this task:",
+        "argueRecentReasonHint": "Sends this reason again",
         "argueDurationPrompt": "How long do you need?",
         "argueMinutesUnit": "min",
         "argueAllowForButton": "Let me use it for {0} min",

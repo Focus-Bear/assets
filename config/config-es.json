@@ -7202,6 +7202,8 @@
         "argueThinking": "Comprobando con tu tarea principal…",
         "argueInputPlaceholder": "¿Por qué ayuda esto a tu tarea principal?",
         "argueSend": "Enviar",
+        "argueRecentReasonsLabel": "Motivos que diste antes para esta tarea:",
+        "argueRecentReasonHint": "Vuelve a enviar este motivo",
         "argueDurationPrompt": "¿Cuánto tiempo necesitas?",
         "argueMinutesUnit": "min",
         "argueAllowForButton": "Déjame usarlo durante {0} min",

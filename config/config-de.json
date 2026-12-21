@@ -6664,6 +6664,8 @@
     "argueThinking": "Wird mit deiner Top-Aufgabe abgeglichen…",
     "argueInputPlaceholder": "Warum hilft das deiner Top-Aufgabe?",
     "argueSend": "Senden",
+    "argueRecentReasonsLabel": "Gründe, die du für diese Aufgabe schon genannt hast:",
+    "argueRecentReasonHint": "Sendet diesen Grund noch einmal",
     "argueDurationPrompt": "Wie lange brauchst du?",
     "argueMinutesUnit": "Min.",
     "argueAllowForButton": "Lass mich es {0} Min. nutzen",

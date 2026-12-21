@@ -6664,6 +6664,8 @@
     "argueThinking": "Sprawdzam względem twojego głównego zadania…",
     "argueInputPlaceholder": "Jak to pomaga w twoim głównym zadaniu?",
     "argueSend": "Wyślij",
+    "argueRecentReasonsLabel": "Powody, które podałeś wcześniej przy tym zadaniu:",
+    "argueRecentReasonHint": "Wysyła ten powód ponownie",
     "argueDurationPrompt": "Ile czasu potrzebujesz?",
     "argueMinutesUnit": "min",
     "argueAllowForButton": "Pozwól mi korzystać przez {0} min",

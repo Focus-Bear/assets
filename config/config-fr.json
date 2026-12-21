@@ -6664,6 +6664,8 @@
     "argueThinking": "Vérification par rapport à ta tâche prioritaire…",
     "argueInputPlaceholder": "En quoi ça aide ta tâche prioritaire ?",
     "argueSend": "Envoyer",
+    "argueRecentReasonsLabel": "Raisons déjà données pour cette tâche :",
+    "argueRecentReasonHint": "Renvoie cette raison",
     "argueDurationPrompt": "Il te faut combien de temps ?",
     "argueMinutesUnit": "min",
     "argueAllowForButton": "Laisse-moi l’utiliser {0} min",
