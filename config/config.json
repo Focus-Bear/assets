@@ -8778,6 +8778,7 @@
         "autoAllowedFilesDeletion": "Auto-allowed: deleted <COUNT> files it created (<NAME>)",
         "autoAllowedDraftDeletion": "Auto-allowed: deleted a draft it created (<NAME>)",
         "autoAllowedDraftsDeletion": "Auto-allowed: deleted <COUNT> drafts it created (<NAME>)",
+        "autoAllowedGitRemoval": "Auto-allowed: git rm <NAME> (unchanged since the last commit, so git can bring it back)",
         "notificationTitle": "Claude needs your approval",
         "notificationBody": "<TASK>: <REQUEST>",
         "instructionsLabel": "Anything Claude should know? (optional)",

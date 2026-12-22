@@ -8746,6 +8746,7 @@
         "autoAllowedFilesDeletion": "Automatisch erlaubt: <COUNT> selbst erstellte Dateien gelöscht (<NAME>)",
         "autoAllowedDraftDeletion": "Automatisch erlaubt: einen selbst erstellten Entwurf gelöscht (<NAME>)",
         "autoAllowedDraftsDeletion": "Automatisch erlaubt: <COUNT> selbst erstellte Entwürfe gelöscht (<NAME>)",
+        "autoAllowedGitRemoval": "Automatisch erlaubt: git rm <NAME> (seit dem letzten Commit unverändert, git kann es also wiederherstellen)",
         "notificationTitle": "Claude braucht deine Freigabe",
         "notificationBody": "<TASK>: <REQUEST>",
         "instructionsLabel": "Sollte Claude noch etwas wissen? (optional)",

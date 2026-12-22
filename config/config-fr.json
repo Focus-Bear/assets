@@ -8746,6 +8746,7 @@
         "autoAllowedFilesDeletion": "Autorisé automatiquement : a supprimé <COUNT> fichiers qu’il avait créés (<NAME>)",
         "autoAllowedDraftDeletion": "Autorisé automatiquement : a supprimé un brouillon qu’il avait créé (<NAME>)",
         "autoAllowedDraftsDeletion": "Autorisé automatiquement : a supprimé <COUNT> brouillons qu’il avait créés (<NAME>)",
+        "autoAllowedGitRemoval": "Autorisé automatiquement : git rm <NAME> (inchangé depuis le dernier commit, git peut donc le restaurer)",
         "notificationTitle": "Claude a besoin de ton accord",
         "notificationBody": "<TASK> : <REQUEST>",
         "instructionsLabel": "Quelque chose que Claude devrait savoir ? (facultatif)",

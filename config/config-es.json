@@ -8788,6 +8788,7 @@
         "autoAllowedFilesDeletion": "Permitido automáticamente: borró <COUNT> archivos que había creado (<NAME>)",
         "autoAllowedDraftDeletion": "Permitido automáticamente: borró un borrador que había creado (<NAME>)",
         "autoAllowedDraftsDeletion": "Permitido automáticamente: borró <COUNT> borradores que había creado (<NAME>)",
+        "autoAllowedGitRemoval": "Permitido automáticamente: git rm <NAME> (sin cambios desde el último commit, así que git puede recuperarlo)",
         "notificationTitle": "Claude necesita tu aprobación",
         "notificationBody": "<TASK>: <REQUEST>",
         "instructionsLabel": "¿Algo que Claude deba saber? (opcional)",
