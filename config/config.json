@@ -184,7 +184,15 @@
     "forOthers": "For others",
     "unassigned": "Unassigned",
     "project": "Project",
-    "noProject": "No project"
+    "noProject": "No project",
+    "explanationAddTask": "Each action has a suggested due date. Press Add task to put it on your ToDo list. Finish review marks your actions you didn't add as irrelevant in the meeting note.",
+    "addTask": "Add task",
+    "retryShort": "Retry",
+    "failedRetry": "Could not save. Press Retry to try again safely.",
+    "minutesShort": "min",
+    "addDueDate": "Add due date",
+    "clearDueDate": "Clear due date",
+    "moreOptions": "More options"
   },
     "microbreakSettingsInfo": {
         "includeInEveryBreak": "Include in every break",
@@ -1824,6 +1832,7 @@
         "couldNotRestoreNoteText": "Could not restore the note",
         "pinNoteText": "Pin note",
         "unpinNoteText": "Unpin note",
+        "moreNoteActionsText": "More note actions",
         "addToProjectText": "Add to project",
         "addProjectText": "Add project",
         "projectNoteExplanationText": "This note is in <PROJECT>. Everyone in the project can see and edit it, so it stays in the project.",

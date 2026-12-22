@@ -174,7 +174,15 @@
     "forOthers": "Für andere",
     "unassigned": "Nicht zugewiesen",
     "project": "Projekt",
-    "noProject": "Kein Projekt"
+    "noProject": "Kein Projekt",
+    "explanationAddTask": "Jede Aufgabe hat ein vorgeschlagenes Fälligkeitsdatum. Mit Aufgabe hinzufügen kommt sie auf deine Aufgabenliste. Beim Abschließen der Prüfung werden deine nicht hinzugefügten Aufgaben in der Besprechungsnotiz als irrelevant markiert.",
+    "addTask": "Aufgabe hinzufügen",
+    "retryShort": "Erneut versuchen",
+    "failedRetry": "Speichern fehlgeschlagen. Mit Erneut versuchen ohne Duplikat noch einmal speichern.",
+    "minutesShort": "Min.",
+    "addDueDate": "Fälligkeitsdatum hinzufügen",
+    "clearDueDate": "Fälligkeitsdatum entfernen",
+    "moreOptions": "Weitere Optionen"
   },
     "microbreakSettingsInfo": {
         "includeInEveryBreak": "In jede Pause aufnehmen",
@@ -1812,6 +1820,7 @@
     "couldNotRestoreNoteText": "Notiz konnte nicht wiederhergestellt werden",
     "pinNoteText": "Notiz anheften",
     "unpinNoteText": "Notiz lösen",
+    "moreNoteActionsText": "Weitere Notizaktionen",
     "addToProjectText": "Zu Projekt hinzufügen",
     "addProjectText": "Projekt hinzufügen",
     "projectNoteExplanationText": "Diese Notiz liegt in <PROJECT>. Alle im Projekt können sie sehen und bearbeiten, deshalb bleibt sie im Projekt.",

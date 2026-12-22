@@ -174,7 +174,15 @@
     "forOthers": "Pour les autres",
     "unassigned": "Non attribuées",
     "project": "Projet",
-    "noProject": "Aucun projet"
+    "noProject": "Aucun projet",
+    "explanationAddTask": "Chaque action a une échéance suggérée. Appuyez sur Ajouter la tâche pour la mettre dans votre liste de tâches. Terminer la revue marque comme non pertinentes dans la note de réunion vos actions non ajoutées.",
+    "addTask": "Ajouter la tâche",
+    "retryShort": "Réessayer",
+    "failedRetry": "Échec de l'enregistrement. Appuyez sur Réessayer pour réessayer sans doublon.",
+    "minutesShort": "min",
+    "addDueDate": "Ajouter une échéance",
+    "clearDueDate": "Supprimer l'échéance",
+    "moreOptions": "Plus d'options"
   },
     "microbreakSettingsInfo": {
         "includeInEveryBreak": "Inclure dans chaque pause",
@@ -1812,6 +1820,7 @@
     "couldNotRestoreNoteText": "Impossible de restaurer la note",
     "pinNoteText": "Épingler la note",
     "unpinNoteText": "Désépingler la note",
+    "moreNoteActionsText": "Plus d'actions sur la note",
     "addToProjectText": "Ajouter à un projet",
     "addProjectText": "Ajouter un projet",
     "projectNoteExplanationText": "Cette note se trouve dans <PROJECT>. Tous les membres du projet peuvent la voir et la modifier, elle reste donc dans le projet.",
