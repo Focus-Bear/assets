@@ -5677,6 +5677,8 @@
     "meetingColourDefault": "Standard",
     "notEnoughTimeToday": "Heute nicht genug Zeit",
     "notEnoughTimeThisDay": "An diesem Tag nicht genug Zeit",
+    "pastCutoffHabitsHeader": "Passen nicht vor ihre Grenzzeit (%d)",
+    "pastCutoffHabitCutoff": "Grenzzeit %@",
     "editHabit": "Bearbeiten",
     "habitStats": "Statistik",
     "habitShorten": "Kürzen",

@@ -5680,6 +5680,8 @@
     "meetingColourDefault": "Par défaut",
     "notEnoughTimeToday": "Pas assez de temps aujourd’hui",
     "notEnoughTimeThisDay": "Pas assez de temps ce jour-là",
+    "pastCutoffHabitsHeader": "Ne tiennent pas avant leur heure limite (%d)",
+    "pastCutoffHabitCutoff": "Heure limite %@",
     "editHabit": "Modifier",
     "habitStats": "Statistiques",
     "habitShorten": "Raccourcir",
