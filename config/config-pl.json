@@ -2479,6 +2479,15 @@
     "whyEveningRoutineText": "Twoja wieczorna rutyna wciąż trwa, więc Focus Bear pyta, zanim przełączysz się na coś innego.",
     "whyMorningRoutineText": "Twoja poranna rutyna wciąż trwa, więc Focus Bear pyta, zanim przełączysz się na coś innego."
   },
+  "routinePeekNudgeInfo": {
+    "titleMorning": "Chcesz dziś zrobić poranną rutynę?",
+    "titleEvening": "Chcesz dziś zrobić wieczorną rutynę?",
+    "buttonStart": "Zaczynamy!",
+    "buttonRemindLater": "Przypomnij za 15 min",
+    "linkNotToday": "Nie dziś",
+    "bearAccessibilityLabel": "Focus Bear macha na powitanie",
+    "panelAccessibilityLabel": "Przypomnienie o rutynie Focus Bear"
+  },
   "popUpOfflineVcInfo": {
     "titleOffline": "Wygląda na to, że jesteś offline. Połącz się z internetem, aby kontynuować swoje nawyki.",
     "titleStillOffline": "Przepraszamy, wciąż nie możemy połączyć się z naszym serwerem. Sprawdź połączenie z internetem i spróbuj ponownie. Jeśli na pewno masz dostęp do internetu, a ten błąd nadal się pojawia, skontaktuj się z support@focusbear.io",

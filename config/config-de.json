@@ -2479,6 +2479,15 @@
     "whyEveningRoutineText": "Deine Abendroutine läuft noch, deshalb fragt Focus Bear nach, bevor du wechselst.",
     "whyMorningRoutineText": "Deine Morgenroutine läuft noch, deshalb fragt Focus Bear nach, bevor du wechselst."
   },
+  "routinePeekNudgeInfo": {
+    "titleMorning": "Möchtest du heute deine Morgenroutine machen?",
+    "titleEvening": "Möchtest du heute deine Abendroutine machen?",
+    "buttonStart": "Los geht's!",
+    "buttonRemindLater": "In 15 Min. erinnern",
+    "linkNotToday": "Heute nicht",
+    "bearAccessibilityLabel": "Focus Bear winkt dir zu",
+    "panelAccessibilityLabel": "Routine-Erinnerung von Focus Bear"
+  },
   "popUpOfflineVcInfo": {
     "titleOffline": "Es scheint, du bist offline. Bitte geh online, um mit deinen Gewohnheiten fortzufahren.",
     "titleStillOffline": "Entschuldigung, wir erreichen unseren Server immer noch nicht. Bitte überprüfe deine Internetverbindung und versuche es erneut. Wenn du definitiv online bist und diesen Fehler weiterhin siehst, wende dich bitte an support@focusbear.io",

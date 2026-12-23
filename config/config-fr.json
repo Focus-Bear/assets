@@ -2479,6 +2479,15 @@
     "whyEveningRoutineText": "Ta routine du soir est toujours en cours, alors Focus Bear vérifie avant que tu passes à autre chose.",
     "whyMorningRoutineText": "Ta routine du matin est toujours en cours, alors Focus Bear vérifie avant que tu passes à autre chose."
   },
+  "routinePeekNudgeInfo": {
+    "titleMorning": "Tu veux faire ta routine du matin aujourd'hui ?",
+    "titleEvening": "Tu veux faire ta routine du soir aujourd'hui ?",
+    "buttonStart": "C'est parti !",
+    "buttonRemindLater": "Me le rappeler dans 15 min",
+    "linkNotToday": "Pas aujourd'hui",
+    "bearAccessibilityLabel": "Focus Bear te fait coucou",
+    "panelAccessibilityLabel": "Rappel de routine Focus Bear"
+  },
   "popUpOfflineVcInfo": {
     "titleOffline": "Il semble que tu sois hors ligne. Reconnecte-toi pour continuer tes habitudes.",
     "titleStillOffline": "Désolé, nous n'arrivons toujours pas à joindre notre serveur. Vérifie ta connexion internet et réessaie. Si tu es certain d'être en ligne et que tu vois toujours cette erreur, contacte support@focusbear.io",
