@@ -3063,6 +3063,7 @@
       "revealHiddenModes": "Reveal hidden focus modes",
       "searchEntries": "Search URLs and apps",
       "searchOrAddEntries": "Search or add URLs and apps",
+      "addSiteOrApp": "Add a site or app",
       "showBlockList": "Show in pickers",
         "nameTaken": "A block list named “<NAME>” already exists.",
         "askIntentionToggle": "Ask for an intention before blocking super distracting sites and apps",
