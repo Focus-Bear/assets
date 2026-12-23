@@ -6175,6 +6175,8 @@
         "meetingColourDefault": "Predeterminado",
         "notEnoughTimeToday": "No hay tiempo suficiente hoy",
         "notEnoughTimeThisDay": "No hay tiempo suficiente ese día",
+        "pastCutoffHabitsHeader": "No caben antes de su hora de corte (%d)",
+        "pastCutoffHabitCutoff": "Hora de corte %@",
         "editHabit": "Editar",
         "habitStats": "Estadísticas",
         "habitShorten": "Acortar",

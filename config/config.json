@@ -6160,6 +6160,8 @@
         "meetingColourDefault": "Default",
         "notEnoughTimeToday": "Not enough time today",
         "notEnoughTimeThisDay": "Not enough time on this day",
+        "pastCutoffHabitsHeader": "Won't fit before their cutoff (%d)",
+        "pastCutoffHabitCutoff": "Cutoff %@",
         "editHabit": "Edit",
         "habitStats": "Stats",
         "habitShorten": "Shorten",
