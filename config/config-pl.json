@@ -174,7 +174,15 @@
     "forOthers": "Dla innych",
     "unassigned": "Nieprzypisane",
     "project": "Projekt",
-    "noProject": "Bez projektu"
+    "noProject": "Bez projektu",
+    "explanationAddTask": "Każde działanie ma sugerowany termin. Naciśnij Dodaj zadanie, aby dodać je do listy zadań. Zakończenie przeglądu oznacza w notatce ze spotkania niedodane działania jako nieistotne.",
+    "addTask": "Dodaj zadanie",
+    "retryShort": "Ponów",
+    "failedRetry": "Nie udało się zapisać. Naciśnij Ponów, aby bezpiecznie spróbować ponownie.",
+    "minutesShort": "min",
+    "addDueDate": "Dodaj termin",
+    "clearDueDate": "Usuń termin",
+    "moreOptions": "Więcej opcji"
   },
     "microbreakSettingsInfo": {
         "includeInEveryBreak": "Uwzględnij w każdej przerwie",
@@ -1812,6 +1820,7 @@
     "couldNotRestoreNoteText": "Nie udało się przywrócić notatki",
     "pinNoteText": "Przypnij notatkę",
     "unpinNoteText": "Odepnij notatkę",
+    "moreNoteActionsText": "Więcej działań na notatce",
     "addToProjectText": "Dodaj do projektu",
     "addProjectText": "Dodaj projekt",
     "projectNoteExplanationText": "Ta notatka jest w projekcie <PROJECT>. Każdy w projekcie może ją widzieć i edytować, więc zostaje w projekcie.",

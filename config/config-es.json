@@ -184,7 +184,15 @@
     "forOthers": "Para otras personas",
     "unassigned": "Sin asignar",
     "project": "Proyecto",
-    "noProject": "Sin proyecto"
+    "noProject": "Sin proyecto",
+    "explanationAddTask": "Cada acción tiene una fecha límite sugerida. Pulsa Añadir tarea para ponerla en tu lista de tareas. Al terminar la revisión, tus acciones que no añadiste se marcan como irrelevantes en la nota de la reunión.",
+    "addTask": "Añadir tarea",
+    "retryShort": "Reintentar",
+    "failedRetry": "No se pudo guardar. Pulsa Reintentar para volver a intentarlo sin duplicar.",
+    "minutesShort": "min",
+    "addDueDate": "Añadir fecha límite",
+    "clearDueDate": "Quitar fecha límite",
+    "moreOptions": "Más opciones"
   },
     "microbreakSettingsInfo": {
         "includeInEveryBreak": "Incluir en cada descanso",
@@ -1836,6 +1844,7 @@
         "couldNotRestoreNoteText": "No se pudo restaurar la nota",
         "pinNoteText": "Fijar nota",
         "unpinNoteText": "Desfijar nota",
+        "moreNoteActionsText": "Más acciones de la nota",
         "addToProjectText": "Añadir a un proyecto",
         "addProjectText": "Añadir proyecto",
         "projectNoteExplanationText": "Esta nota está en <PROJECT>. Todas las personas del proyecto pueden verla y editarla, así que se queda en el proyecto.",
