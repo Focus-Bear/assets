@@ -4776,6 +4776,7 @@
     "weekdaysShort": "Pon|Wto|Śro|Czw|Pią|Sob|Nie",
     "backToProjectsText": "Wróć do projektów",
     "projectNotFoundText": "Nie znaleziono projektu",
+    "couldNotLoadProjectText": "Nie udało się wczytać tego projektu",
     "renameProjectHintText": "Kliknij, aby zmienić nazwę projektu",
     "projectIconAutomaticText": "Focus Bear dobiera tę ikonę automatycznie",
     "projectIconChangeText": "Zmień ikonę",
