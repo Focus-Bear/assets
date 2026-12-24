@@ -2485,8 +2485,9 @@
     "buttonStart": "Zaczynamy!",
     "buttonRemindLater": "Przypomnij za 15 min",
     "linkNotToday": "Nie dziś",
-    "bearAccessibilityLabel": "Focus Bear macha na powitanie",
-    "panelAccessibilityLabel": "Przypomnienie o rutynie Focus Bear"
+    "panelAccessibilityLabel": "Przypomnienie o rutynie Focus Bear",
+    "headAccessibilityMorning": "Focus Bear: chcesz zrobić poranną rutynę?",
+    "headAccessibilityEvening": "Focus Bear: chcesz zrobić wieczorną rutynę?"
   },
   "popUpOfflineVcInfo": {
     "titleOffline": "Wygląda na to, że jesteś offline. Połącz się z internetem, aby kontynuować swoje nawyki.",

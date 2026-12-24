@@ -2931,8 +2931,9 @@
         "buttonStart": "Let's do it!",
         "buttonRemindLater": "Remind me in 15 mins",
         "linkNotToday": "Not today",
-        "bearAccessibilityLabel": "Focus Bear waving hello",
-        "panelAccessibilityLabel": "Focus Bear routine reminder"
+        "panelAccessibilityLabel": "Focus Bear routine reminder",
+        "headAccessibilityMorning": "Focus Bear: want to do your morning routine?",
+        "headAccessibilityEvening": "Focus Bear: want to do your evening routine?"
     },
     "popUpOfflineVcInfo": {
         "titleOffline": "It seems like you're offline. Please go online to continue with your habits.",
