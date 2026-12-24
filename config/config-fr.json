@@ -4776,6 +4776,7 @@
     "weekdaysShort": "Lun|Mar|Mer|Jeu|Ven|Sam|Dim",
     "backToProjectsText": "Retour aux projets",
     "projectNotFoundText": "Projet introuvable",
+    "couldNotLoadProjectText": "Impossible de charger ce projet",
     "renameProjectHintText": "Clique pour renommer ce projet",
     "projectIconAutomaticText": "Focus Bear choisit cette icône automatiquement",
     "projectIconChangeText": "Changer d’icône",
