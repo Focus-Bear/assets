@@ -7348,6 +7348,8 @@
         "buttonCreateRequest": "Enviar solicitud",
         "unlockRequestSentTitle": "Solicitud de desbloqueo enviada",
         "unlockRequestSentBody": "Tu profesor(a) ha sido notificado. Si se aprueba, la aplicación o el sitio web se desbloqueará automáticamente.",
+        "unlockRequestSentToTeacherTitle": "Enviado a tu profesor",
+        "unlockRequestSentHandUpBody": "Seguramente está ocupado dando clase, así que levanta la mano si necesitas una respuesta rápida. Si lo aprueba, la app o el sitio web se desbloquea solo. Sigue trabajando mientras esperas.",
         "unlockRequestFailedTitle": "No se pudo enviar la solicitud de desbloqueo",
         "unlockRequestFailedBody": "Algo salió mal al enviar tu solicitud de desbloqueo. Por favor, inténtalo de nuevo.",
         "defaultSessionName": "Sesión de enfoque de clase",

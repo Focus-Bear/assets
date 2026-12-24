@@ -6811,6 +6811,8 @@
     "buttonCreateRequest": "Wyślij prośbę",
     "unlockRequestSentTitle": "Prośba o odblokowanie wysłana",
     "unlockRequestSentBody": "Twój nauczyciel został powiadomiony. Jeśli prośba zostanie zatwierdzona, aplikacja lub strona zostanie automatycznie odblokowana.",
+    "unlockRequestSentToTeacherTitle": "Wysłano do nauczyciela",
+    "unlockRequestSentHandUpBody": "Nauczyciel pewnie jest zajęty prowadzeniem lekcji, więc podnieś rękę, jeśli potrzebujesz szybkiej odpowiedzi. Jeśli wyrazi zgodę, aplikacja lub strona odblokuje się sama. Pracuj dalej, czekając.",
     "unlockRequestFailedTitle": "Nie udało się wysłać prośby o odblokowanie",
     "unlockRequestFailedBody": "Coś poszło nie tak podczas wysyłania prośby o odblokowanie. Spróbuj ponownie.",
     "defaultSessionName": "Sesja skupienia klasy",

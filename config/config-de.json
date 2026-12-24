@@ -6811,6 +6811,8 @@
     "buttonCreateRequest": "Anfrage senden",
     "unlockRequestSentTitle": "Entsperrungsanfrage gesendet",
     "unlockRequestSentBody": "Dein Lehrer wurde benachrichtigt. Wird die Anfrage genehmigt, wird die App oder Website automatisch freigeschaltet.",
+    "unlockRequestSentToTeacherTitle": "An deinen Lehrer gesendet",
+    "unlockRequestSentHandUpBody": "Er ist wahrscheinlich gerade mit dem Unterricht beschäftigt, also melde dich, wenn du schnell eine Antwort brauchst. Wenn er zustimmt, wird die App oder Website von selbst entsperrt. Arbeite weiter, während du wartest.",
     "unlockRequestFailedTitle": "Entsperrungsanfrage konnte nicht gesendet werden",
     "unlockRequestFailedBody": "Beim Senden deiner Entsperrungsanfrage ist etwas schiefgelaufen. Bitte versuche es erneut.",
     "defaultSessionName": "Klassen-Fokus-Sitzung",
