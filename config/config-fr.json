@@ -2174,7 +2174,7 @@
     "confirmPasswordNotMatchText": "La confirmation du mot de passe ne correspond pas au mot de passe principal. Merci de le saisir à nouveau.",
     "titleSignupFailed": "Échec de l'inscription.",
     "titleLoginFailed": "Échec de la connexion.",
-    "accountNoConnectionDetail": "Focus Bear n'a pas pu se connecter à Internet, donc rien n'a été envoyé. Vérifie ta connexion, puis réessaie.",
+    "accountNoConnectionDetail": "Focus Bear n'a pas pu se connecter à Internet. Vérifie ta connexion, puis réessaie.",
     "accountRequestFailedDetail": "Un problème est survenu lors de la communication avec les serveurs de Focus Bear. Réessaie dans une minute.",
     "titlePasswordRules": "Règles du mot de passe :",
     "buttonForgotPasswordText": "Mot de passe oublié",

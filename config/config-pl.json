@@ -2174,7 +2174,7 @@
     "confirmPasswordNotMatchText": "Potwierdzenie hasła nie zgadza się z głównym hasłem. Wpisz je ponownie.",
     "titleSignupFailed": "Rejestracja nie powiodła się.",
     "titleLoginFailed": "Logowanie nie powiodło się.",
-    "accountNoConnectionDetail": "Focus Bear nie mógł połączyć się z internetem, więc nic nie zostało wysłane. Sprawdź połączenie i spróbuj ponownie.",
+    "accountNoConnectionDetail": "Focus Bear nie mógł połączyć się z internetem. Sprawdź połączenie i spróbuj ponownie.",
     "accountRequestFailedDetail": "Coś poszło nie tak podczas łączenia z serwerami Focus Bear. Spróbuj ponownie za minutę.",
     "titlePasswordRules": "Zasady dotyczące hasła:",
     "buttonForgotPasswordText": "Nie pamiętam hasła",

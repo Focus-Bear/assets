@@ -2174,7 +2174,7 @@
     "confirmPasswordNotMatchText": "Die Passwortbestätigung stimmt nicht mit dem Passwort überein. Bitte gib es erneut ein.",
     "titleSignupFailed": "Registrierung fehlgeschlagen.",
     "titleLoginFailed": "Anmeldung fehlgeschlagen.",
-    "accountNoConnectionDetail": "Focus Bear konnte keine Verbindung zum Internet herstellen, daher wurde nichts gesendet. Prüfe deine Verbindung und versuche es dann erneut.",
+    "accountNoConnectionDetail": "Focus Bear konnte keine Verbindung zum Internet herstellen. Prüfe deine Verbindung und versuche es dann erneut.",
     "accountRequestFailedDetail": "Bei der Verbindung mit den Focus Bear-Servern ist etwas schiefgelaufen. Bitte versuche es in einer Minute erneut.",
     "titlePasswordRules": "Passwortregeln:",
     "buttonForgotPasswordText": "Passwort vergessen",

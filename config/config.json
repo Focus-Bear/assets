@@ -2620,7 +2620,7 @@
         "confirmPasswordNotMatchText": "Confirm Password does not match with the main password. Please re enter.",
         "titleSignupFailed": "Signup failed.",
         "titleLoginFailed": "Login failed.",
-        "accountNoConnectionDetail": "Focus Bear couldn't reach the internet, so nothing was sent. Check your connection, then try again.",
+        "accountNoConnectionDetail": "Focus Bear couldn't reach the internet. Check your connection, then try again.",
         "accountRequestFailedDetail": "Something went wrong while talking to Focus Bear's servers. Please try again in a minute.",
         "titlePasswordRules": "Password rules:",
         "buttonForgotPasswordText": "Forgot Password",

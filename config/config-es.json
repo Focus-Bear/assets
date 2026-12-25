@@ -2632,7 +2632,7 @@
         "confirmPasswordNotMatchText": "La contraseña de confirmación no coincide con la contraseña principal. Vuelve a ingresarla.",
         "titleSignupFailed": "Error al registrarse.",
         "titleLoginFailed": "Error al iniciar sesión.",
-        "accountNoConnectionDetail": "Focus Bear no pudo conectarse a internet, así que no se envió nada. Revisa tu conexión e inténtalo de nuevo.",
+        "accountNoConnectionDetail": "Focus Bear no pudo conectarse a internet. Revisa tu conexión e inténtalo de nuevo.",
         "accountRequestFailedDetail": "Algo salió mal al comunicarse con los servidores de Focus Bear. Inténtalo de nuevo en un minuto.",
         "titlePasswordRules": "Reglas de contraseña:",
         "buttonForgotPasswordText": "Olvidé mi contraseña",
