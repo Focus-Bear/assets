@@ -8464,6 +8464,17 @@
         "zoomOutText": "Zoom out (Ctrl+Minus)",
         "fitWidthHelpText": "Fit the page to the width (Ctrl+0)"
     },
+    "noteAttachWindowsInfo": {
+        "attachText": "Attach",
+        "attachHelpText": "Attach an image, an audio recording, or a PDF or PowerPoint file.",
+        "fileTypesText": "Images, audio, PDF and PowerPoint files",
+        "unsupportedTypeText": "That kind of file can't be attached. Choose an image, an audio recording, or a PDF or PowerPoint file.",
+        "importingAudioText": "Adding <FILE> as a voice note…",
+        "audioUnreadableText": "That audio file couldn't be read, so it wasn't added.",
+        "audioTooLongText": "That recording is longer than <HOURS> hours, so it can't be added to a note.",
+        "audioBusyText": "Finish the voice note that's under way, then attach the recording.",
+        "moreNoteActionsText": "More note actions"
+    },
     "meetingRecordingInfo": {
         "promptTitle": "Do you want to record this meeting?",
         "promptMessageText": "Focus Bear can record the audio and your screen and save the transcription in a note for you to review later.",

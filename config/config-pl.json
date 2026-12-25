@@ -8422,6 +8422,17 @@
     "zoomOutText": "Pomniejsz (Ctrl+Minus)",
     "fitWidthHelpText": "Dopasuj stronę do szerokości (Ctrl+0)"
   },
+  "noteAttachWindowsInfo": {
+    "attachText": "Dołącz",
+    "attachHelpText": "Dołącz obraz, nagranie audio albo plik PDF lub PowerPoint.",
+    "fileTypesText": "Obrazy, audio, pliki PDF i PowerPoint",
+    "unsupportedTypeText": "Tego rodzaju pliku nie można dołączyć. Wybierz obraz, nagranie audio albo plik PDF lub PowerPoint.",
+    "importingAudioText": "Dodawanie <FILE> jako notatki głosowej…",
+    "audioUnreadableText": "Nie udało się odczytać tego pliku audio, więc nie został dodany.",
+    "audioTooLongText": "To nagranie trwa dłużej niż <HOURS> godz., więc nie można go dodać do notatki.",
+    "audioBusyText": "Najpierw zakończ trwającą notatkę głosową, a potem dołącz nagranie.",
+    "moreNoteActionsText": "Więcej działań na notatce"
+  },
   "quickNoteInfo": {
     "windowTitle": "Szybka notatka",
     "titlePlaceholder": "Tytuł (opcjonalnie)",
