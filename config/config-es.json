@@ -8360,7 +8360,12 @@
         "openPDFHelpText": "Abre este PDF para leerlo, resaltarlo y escribir en él. Tus anotaciones se guardan en el PDF, así que todas las personas que pueden ver la nota las ven.",
         "annotationsWaitingText": "Anotaciones guardadas en este Mac. Se añaden a la nota en cuanto se pueda conectar con ella.",
         "annotationsNotUploadedText": "Todavía no se pudieron añadir tus anotaciones a la nota. Están guardadas en este Mac y se volverá a intentar.",
-        "annotationsLimitReachedText": "Tus anotaciones están guardadas en este Mac, pero esta nota ya tiene 20 PDF, así que no se pueden añadir. Elimina un PDF para hacer sitio."
+        "annotationsLimitReachedText": "Tus anotaciones están guardadas en este Mac, pero esta nota ya tiene 20 PDF, así que no se pueden añadir. Elimina un PDF para hacer sitio.",
+        "attachFileText": "Adjuntar una imagen, una grabación o un PDF",
+        "attachFilePromptText": "Adjuntar",
+        "addingRecordingText": "Añadiendo la grabación…",
+        "audioFileUnreadableText": "No se pudo abrir ese archivo de audio. Prueba con un archivo m4a, mp3 o wav.",
+        "fileNotSupportedText": "Focus Bear puede adjuntar imágenes, archivos de audio, PDF y presentaciones."
     },
     "notePDFInfo": {
         "attachText": "Adjuntar PDF o PowerPoint",

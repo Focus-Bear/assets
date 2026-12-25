@@ -8308,7 +8308,12 @@
     "openPDFHelpText": "Otwórz ten PDF, aby go czytać, wyróżniać i pisać na nim. Twoje adnotacje są zapisywane w pliku PDF, więc widzi je każdy, kto ma dostęp do notatki.",
     "annotationsWaitingText": "Adnotacje zapisane na tym Macu. Zostaną dodane do notatki, gdy tylko będzie dostępna.",
     "annotationsNotUploadedText": "Nie udało się jeszcze dodać adnotacji do notatki. Są zapisane na tym Macu i spróbujemy ponownie.",
-    "annotationsLimitReachedText": "Twoje adnotacje są zapisane na tym Macu, ale ta notatka ma już 20 plików PDF, więc nie można ich dodać. Usuń jeden PDF, aby zrobić miejsce."
+    "annotationsLimitReachedText": "Twoje adnotacje są zapisane na tym Macu, ale ta notatka ma już 20 plików PDF, więc nie można ich dodać. Usuń jeden PDF, aby zrobić miejsce.",
+    "attachFileText": "Załącz obraz, nagranie lub PDF",
+    "attachFilePromptText": "Załącz",
+    "addingRecordingText": "Dodawanie nagrania…",
+    "audioFileUnreadableText": "Nie udało się otworzyć tego pliku audio. Spróbuj pliku m4a, mp3 lub wav.",
+    "fileNotSupportedText": "Focus Bear może załączać obrazy, pliki audio, pliki PDF i prezentacje."
   },
   "notePDFInfo": {
     "attachText": "Załącz PDF lub PowerPoint",
