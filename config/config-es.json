@@ -4492,6 +4492,7 @@
         "buttonAddMoreTasks": "Añadir más tareas",
         "buttonDoneAddingTasks": "Listo, no añadir más tareas",
         "noMatchingBlockLists": "No hay listas de bloqueo que coincidan",
+        "noticeBlockListsNotLoaded": "Tus listas de bloqueo aún no se han cargado. Revisa tu conexión a internet. Focus Bear seguirá intentándolo.",
         "noticeActiveBlockingSchedule": "“<NAME>” está bloqueando hasta las <TIME>. Aún puedes iniciar una sesión de concentración.",
         "chipDueOverdue": "Vencida",
         "chipPlanned": "Planificada",

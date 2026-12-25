@@ -4049,6 +4049,7 @@
     "buttonAddMoreTasks": "Mehr Aufgaben hinzufügen",
     "buttonDoneAddingTasks": "Fertig mit Aufgaben hinzufügen",
     "noMatchingBlockLists": "Keine passenden Blocklisten",
+    "noticeBlockListsNotLoaded": "Deine Blocklisten sind noch nicht geladen. Prüfe deine Internetverbindung. Focus Bear versucht es weiter.",
     "headingProjects": "Projekte",
     "noticeActiveBlockingSchedule": "„<NAME>“ blockiert bis <TIME>. Du kannst trotzdem eine Fokussitzung starten.",
     "chipDueOverdue": "Überfällig",
