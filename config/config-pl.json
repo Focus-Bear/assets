@@ -8766,6 +8766,7 @@
         "autoAllowedFilesDeletion": "Zezwolono automatycznie: usunięto utworzone przez niego pliki: <COUNT> (<NAME>)",
         "autoAllowedDraftDeletion": "Zezwolono automatycznie: usunięto utworzoną przez niego wersję roboczą (<NAME>)",
         "autoAllowedDraftsDeletion": "Zezwolono automatycznie: usunięto utworzone przez niego wersje robocze: <COUNT> (<NAME>)",
+        "autoAllowedGitRemoval": "Zezwolono automatycznie: git rm <NAME> (bez zmian od ostatniego commita, więc git może to przywrócić)",
         "notificationTitle": "Claude potrzebuje twojej zgody",
         "notificationBody": "<TASK>: <REQUEST>",
         "instructionsLabel": "Coś, o czym Claude powinien wiedzieć? (opcjonalnie)",
