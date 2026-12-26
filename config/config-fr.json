@@ -6811,6 +6811,8 @@
     "buttonCreateRequest": "Envoyer la demande",
     "unlockRequestSentTitle": "Demande de déblocage envoyée",
     "unlockRequestSentBody": "Ton enseignant a été notifié. Si la demande est approuvée, l'application ou le site se débloquera automatiquement.",
+    "unlockRequestSentToTeacherTitle": "Envoyé à ton enseignant",
+    "unlockRequestSentHandUpBody": "Il est sûrement occupé à faire cours, alors lève la main si tu as besoin d'une réponse rapide. S'il l'approuve, l'appli ou le site se débloque tout seul. Continue à travailler en attendant.",
     "unlockRequestFailedTitle": "Impossible d'envoyer la demande de déblocage",
     "unlockRequestFailedBody": "Une erreur s'est produite lors de l'envoi de ta demande de déblocage. Réessaie.",
     "defaultSessionName": "Session de concentration de classe",

@@ -7338,6 +7338,8 @@
         "buttonCreateRequest": "Send Request",
         "unlockRequestSentTitle": "Unlock request sent",
         "unlockRequestSentBody": "Your teacher has been notified. If it's approved, the app or website will unlock automatically.",
+        "unlockRequestSentToTeacherTitle": "Sent to your teacher",
+        "unlockRequestSentHandUpBody": "They're probably busy teaching, so put your hand up if you need a quick answer. If they approve it, the app or website unlocks by itself. Keep working while you wait.",
         "unlockRequestFailedTitle": "Could not send unlock request",
         "unlockRequestFailedBody": "Something went wrong while sending your unlock request. Please try again.",
         "defaultSessionName": "Class focus session",
