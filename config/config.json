@@ -5194,6 +5194,8 @@
         "websitesDeletedText": "Websites deleted successfully",
         "couldNotDeleteWebsitesText": "Couldn't delete saved websites",
         "viewWhatMattersText": "What matters",
+        "showTimelineText": "Show timeline",
+        "hideTimelineText": "Hide timeline",
         "viewAllProjectsText": "All projects",
         "browseAllProjectsText": "Browse all projects",
         "focusEmptyTitle": "Nothing needs attention this week",
