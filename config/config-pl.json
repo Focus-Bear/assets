@@ -2414,6 +2414,9 @@
   },
   "popUpBlockConfirmVcInfo": {
     "title": "Czy musisz korzystać z <URL>, gdy skupiasz się na <FOCUSTYPE>?",
+    "titleInMeeting": "Czy musisz korzystać z <URL> podczas spotkania „<MEETING>”?",
+    "titleInUntitledMeeting": "Czy musisz korzystać z <URL> podczas spotkania?",
+    "titleNoSession": "Czy musisz teraz korzystać z <URL>?",
     "buttonAllowText": "Tak",
     "buttonBlockText": "Nie – rozpraszałem się",
     "buttonEditSettingsText": "Edytuj ustawienia",

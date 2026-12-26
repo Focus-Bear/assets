@@ -2860,6 +2860,9 @@
     },
     "popUpBlockConfirmVcInfo": {
         "title": "Do you need to use <URL> when you're focusing on <FOCUSTYPE>?",
+        "titleInMeeting": "Do you need to use <URL> while you're in your meeting \"<MEETING>\"?",
+        "titleInUntitledMeeting": "Do you need to use <URL> while you're in your meeting?",
+        "titleNoSession": "Do you need to use <URL> right now?",
         "buttonAllowText": "Yes",
         "buttonBlockText": "No - I was getting distracted",
         "buttonEditSettingsText": "Edit Settings",
