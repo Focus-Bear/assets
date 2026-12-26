@@ -8308,7 +8308,12 @@
     "openPDFHelpText": "Öffne dieses PDF, um es zu lesen, zu markieren und darauf zu schreiben. Deine Anmerkungen werden im PDF gespeichert, sodass alle, die die Notiz sehen können, sie auch sehen.",
     "annotationsWaitingText": "Anmerkungen auf diesem Mac gespeichert. Sie werden der Notiz hinzugefügt, sobald sie erreichbar ist.",
     "annotationsNotUploadedText": "Deine Anmerkungen konnten der Notiz noch nicht hinzugefügt werden. Sie sind auf diesem Mac gespeichert, und es wird erneut versucht.",
-    "annotationsLimitReachedText": "Deine Anmerkungen sind auf diesem Mac gespeichert, aber diese Notiz hat bereits 20 PDFs, daher können sie nicht hinzugefügt werden. Lösche ein PDF, um Platz zu schaffen."
+    "annotationsLimitReachedText": "Deine Anmerkungen sind auf diesem Mac gespeichert, aber diese Notiz hat bereits 20 PDFs, daher können sie nicht hinzugefügt werden. Lösche ein PDF, um Platz zu schaffen.",
+    "attachFileText": "Bild, Aufnahme oder PDF anhängen",
+    "attachFilePromptText": "Anhängen",
+    "addingRecordingText": "Aufnahme wird hinzugefügt…",
+    "audioFileUnreadableText": "Diese Audiodatei konnte nicht geöffnet werden. Versuche es mit einer m4a-, mp3- oder wav-Datei.",
+    "fileNotSupportedText": "Focus Bear kann Bilder, Audiodateien, PDFs und Präsentationen anhängen."
   },
   "notePDFInfo": {
     "attachText": "PDF oder PowerPoint anhängen",
