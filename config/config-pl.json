@@ -2617,6 +2617,7 @@
     "revealHiddenModes": "Pokaż ukryte tryby skupienia",
     "searchEntries": "Szukaj adresów URL i aplikacji",
     "searchOrAddEntries": "Szukaj lub dodaj adresy URL i aplikacje",
+    "addSiteOrApp": "Dodaj stronę lub aplikację",
     "showBlockList": "Pokaż na listach wyboru",
     "nameTaken": "Lista blokowania o nazwie „<NAME>” już istnieje.",
     "askIntentionToggle": "Pytaj o intencję przed zablokowaniem bardzo rozpraszających stron i aplikacji",

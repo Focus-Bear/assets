@@ -2618,6 +2618,7 @@
     "hiddenSuffix": " (Ausgeblendet)",
     "searchEntries": "URLs und Apps durchsuchen",
     "searchOrAddEntries": "URLs und Apps suchen oder hinzufügen",
+    "addSiteOrApp": "Website oder App hinzufügen",
     "nameTaken": "Eine Sperrliste namens „<NAME>“ gibt es bereits.",
     "askIntentionToggle": "Vor dem Blockieren super ablenkender Websites und Apps nach einer Absicht fragen",
     "askIntentionCaption": "Wenn das an ist, kannst du beim Öffnen einer dieser Websites oder Apps eine Absicht festlegen und sie eine Weile nutzen. Wenn es aus ist, werden sie sofort blockiert.",
