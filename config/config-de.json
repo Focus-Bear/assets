@@ -8081,6 +8081,8 @@
     "menuCloseTabsToRight": "Tabs rechts schließen",
     "tabStateLoading": "Wird geladen",
     "tabStateBlocked": "Von Focus Bear blockiert",
+    "meetingLiveBadge": "Live",
+    "meetingInProgress": "Meeting läuft",
     "buttonBookmark": "Lesezeichen für diese Seite setzen",
     "buttonRemoveBookmark": "Lesezeichen entfernen",
     "buttonBookmarks": "Lesezeichen",
