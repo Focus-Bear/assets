@@ -8422,6 +8422,17 @@
     "zoomOutText": "Zoom arrière (Ctrl+Moins)",
     "fitWidthHelpText": "Ajuster la page à la largeur (Ctrl+0)"
   },
+  "noteAttachWindowsInfo": {
+    "attachText": "Joindre",
+    "attachHelpText": "Joins une image, un enregistrement audio ou un fichier PDF ou PowerPoint.",
+    "fileTypesText": "Images, audio, fichiers PDF et PowerPoint",
+    "unsupportedTypeText": "Ce type de fichier ne peut pas être joint. Choisis une image, un enregistrement audio ou un fichier PDF ou PowerPoint.",
+    "importingAudioText": "Ajout de <FILE> comme note vocale…",
+    "audioUnreadableText": "Ce fichier audio n'a pas pu être lu, il n'a donc pas été ajouté.",
+    "audioTooLongText": "Cet enregistrement dure plus de <HOURS> heures, il ne peut donc pas être ajouté à une note.",
+    "audioBusyText": "Termine la note vocale en cours, puis joins l'enregistrement.",
+    "moreNoteActionsText": "Plus d'actions sur la note"
+  },
   "quickNoteInfo": {
     "windowTitle": "Note rapide",
     "titlePlaceholder": "Titre (facultatif)",

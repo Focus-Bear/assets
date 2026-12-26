@@ -8474,6 +8474,17 @@
         "zoomOutText": "Alejar (Ctrl+Menos)",
         "fitWidthHelpText": "Ajustar la página al ancho (Ctrl+0)"
     },
+    "noteAttachWindowsInfo": {
+        "attachText": "Adjuntar",
+        "attachHelpText": "Adjunta una imagen, una grabación de audio o un archivo PDF o PowerPoint.",
+        "fileTypesText": "Imágenes, audio, archivos PDF y PowerPoint",
+        "unsupportedTypeText": "Ese tipo de archivo no se puede adjuntar. Elige una imagen, una grabación de audio o un archivo PDF o PowerPoint.",
+        "importingAudioText": "Añadiendo <FILE> como nota de voz…",
+        "audioUnreadableText": "No se pudo leer ese archivo de audio, así que no se añadió.",
+        "audioTooLongText": "Esa grabación dura más de <HOURS> horas, así que no se puede añadir a una nota.",
+        "audioBusyText": "Termina la nota de voz en curso y luego adjunta la grabación.",
+        "moreNoteActionsText": "Más acciones de la nota"
+    },
     "meetingRecordingInfo": {
         "promptTitle": "¿Quieres grabar esta reunión?",
         "promptMessageText": "Focus Bear puede grabar el audio y tu pantalla y guardar la transcripción en una nota para que la revises más tarde.",

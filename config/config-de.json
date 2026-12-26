@@ -8422,6 +8422,17 @@
     "zoomOutText": "Verkleinern (Strg+Minus)",
     "fitWidthHelpText": "Seite an die Breite anpassen (Strg+0)"
   },
+  "noteAttachWindowsInfo": {
+    "attachText": "Anhängen",
+    "attachHelpText": "Hänge ein Bild, eine Audioaufnahme oder eine PDF- oder PowerPoint-Datei an.",
+    "fileTypesText": "Bilder, Audio, PDF- und PowerPoint-Dateien",
+    "unsupportedTypeText": "Diese Art von Datei kann nicht angehängt werden. Wähle ein Bild, eine Audioaufnahme oder eine PDF- oder PowerPoint-Datei.",
+    "importingAudioText": "<FILE> wird als Sprachnotiz hinzugefügt…",
+    "audioUnreadableText": "Diese Audiodatei konnte nicht gelesen werden und wurde daher nicht hinzugefügt.",
+    "audioTooLongText": "Diese Aufnahme ist länger als <HOURS> Stunden und kann daher keiner Notiz hinzugefügt werden.",
+    "audioBusyText": "Beende zuerst die laufende Sprachnotiz und hänge dann die Aufnahme an.",
+    "moreNoteActionsText": "Weitere Notizaktionen"
+  },
   "quickNoteInfo": {
     "windowTitle": "Schnellnotiz",
     "titlePlaceholder": "Titel (optional)",
