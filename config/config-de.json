@@ -8320,7 +8320,8 @@
     "attachFilePromptText": "Anhängen",
     "addingRecordingText": "Aufnahme wird hinzugefügt…",
     "audioFileUnreadableText": "Diese Audiodatei konnte nicht geöffnet werden. Versuche es mit einer m4a-, mp3- oder wav-Datei.",
-    "fileNotSupportedText": "Focus Bear kann Bilder, Audiodateien, PDFs und Präsentationen anhängen."
+    "fileNotSupportedText": "Focus Bear kann Bilder, Audiodateien, PDFs und Präsentationen anhängen.",
+    "projectFileNotSupportedText": "Projektnotizen können Bilder, Audiodateien und PDFs enthalten. Präsentationen bitte vorher als PDF exportieren."
   },
   "notePDFInfo": {
     "attachText": "PDF oder PowerPoint anhängen",

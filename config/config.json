@@ -8362,7 +8362,8 @@
         "attachFilePromptText": "Attach",
         "addingRecordingText": "Adding the recording…",
         "audioFileUnreadableText": "That audio file couldn't be opened. Try an m4a, mp3 or wav file.",
-        "fileNotSupportedText": "Focus Bear can attach pictures, audio files, PDFs and slides."
+        "fileNotSupportedText": "Focus Bear can attach pictures, audio files, PDFs and slides.",
+        "projectFileNotSupportedText": "Project notes can take pictures, audio files and PDFs. To add slides, export them as a PDF first."
     },
     "notePDFInfo": {
         "attachText": "Attach PDF or PowerPoint",

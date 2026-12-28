@@ -8320,7 +8320,8 @@
     "attachFilePromptText": "Joindre",
     "addingRecordingText": "Ajout de l'enregistrement…",
     "audioFileUnreadableText": "Impossible d'ouvrir ce fichier audio. Essaie avec un fichier m4a, mp3 ou wav.",
-    "fileNotSupportedText": "Focus Bear peut joindre des images, des fichiers audio, des PDF et des présentations."
+    "fileNotSupportedText": "Focus Bear peut joindre des images, des fichiers audio, des PDF et des présentations.",
+    "projectFileNotSupportedText": "Les notes de projet acceptent les images, les fichiers audio et les PDF. Pour ajouter une présentation, il faut d’abord l’exporter en PDF."
   },
   "notePDFInfo": {
     "attachText": "Joindre un PDF ou un PowerPoint",
