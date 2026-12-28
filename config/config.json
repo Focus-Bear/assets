@@ -1801,6 +1801,9 @@
         "requestFailedText": "Could not process the request",
         "moreFormattingText": "More formatting",
         "insertEmojiText": "Insert emoji",
+        "textStyleGroupText": "Text style",
+        "listsGroupText": "Lists",
+        "insertGroupText": "Insert",
         "indentListItemText": "Indent",
         "outdentListItemText": "Outdent",
         "boldText": "Bold",
@@ -6793,6 +6796,10 @@
       "checklist": "Checklist",
       "checklistItem": "Checklist item",
       "insertEmoji": "Insert emoji",
+      "textStyleGroup": "Text style",
+      "listsGroup": "Lists",
+      "historyGroup": "Undo and redo",
+      "insertGroup": "Insert",
       "offlineCopy": "You're offline. This is the copy saved on this Mac, read only until you're back online."
     },
     "noteRecordingInfo": {

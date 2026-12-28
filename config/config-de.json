@@ -1789,6 +1789,9 @@
     "requestFailedText": "Anfrage konnte nicht verarbeitet werden",
     "moreFormattingText": "Weitere Formatierung",
     "insertEmojiText": "Emoji einfügen",
+    "textStyleGroupText": "Textstil",
+    "listsGroupText": "Listen",
+    "insertGroupText": "Einfügen",
     "indentListItemText": "Einrücken",
     "outdentListItemText": "Ausrücken",
     "boldText": "Fett",
@@ -6306,6 +6309,10 @@
     "checklist": "Checkliste",
     "checklistItem": "Checklisten-Eintrag",
     "insertEmoji": "Emoji einfügen",
+    "textStyleGroup": "Textstil",
+    "listsGroup": "Listen",
+    "historyGroup": "Rückgängig und Wiederholen",
+    "insertGroup": "Einfügen",
     "offlineCopy": "Du bist offline. Das ist die auf diesem Mac gespeicherte Kopie, schreibgeschützt, bis du wieder online bist."
   },
   "menuView": {

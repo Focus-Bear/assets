@@ -1789,6 +1789,9 @@
     "requestFailedText": "Impossible de traiter la demande",
     "moreFormattingText": "Plus de mise en forme",
     "insertEmojiText": "Insérer un emoji",
+    "textStyleGroupText": "Style du texte",
+    "listsGroupText": "Listes",
+    "insertGroupText": "Insérer",
     "indentListItemText": "Augmenter le retrait",
     "outdentListItemText": "Réduire le retrait",
     "boldText": "Gras",
@@ -6306,6 +6309,10 @@
     "checklist": "Liste à cocher",
     "checklistItem": "Élément de liste à cocher",
     "insertEmoji": "Insérer un emoji",
+    "textStyleGroup": "Style du texte",
+    "listsGroup": "Listes",
+    "historyGroup": "Annuler et rétablir",
+    "insertGroup": "Insérer",
     "offlineCopy": "Vous êtes hors ligne. Voici la copie enregistrée sur ce Mac, en lecture seule jusqu'à votre retour en ligne."
   },
   "menuView": {
