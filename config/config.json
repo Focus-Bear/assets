@@ -2925,6 +2925,16 @@
         "whyEveningRoutineText": "Your evening routine is still running, so Focus Bear checks in before you switch away.",
         "whyMorningRoutineText": "Your morning routine is still running, so Focus Bear checks in before you switch away."
     },
+    "routinePeekNudgeInfo": {
+        "titleMorning": "Want to do your morning routine today?",
+        "titleEvening": "Want to do your evening routine today?",
+        "buttonStart": "Let's do it!",
+        "buttonRemindLater": "Remind me in 15 mins",
+        "linkNotToday": "Not today",
+        "panelAccessibilityLabel": "Focus Bear routine reminder",
+        "headAccessibilityMorning": "Focus Bear: want to do your morning routine?",
+        "headAccessibilityEvening": "Focus Bear: want to do your evening routine?"
+    },
     "popUpOfflineVcInfo": {
         "titleOffline": "It seems like you're offline. Please go online to continue with your habits.",
         "titleStillOffline": "Sorry we still can't reach our backend server. Please check your internet and try again. If you are definitely online and are getting this error, please contact support@focusbear.io",

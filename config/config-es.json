@@ -2937,6 +2937,16 @@
         "whyEveningRoutineText": "Tu rutina de la noche sigue en curso, así que Focus Bear te pregunta antes de que cambies a otra cosa.",
         "whyMorningRoutineText": "Tu rutina de la mañana sigue en curso, así que Focus Bear te pregunta antes de que cambies a otra cosa."
     },
+    "routinePeekNudgeInfo": {
+        "titleMorning": "¿Quieres hacer tu rutina matutina hoy?",
+        "titleEvening": "¿Quieres hacer tu rutina nocturna hoy?",
+        "buttonStart": "¡Vamos!",
+        "buttonRemindLater": "Recuérdamelo en 15 min",
+        "linkNotToday": "Hoy no",
+        "panelAccessibilityLabel": "Recordatorio de rutina de Focus Bear",
+        "headAccessibilityMorning": "Focus Bear: ¿quieres hacer tu rutina matutina?",
+        "headAccessibilityEvening": "Focus Bear: ¿quieres hacer tu rutina nocturna?"
+    },
     "popUpOfflineVcInfo": {
         "titleOffline": "Parece que estás desconectado de Internet. Por favor conéctate para continuar con tus hábitos.",
         "titleStillOffline": "Lo siento, no podemos conectar a nuestro servidor. Por favor verifica tu conexión a internet e intenta de nuevo. Si estás en línea y recibes este error, por favor contáctate con support@focusbear.io",
