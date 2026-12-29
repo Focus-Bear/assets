@@ -158,7 +158,8 @@
     "focusAlignment": "Focus alignment",
     "classSessionInvite": "Class session invite",
     "askTeacher": "Ask your teacher",
-    "classroomAiCheckIn": "Classroom AI check-in"
+    "classroomAiCheckIn": "Classroom AI check-in",
+    "talkingClock": "Talking Clock"
   },
   "focusSessionCompleteInfo": {
     "title": "GREAT JOB!",
@@ -343,7 +344,28 @@
         "start": "Start:",
         "end": "End:",
         "suppressTitle": "Suppress during meetings",
-        "suppressSubtitle": "Don't announce the time when you're in a meeting focus mode."
+        "suppressSubtitle": "Don't announce the time when you're in a meeting focus mode.",
+        "announceWith": "Announce with",
+        "voice": "Voice",
+        "chime": "Chime",
+        "voiceSubtitle": "A calm voice says the time, e.g. \"The time is now 3:45 pm\".",
+        "chimeSubtitle": "A soft bell marks the time instead of a voice: gentler, and easy to tune out when you're deep in focus.",
+        "preview": "Preview",
+        "previewHelp": "Play one announcement now",
+        "statusOn": "On",
+        "statusOff": "Off",
+        "nextAnnouncementAt": "Next announcement at {time}",
+        "nextAnnouncementTomorrowAt": "Next announcement tomorrow at {time}",
+        "noNextAnnouncement": "Quiet hours cover the whole day, so there are no announcements.",
+        "toolHeadline": "Hear time passing, without checking a clock",
+        "toolIntro": "With time blindness an hour can slip by like ten minutes. Talking Clock keeps you in touch with the time as you work, so you notice it passing without breaking focus to look.",
+        "benefitHearTitle": "Hear the time, don't look for it",
+        "benefitHearBody": "A calm voice tells you the time, or a soft chime marks it. Your eyes stay on your work.",
+        "benefitNudgeTitle": "Gentle nudges on the quarter hour",
+        "benefitNudgeBody": "At :00, :15, :30 and :45, or every half hour or hour if you'd rather.",
+        "benefitQuietTitle": "Quiet when it matters",
+        "benefitQuietBody": "Silent during your quiet hours and meetings. Focus music dips while it plays, then comes back.",
+        "settingsHeading": "Settings"
     },
     "focusButtonInfo":{
         "focusSessionEmoji": "Focus session emoji",
@@ -7245,7 +7267,8 @@
         "toolUnlocksRowHint": "Shows how to unlock them",
         "toolUnlocksNextCreateAccount": "Create an account",
         "toolUnlocksExplainCreateAccount": "Create an account, then connect your calendar to unlock the time awareness tools: <TOOLS>.",
-        "toolUnlocksCalendarNeedsAccount": "Connecting a calendar needs a Focus Bear account. Create one first, then connect your calendar."
+        "toolUnlocksCalendarNeedsAccount": "Connecting a calendar needs a Focus Bear account. Create one first, then connect your calendar.",
+        "menuTalkingClock": "Talking Clock"
     },
     "browsersTabAuditVcInfo":{
         "title": "Tab Audit",

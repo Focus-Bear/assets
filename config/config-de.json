@@ -158,7 +158,8 @@
     "focusAlignment": "Fokus-Ausrichtung",
     "classSessionInvite": "Einladung zur Unterrichtsstunde",
     "askTeacher": "Frag deine Lehrkraft",
-    "classroomAiCheckIn": "KI-Check-in im Unterricht"
+    "classroomAiCheckIn": "KI-Check-in im Unterricht",
+    "talkingClock": "Sprechende Uhr"
   },
   "focusSessionCompleteInfo": {
     "title": "GROSSARTIG!",
@@ -310,7 +311,28 @@
     "start": "Start:",
     "end": "Ende:",
     "suppressTitle": "Während Meetings unterdrücken",
-    "suppressSubtitle": "Sagt die Uhrzeit nicht an, wenn du dich im Meeting-Fokusmodus befindest."
+    "suppressSubtitle": "Sagt die Uhrzeit nicht an, wenn du dich im Meeting-Fokusmodus befindest.",
+    "announceWith": "Ansage mit",
+    "voice": "Stimme",
+    "chime": "Glockenton",
+    "voiceSubtitle": "Eine ruhige Stimme sagt dir die Uhrzeit.",
+    "chimeSubtitle": "Ein sanfter Glockenton markiert die Uhrzeit statt einer Stimme: dezenter und leicht auszublenden, wenn du tief konzentriert bist.",
+    "preview": "Vorhören",
+    "previewHelp": "Jetzt eine Ansage abspielen",
+    "statusOn": "An",
+    "statusOff": "Aus",
+    "nextAnnouncementAt": "Nächste Ansage um {time}",
+    "nextAnnouncementTomorrowAt": "Nächste Ansage morgen um {time}",
+    "noNextAnnouncement": "Die Ruhezeiten umfassen den ganzen Tag, daher gibt es keine Ansagen.",
+    "toolHeadline": "Spüre, wie die Zeit vergeht, ohne auf die Uhr zu schauen",
+    "toolIntro": "Mit Zeitblindheit kann eine Stunde wie zehn Minuten verfliegen. Die sprechende Uhr hält dich beim Arbeiten mit der Zeit in Kontakt, sodass du merkst, wie sie vergeht, ohne deinen Fokus zu unterbrechen.",
+    "benefitHearTitle": "Die Uhrzeit hören statt suchen",
+    "benefitHearBody": "Eine ruhige Stimme sagt dir die Uhrzeit, oder ein sanfter Glockenton markiert sie. Dein Blick bleibt bei deiner Arbeit.",
+    "benefitNudgeTitle": "Sanfte Hinweise zur Viertelstunde",
+    "benefitNudgeBody": "Um :00, :15, :30 und :45, oder jede halbe oder volle Stunde, wenn dir das lieber ist.",
+    "benefitQuietTitle": "Still, wenn es darauf ankommt",
+    "benefitQuietBody": "Schweigt während deiner Ruhezeiten und in Meetings. Fokusmusik wird kurz leiser und kommt dann zurück.",
+    "settingsHeading": "Einstellungen"
   },
   "focusButtonInfo": {
     "focusSessionEmoji": "Fokus-Sitzung-Emoji",
@@ -6714,7 +6736,8 @@
     "toolUnlocksRowHint": "Zeigt, wie du sie freischaltest",
     "toolUnlocksNextCreateAccount": "Erstelle ein Konto",
     "toolUnlocksExplainCreateAccount": "Erstelle ein Konto und verbinde dann deinen Kalender, um die Werkzeuge für Zeitbewusstsein freizuschalten: <TOOLS>.",
-    "toolUnlocksCalendarNeedsAccount": "Zum Verbinden eines Kalenders brauchst du ein Focus-Bear-Konto. Erstelle zuerst eins und verbinde dann deinen Kalender."
+    "toolUnlocksCalendarNeedsAccount": "Zum Verbinden eines Kalenders brauchst du ein Focus-Bear-Konto. Erstelle zuerst eins und verbinde dann deinen Kalender.",
+    "menuTalkingClock": "Sprechende Uhr"
   },
   "browsersTabAuditVcInfo": {
     "title": "Tab-Audit",
