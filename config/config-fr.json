@@ -4553,6 +4553,7 @@
     "editDueDateText": "Modifier l’échéance",
     "dueDatePlaceholder": "p. ex. 2d, 30th, fri",
     "unrecognisedDateText": "Date non reconnue",
+    "unrecognisedDurationText": "Durée non reconnue",
     "dueDateGrammarHelp": "Saisis une date et appuie sur Entrée : 2d, 3w, 1m, -1d pour hier, fri, next fri, tomorrow, 28th, 28 sep, 25/9, 2026-09-25, in 2 days",
     "nextWeekText": "Semaine prochaine",
     "clearText": "Effacer",

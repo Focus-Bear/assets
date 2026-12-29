@@ -5061,6 +5061,7 @@
         "editDueDateText": "Editar fecha de vencimiento",
         "dueDatePlaceholder": "p. ej. 2d, 30th, fri",
         "unrecognisedDateText": "Fecha no reconocida",
+        "unrecognisedDurationText": "Duración no reconocida",
         "dueDateGrammarHelp": "Escribe una fecha y pulsa Intro: 2d, 3w, 1m, -1d para ayer, vie, viernes, hoy, mañana, 28, 28 sep, 25/9, 2026-09-25",
         "nextWeekText": "Próxima semana",
         "clearText": "Quitar",

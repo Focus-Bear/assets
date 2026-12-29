@@ -5049,6 +5049,7 @@
         "editDueDateText": "Edit due date",
         "dueDatePlaceholder": "e.g. 2d, 30th, fri",
         "unrecognisedDateText": "Unrecognised date",
+        "unrecognisedDurationText": "Unrecognised duration",
         "dueDateGrammarHelp": "Type a date and press Return: 2d, 3w, 1m, -1d for yesterday, fri, next fri, tomorrow, 28th, 28 sep, 25/9, 2026-09-25, in 2 days",
         "nextWeekText": "Next week",
         "clearText": "Clear",

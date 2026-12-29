@@ -4555,6 +4555,7 @@
     "editDueDateText": "Fälligkeitsdatum bearbeiten",
     "dueDatePlaceholder": "z. B. 2d, 30th, fri",
     "unrecognisedDateText": "Datum nicht erkannt",
+    "unrecognisedDurationText": "Dauer nicht erkannt",
     "dueDateGrammarHelp": "Tippe ein Datum und drücke die Eingabetaste: 2d, 3w, 1m, -1d für gestern, fri, next fri, tomorrow, 28th, 28 sep, 25/9, 2026-09-25, in 2 days",
     "nextWeekText": "Nächste Woche",
     "clearText": "Entfernen",
