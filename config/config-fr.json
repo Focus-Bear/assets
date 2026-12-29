@@ -311,7 +311,7 @@
     "start": "Début :",
     "end": "Fin :",
     "suppressTitle": "Désactiver pendant les réunions",
-    "suppressSubtitle": "N'annonce pas l'heure lorsque tu es dans un mode focus réunion.",
+    "suppressSubtitle": "N'annonce pas l'heure lorsque tu es en réunion.",
     "announceWith": "Annoncer avec",
     "voice": "Voix",
     "chime": "Carillon",

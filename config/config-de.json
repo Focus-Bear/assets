@@ -311,7 +311,7 @@
     "start": "Start:",
     "end": "Ende:",
     "suppressTitle": "Während Meetings unterdrücken",
-    "suppressSubtitle": "Sagt die Uhrzeit nicht an, wenn du dich im Meeting-Fokusmodus befindest.",
+    "suppressSubtitle": "Sagt die Uhrzeit nicht an, wenn du in einem Meeting bist.",
     "announceWith": "Ansage mit",
     "voice": "Stimme",
     "chime": "Glockenton",

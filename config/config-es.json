@@ -344,7 +344,7 @@
         "start": "Inicio:",
         "end": "Fin:",
         "suppressTitle": "Silenciar durante reuniones",
-        "suppressSubtitle": "No anunciar la hora cuando estás en un modo de enfoque de reunión.",
+        "suppressSubtitle": "No anunciar la hora cuando estás en una reunión.",
         "announceWith": "Anunciar con",
         "voice": "Voz",
         "chime": "Campanilla",

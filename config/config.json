@@ -344,7 +344,7 @@
         "start": "Start:",
         "end": "End:",
         "suppressTitle": "Suppress during meetings",
-        "suppressSubtitle": "Don't announce the time when you're in a meeting focus mode.",
+        "suppressSubtitle": "Don't announce the time when you're in a meeting.",
         "announceWith": "Announce with",
         "voice": "Voice",
         "chime": "Chime",
