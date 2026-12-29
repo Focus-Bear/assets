@@ -144,6 +144,10 @@ const timerAiResponse = document.getElementById('timer-ai-response');
 const timerSetTimeLimit = document.getElementById('timer-set-time-limit');
 
 const isBrainDumpMode = urlParams.get('braindump') === URL_TRUE;
+// A class session would only block the page again, so the page leaves out the way back to it and talks
+// about the lesson rather than a focus session.
+const isClassSession =
+  urlParams.get(CLASS_SESSION_PARAM.NAME) === CLASS_SESSION_PARAM.PRESENT;
 /************** var **********************/
 
 /************** font **********************/
