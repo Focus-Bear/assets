@@ -6585,6 +6585,8 @@
         "habitPlayerChangeVideoHelp": "Reproducir otro vídeo para este hábito",
         "habitPlayerSwitchRoutine": "Cambiar rutina",
         "habitPlayerSwitchRoutineHelp": "Cambiar a otra rutina",
+        "habitStartDoneHelp": "Marcar este hábito como hecho sin reproducirlo",
+        "habitStartMoreActionsHelp": "Mostrar Hecho y Saltar para este hábito",
       "tasksShortcutProject": "#proyecto — archiva la tarea en un proyecto",
       "tasksShortcutsTitle": "Atajos que puedes escribir en el nombre",
       "habitStartRoutineHere": "Empezar",

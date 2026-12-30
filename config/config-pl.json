@@ -6085,6 +6085,8 @@
       "habitPlayerChangeVideoHelp": "Odtwórz inne wideo dla tego nawyku",
       "habitPlayerSwitchRoutine": "Zmień rutynę",
       "habitPlayerSwitchRoutineHelp": "Przejdź do innej rutyny",
+      "habitStartDoneHelp": "Oznacz ten nawyk jako wykonany bez uruchamiania go",
+      "habitStartMoreActionsHelp": "Pokaż Gotowe i Pomiń dla tego nawyku",
     "habitStartRoutineHere": "Rozpocznij",
     "routineRestart": "Uruchom rutynę ponownie",
     "routineStartBlockedFocusSession": "Najpierw zakończ sesję skupienia, a potem rozpocznij rutynę.",
