@@ -5840,6 +5840,7 @@
     "habitShortenTypeSecondsInvalid": "Wpisz długość, np. 2:30, 45s, 25min lub 1h30.",
     "habitShortenTypeNotShorter": "To nie jest krótsze niż %@. Wybierz mniejszą długość lub użyj Pełnej długości, aby usunąć skrócenie.",
     "habitShortenedTag": "(skrócony)",
+    "habitPartOf": "(Część %1$d z %2$d)",
     "editHabitTitle": "Edytuj nawyk",
     "habitFieldName": "Nazwa nawyku",
     "habitFieldUseTimer": "Użyj minutnika",
