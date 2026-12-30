@@ -9710,5 +9710,9 @@
       "gotIt": "Verstanden",
       "back": "Zurück"
     }
+  },
+  "teamBrandingInfo": {
+    "lockupLabel": "{brand} und Focus Bear",
+    "fallbackBrandName": "Dein Team"
   }
 }

@@ -9787,5 +9787,9 @@
       "gotIt": "Entendido",
       "back": "Atrás"
     }
+  },
+  "teamBrandingInfo": {
+    "lockupLabel": "{brand} y Focus Bear",
+    "fallbackBrandName": "Tu equipo"
   }
 }
