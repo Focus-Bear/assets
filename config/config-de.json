@@ -6639,6 +6639,8 @@
     "hideToolTooltip": "Dieses Werkzeug ausblenden",
         "collapseMenuTooltip": "Menü einklappen",
         "expandMenuTooltip": "Menü ausklappen",
+        "teamLogoLockupName": "{0} und Focus Bear",
+        "teamLogoLockupNameNoTeamName": "Dein Team und Focus Bear",
     "titleMain": "HAUPT",
     "titleTools": "WERKZEUGE",
     "titlePreferences": "EINSTELLUNGEN",

@@ -7159,6 +7159,8 @@
         "showKeyboardShortcutReminders": "Show keyboard shortcut reminders",
         "collapseMenuTooltip": "Collapse menu",
         "expandMenuTooltip": "Expand menu",
+        "teamLogoLockupName": "{0} and Focus Bear",
+        "teamLogoLockupNameNoTeamName": "Your team and Focus Bear",
         "titleMain": "MAIN",
         "titleTools": "TOOLS",
         "titlePreferences": "PREFERENCES",

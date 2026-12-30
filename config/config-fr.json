@@ -6639,6 +6639,8 @@
     "hideToolTooltip": "Masquer cet outil",
         "collapseMenuTooltip": "Réduire le menu",
         "expandMenuTooltip": "Développer le menu",
+        "teamLogoLockupName": "{0} et Focus Bear",
+        "teamLogoLockupNameNoTeamName": "Ton équipe et Focus Bear",
     "titleMain": "PRINCIPAL",
     "titleTools": "OUTILS",
     "titlePreferences": "PRÉFÉRENCES",
