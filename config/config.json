@@ -2153,6 +2153,7 @@
         "instructionsLabel": "Anything to focus on? (optional)",
         "instructionsPlaceholder": "For example: definitions from chapter 3 only",
         "maxCardsLabel": "Maximum cards: {count}",
+        "maxCardsTitle": "Maximum cards",
         "generate": "Generate cards",
         "uploading": "Uploading…",
         "generating": "Drafting cards…",

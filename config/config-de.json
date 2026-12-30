@@ -7917,6 +7917,7 @@
     "instructionsLabel": "Worauf soll der Fokus liegen? (optional)",
     "instructionsPlaceholder": "Zum Beispiel: nur Definitionen aus Kapitel 3",
     "maxCardsLabel": "Maximale Kartenzahl: {count}",
+    "maxCardsTitle": "Maximale Kartenzahl",
     "generate": "Karten erstellen",
     "uploading": "Wird hochgeladen …",
     "generating": "Karten werden entworfen …",

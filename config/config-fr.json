@@ -7917,6 +7917,7 @@
     "instructionsLabel": "Un point sur lequel te concentrer ? (facultatif)",
     "instructionsPlaceholder": "Par exemple : uniquement les définitions du chapitre 3",
     "maxCardsLabel": "Nombre maximum de cartes : {count}",
+    "maxCardsTitle": "Nombre maximum de cartes",
     "generate": "Générer des cartes",
     "uploading": "Envoi…",
     "generating": "Rédaction des cartes…",
