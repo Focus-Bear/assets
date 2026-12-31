@@ -4099,6 +4099,8 @@
     "descriptionPawfessor": "Bez przerywania",
     "notePawfessorPassword": "Do zatrzymania sesji Pawfessor potrzebne będzie Twoje hasło.",
     "notePawfessorNoPassword": "Zatrzymanie sesji Pawfessor wymaga hasła. Nie masz jeszcze ustawionego hasła, więc trzeba by było wpisać długi losowy kod.",
+    "noteSuperStrictPassword": "Do zatrzymania sesji „Super strict” potrzebne będzie Twoje hasło.",
+    "noteSuperStrictNoPassword": "Zatrzymanie sesji „Super strict” wymaga hasła. Nie masz jeszcze ustawionego hasła, więc trzeba by było wpisać długi losowy kod.",
     "notePawfessorSetPassword": "Zatrzymanie sesji Pawfessor wymaga hasła. Ustaw je, aby korzystać z Pawfessora.",
     "notePawfessorRemoteStop": "Twoja sesja skupienia została zatrzymana na innym urządzeniu. Zatrzymanie tej sesji Pawfessor wymaga hasła na tym komputerze.",
     "buttonPawfessorEnterPassword": "Wpisz hasło",

@@ -4099,6 +4099,8 @@
     "descriptionPawfessor": "Kein Stoppen",
     "notePawfessorPassword": "Um eine Pawfessor-Sitzung zu beenden, brauchst du dein Passwort.",
     "notePawfessorNoPassword": "Um eine Pawfessor-Sitzung zu beenden, ist ein Passwort nötig. Du hast noch keins festgelegt, daher müsstest du stattdessen einen langen Zufallscode eingeben.",
+    "noteSuperStrictPassword": "Um eine Sitzung mit „Super strict“ zu beenden, brauchst du dein Passwort.",
+    "noteSuperStrictNoPassword": "Um eine Sitzung mit „Super strict“ zu beenden, ist ein Passwort nötig. Du hast noch keins festgelegt, daher müsstest du stattdessen einen langen Zufallscode eingeben.",
     "notePawfessorSetPassword": "Um eine Pawfessor-Sitzung zu beenden, ist ein Passwort nötig. Lege eins fest, um Pawfessor zu nutzen.",
     "notePawfessorRemoteStop": "Deine Fokus-Sitzung wurde auf einem anderen Gerät beendet. Um diese Pawfessor-Sitzung zu beenden, ist das Passwort auf diesem Computer nötig.",
     "buttonPawfessorEnterPassword": "Passwort eingeben",

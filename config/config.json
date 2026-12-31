@@ -4532,6 +4532,8 @@
         "descriptionPawfessor": "No Stopping",
         "notePawfessorPassword": "You'll need your password to stop a Pawfessor session.",
         "notePawfessorNoPassword": "Stopping a Pawfessor session needs a password. You haven't set one, so you'd have to type a long random code instead.",
+        "noteSuperStrictPassword": "You'll need your password to stop a Super strict session.",
+        "noteSuperStrictNoPassword": "Stopping a Super strict session needs a password. You haven't set one, so you'd have to type a long random code instead.",
         "notePawfessorSetPassword": "Stopping a Pawfessor session needs a password. Set one to use Pawfessor.",
         "notePawfessorRemoteStop": "Your focus session was stopped on another device. Stopping this Pawfessor session needs the password on this computer.",
         "buttonPawfessorEnterPassword": "Enter password",
