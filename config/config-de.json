@@ -5312,6 +5312,8 @@
       "themeFollowsWindowsLightWindows": "Zurück zum hellen Modus"
   },
   "scheduleViewInfo": {
+    "lowPriorityHabits": "Gewohnheiten mit niedriger Priorität",
+    "lowPriorityHabitsCount": "%d Gewohnheiten",
     "eventDurationLabelWindows": "Dauer",
     "eventDurationCustomWindows": "Benutzerdefiniert",
     "eventDurationMinutesWindows": "%d Min.",

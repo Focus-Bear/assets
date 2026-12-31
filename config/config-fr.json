@@ -5312,6 +5312,8 @@
       "themeFollowsWindowsLightWindows": "Revenir au mode clair"
   },
   "scheduleViewInfo": {
+    "lowPriorityHabits": "Habitudes de faible priorité",
+    "lowPriorityHabitsCount": "%d habitudes",
     "eventDurationLabelWindows": "Durée",
     "eventDurationCustomWindows": "Personnalisée",
     "eventDurationMinutesWindows": "%d min",

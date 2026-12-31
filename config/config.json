@@ -5804,6 +5804,8 @@
         "themeFollowsWindowsLightWindows": "Switch back to light"
     },
     "scheduleViewInfo":{
+    "lowPriorityHabits": "Low priority habits",
+    "lowPriorityHabitsCount": "%d habits",
     "eventDurationLabelWindows": "Duration",
     "eventDurationCustomWindows": "Custom",
     "eventDurationMinutesWindows": "%d min",
