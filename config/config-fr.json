@@ -1860,6 +1860,9 @@
     "requestFailedText": "Impossible de traiter la demande",
     "moreFormattingText": "Plus de mise en forme",
     "insertEmojiText": "Insérer un emoji",
+    "textStyleGroupText": "Style du texte",
+    "listsGroupText": "Listes",
+    "insertGroupText": "Insérer",
     "indentListItemText": "Augmenter le retrait",
     "outdentListItemText": "Réduire le retrait",
     "boldText": "Gras",
@@ -6468,6 +6471,10 @@
     "checklist": "Liste à cocher",
     "checklistItem": "Élément de liste à cocher",
     "insertEmoji": "Insérer un emoji",
+    "textStyleGroup": "Style du texte",
+    "listsGroup": "Listes",
+    "historyGroup": "Annuler et rétablir",
+    "insertGroup": "Insérer",
     "offlineCopy": "Vous êtes hors ligne. Voici la copie enregistrée sur ce Mac, en lecture seule jusqu'à votre retour en ligne."
   },
   "menuView": {
@@ -8494,7 +8501,13 @@
     "openPDFHelpText": "Ouvre ce PDF pour le lire, le surligner et écrire dessus. Tes annotations sont enregistrées dans le PDF, donc toutes les personnes qui voient la note les voient.",
     "annotationsWaitingText": "Annotations enregistrées sur ce Mac. Elles seront ajoutées à la note dès qu’elle sera joignable.",
     "annotationsNotUploadedText": "Impossible d’ajouter tes annotations à la note pour l’instant. Elles sont enregistrées sur ce Mac et un nouvel essai aura lieu.",
-    "annotationsLimitReachedText": "Tes annotations sont enregistrées sur ce Mac, mais cette note contient déjà 20 PDF, elles ne peuvent donc pas être ajoutées. Supprime un PDF pour faire de la place."
+    "annotationsLimitReachedText": "Tes annotations sont enregistrées sur ce Mac, mais cette note contient déjà 20 PDF, elles ne peuvent donc pas être ajoutées. Supprime un PDF pour faire de la place.",
+    "attachFileText": "Joindre une image, un enregistrement ou un PDF",
+    "attachFilePromptText": "Joindre",
+    "addingRecordingText": "Ajout de l'enregistrement…",
+    "audioFileUnreadableText": "Impossible d'ouvrir ce fichier audio. Essaie avec un fichier m4a, mp3 ou wav.",
+    "fileNotSupportedText": "Focus Bear peut joindre des images, des fichiers audio, des PDF et des présentations.",
+    "projectFileNotSupportedText": "Les notes de projet acceptent les images, les fichiers audio et les PDF. Pour ajouter une présentation, il faut d’abord l’exporter en PDF."
   },
   "notePDFInfo": {
     "attachText": "Joindre un PDF ou un PowerPoint",
