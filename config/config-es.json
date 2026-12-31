@@ -365,7 +365,13 @@
         "benefitNudgeBody": "A las :00, :15, :30 y :45, o cada media hora o cada hora si lo prefieres.",
         "benefitQuietTitle": "En silencio cuando importa",
         "benefitQuietBody": "Se calla durante tus horas de silencio y tus reuniones. La música de enfoque baja mientras suena y luego vuelve.",
-        "settingsHeading": "Ajustes"
+        "settingsHeading": "Ajustes",
+        "playThrough": "Reproducir en",
+        "systemOutput": "Igual que la salida del sistema",
+        "systemOutputNamed": "Igual que la salida del sistema ({device})",
+        "deviceNotConnected": "{device} (no conectado)",
+        "volume": "Volumen",
+        "volumeSubtitle": "El reloj suena a este nivel aunque el volumen de tu Mac esté bajo, y luego lo restablece."
     },
     "focusButtonInfo":{
         "focusSessionEmoji": "Emoji de sesión de enfoque",

@@ -332,7 +332,13 @@
     "benefitNudgeBody": "À :00, :15, :30 et :45, ou toutes les demi-heures ou toutes les heures si tu préfères.",
     "benefitQuietTitle": "Silencieuse quand il le faut",
     "benefitQuietBody": "Se tait pendant tes heures calmes et tes réunions. La musique de concentration baisse pendant l'annonce, puis revient.",
-    "settingsHeading": "Réglages"
+    "settingsHeading": "Réglages",
+    "playThrough": "Lire via",
+    "systemOutput": "Comme la sortie système",
+    "systemOutputNamed": "Comme la sortie système ({device})",
+    "deviceNotConnected": "{device} (non connecté)",
+    "volume": "Volume",
+    "volumeSubtitle": "L'horloge joue à ce niveau même si le volume de ton Mac est bas, puis remet le volume comme avant."
   },
   "focusButtonInfo": {
     "focusSessionEmoji": "Emoji de session de concentration",
