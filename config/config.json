@@ -2597,7 +2597,17 @@
             "loadMore": "Load more",
             "today": "Today",
             "yesterday": "Yesterday"
-        }
+        },
+      "schoolHats": {
+        "title": "School hats",
+        "explanation": "Earned in PACT sessions. Use them to decline a lesson or leave early.",
+        "earned": "+{count} earned",
+        "spentDecline": "{count} used to decline",
+        "spentLeaveEarly": "{count} used to leave early",
+        "starting": "{count} to start with",
+        "lessonFallback": "PACT session",
+        "startingName": "Your first school hats"
+      }
     },
     "askLogInVcInfo": {
         "buttonSignUpAnonymously": "Sign up anonymously",
@@ -7605,7 +7615,34 @@
         "aiContestTryAgain": "Try again",
         "aiContestDone": "OK",
         "appBlockedAiContestText": "The AI doesn't think <APP_NAME> is needed for your class task.",
-        "buttonAiContest": "I need this for my task"
+        "buttonAiContest": "I need this for my task",
+        "schoolHatsCountOne": "1 school hat",
+        "schoolHatsCountMany": "<N> school hats",
+        "schoolHatsBalanceLine": "You have <HATS>",
+        "pactInviteBodySchoolHats": "Everything else is paused until <TIME>. If you need another site, you can ask your teacher to add it. If you need to stop, ask your teacher, or use school hats to leave early.",
+        "schoolHatsDeclineIntro": "You can use school hats to decline this lesson. You earn them in PACT sessions.",
+        "schoolHatsRowBalance": "You have",
+        "schoolHatsRowDeclineCost": "Declining this lesson costs",
+        "schoolHatsRowBalanceAfter": "You will have left",
+        "schoolHatsDeclineTeacherSees": "Your teacher will see that you used school hats to decline.",
+        "schoolHatsDeclineButton": "Use <HATS> and decline",
+        "schoolHatsDeclineFailed": "Focus Bear couldn't use your school hats, so nothing has changed. Check your internet connection and try again.",
+        "schoolHatsNotEnoughTitle": "Talk with your teacher",
+        "schoolHatsNotEnoughBody": "Declining this lesson uses <COST> and you have <BALANCE>. If you don't want to activate the PACT, tell your teacher why and they will come and talk with you.",
+        "schoolHatsTellTeacherWhyLabel": "WHAT SHOULD YOUR TEACHER KNOW?",
+        "schoolHatsTellTeacherButton": "Tell my teacher",
+        "schoolHatsTellTeacherFailed": "Focus Bear couldn't tell your teacher. Check your internet connection and try again, or put your hand up.",
+        "schoolHatsTeacherToldTitle": "Your teacher has been told",
+        "schoolHatsTeacherToldBody": "They will come and talk with you. The PACT isn't active yet, and you can still activate it while you wait.",
+        "schoolHatsLeaveButton": "Leave now for <HATS>",
+        "schoolHatsLeaveCost": "Leaving now costs <COST>. You have <BALANCE>, so you will have <LEFT> left.",
+        "schoolHatsLeaveNotEnough": "Leaving now costs <COST> and you have <BALANCE>. You can still ask your teacher.",
+        "schoolHatsLeaveConfirmBody": "Blocking turns off for the rest of this lesson, and your teacher will see that you used school hats to leave.",
+        "schoolHatsLeaveConfirmButton": "Use <HATS> and leave",
+        "schoolHatsLeaveFailed": "Focus Bear couldn't use your school hats, so blocking is still on. Check your internet connection and try again, or ask your teacher.",
+        "schoolHatsLeaveDoneBody": "Blocking is off for the rest of this lesson. Your teacher can see that you used school hats to leave.",
+        "schoolHatsSessionEarned": "You earned <HATS> this lesson. You now have <BALANCE>.",
+        "schoolHatsSessionBalance": "You have <HATS>."
     },
     "focusStateVcInfo":{
         "errorCouldNotLoadTask": "Could not load this task for editing. Reconnect and try again.",

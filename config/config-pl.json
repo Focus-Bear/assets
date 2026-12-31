@@ -2151,6 +2151,16 @@
       "loadMore": "Wczytaj więcej",
       "today": "Dziś",
       "yesterday": "Wczoraj"
+    },
+    "schoolHats": {
+      "title": "Szkolne kapelusze",
+      "explanation": "Zdobywane podczas sesji PACT. Użyj ich, aby odrzucić lekcję lub wyjść wcześniej.",
+      "earned": "+{count} zdobyte",
+      "spentDecline": "{count} użyte na odrzucenie lekcji",
+      "spentLeaveEarly": "{count} użyte na wcześniejsze wyjście",
+      "starting": "{count} na start",
+      "lessonFallback": "Sesja PACT",
+      "startingName": "Twoje pierwsze szkolne kapelusze"
     }
   },
   "askLogInVcInfo": {
@@ -7072,7 +7082,34 @@
     "aiContestTryAgain": "Spróbuj ponownie",
     "aiContestDone": "OK",
     "appBlockedAiContestText": "AI uważa, że <APP_NAME> nie jest potrzebne do Twojego zadania na lekcji.",
-    "buttonAiContest": "Potrzebuję tego do zadania"
+    "buttonAiContest": "Potrzebuję tego do zadania",
+    "schoolHatsCountOne": "1 szkolny kapelusz",
+    "schoolHatsCountMany": "szkolne kapelusze: <N>",
+    "schoolHatsBalanceLine": "Masz <HATS>",
+    "pactInviteBodySchoolHats": "Wszystko inne jest wstrzymane do <TIME>. Jeśli potrzebujesz innej strony, możesz poprosić nauczyciela, aby ją dodał. Jeśli musisz przerwać, poproś nauczyciela lub użyj szkolnych kapeluszy, aby wyjść wcześniej.",
+    "schoolHatsDeclineIntro": "Możesz użyć szkolnych kapeluszy, aby odrzucić tę lekcję. Zdobywasz je podczas sesji PACT.",
+    "schoolHatsRowBalance": "Masz",
+    "schoolHatsRowDeclineCost": "Odrzucenie tej lekcji kosztuje",
+    "schoolHatsRowBalanceAfter": "Zostanie ci",
+    "schoolHatsDeclineTeacherSees": "Nauczyciel zobaczy, że użyto szkolnych kapeluszy do odrzucenia.",
+    "schoolHatsDeclineButton": "Odrzuć i wydaj <HATS>",
+    "schoolHatsDeclineFailed": "Focus Bear nie mógł użyć twoich szkolnych kapeluszy, więc nic się nie zmieniło. Sprawdź połączenie z internetem i spróbuj ponownie.",
+    "schoolHatsNotEnoughTitle": "Porozmawiaj z nauczycielem",
+    "schoolHatsNotEnoughBody": "Odrzucenie tej lekcji wymaga: <COST>. Masz: <BALANCE>. Jeśli nie chcesz aktywować PACT, powiedz nauczycielowi dlaczego, a przyjdzie z tobą porozmawiać.",
+    "schoolHatsTellTeacherWhyLabel": "CO POWINIEN WIEDZIEĆ NAUCZYCIEL?",
+    "schoolHatsTellTeacherButton": "Powiadom nauczyciela",
+    "schoolHatsTellTeacherFailed": "Focus Bear nie mógł powiadomić nauczyciela. Sprawdź połączenie z internetem i spróbuj ponownie albo podnieś rękę.",
+    "schoolHatsTeacherToldTitle": "Nauczyciel został powiadomiony",
+    "schoolHatsTeacherToldBody": "Przyjdzie z tobą porozmawiać. PACT nie jest jeszcze aktywny i możesz go aktywować podczas czekania.",
+    "schoolHatsLeaveButton": "Wyjdź teraz i wydaj <HATS>",
+    "schoolHatsLeaveCost": "Wyjście teraz kosztuje <COST>. Masz <BALANCE>, więc zostanie ci <LEFT>.",
+    "schoolHatsLeaveNotEnough": "Wyjście teraz kosztuje <COST>, a masz <BALANCE>. Nadal możesz poprosić nauczyciela.",
+    "schoolHatsLeaveConfirmBody": "Blokowanie wyłączy się do końca tej lekcji, a nauczyciel zobaczy, że użyto szkolnych kapeluszy do wyjścia.",
+    "schoolHatsLeaveConfirmButton": "Wyjdź i wydaj <HATS>",
+    "schoolHatsLeaveFailed": "Focus Bear nie mógł użyć twoich szkolnych kapeluszy, więc blokowanie jest nadal włączone. Sprawdź połączenie z internetem i spróbuj ponownie albo poproś nauczyciela.",
+    "schoolHatsLeaveDoneBody": "Blokowanie jest wyłączone do końca tej lekcji. Nauczyciel widzi, że użyto szkolnych kapeluszy do wyjścia.",
+    "schoolHatsSessionEarned": "Na tej lekcji zdobyto <HATS>. Teraz masz <BALANCE>.",
+    "schoolHatsSessionBalance": "Masz <HATS>."
   },
   "focusStateVcInfo": {
     "errorCouldNotLoadTask": "Nie udało się wczytać tego zadania do edycji. Połącz się ponownie i spróbuj jeszcze raz.",

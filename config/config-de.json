@@ -2151,6 +2151,16 @@
       "loadMore": "Mehr laden",
       "today": "Heute",
       "yesterday": "Gestern"
+    },
+    "schoolHats": {
+      "title": "Schul-Hüte",
+      "explanation": "In PACT-Sitzungen verdient. Nutze sie, um eine Stunde abzulehnen oder früher zu gehen.",
+      "earned": "+{count} verdient",
+      "spentDecline": "{count} zum Ablehnen genutzt",
+      "spentLeaveEarly": "{count} zum früheren Gehen genutzt",
+      "starting": "{count} zum Start",
+      "lessonFallback": "PACT-Sitzung",
+      "startingName": "Deine ersten Schul-Hüte"
     }
   },
   "askLogInVcInfo": {
@@ -7072,7 +7082,34 @@
     "aiContestTryAgain": "Erneut versuchen",
     "aiContestDone": "OK",
     "appBlockedAiContestText": "Die KI hält <APP_NAME> für deine Aufgabe in dieser Stunde nicht für nötig.",
-    "buttonAiContest": "Ich brauche das für meine Aufgabe"
+    "buttonAiContest": "Ich brauche das für meine Aufgabe",
+    "schoolHatsCountOne": "1 Schul-Hut",
+    "schoolHatsCountMany": "<N> Schul-Hüte",
+    "schoolHatsBalanceLine": "Du hast <HATS>",
+    "pactInviteBodySchoolHats": "Alles andere ist bis <TIME> pausiert. Wenn du eine andere Seite brauchst, kannst du deine Lehrkraft bitten, sie hinzuzufügen. Wenn du aufhören musst, frag deine Lehrkraft oder nutze Schul-Hüte, um früher zu gehen.",
+    "schoolHatsDeclineIntro": "Du kannst Schul-Hüte nutzen, um diese Stunde abzulehnen. Du verdienst sie in PACT-Sitzungen.",
+    "schoolHatsRowBalance": "Du hast",
+    "schoolHatsRowDeclineCost": "Diese Stunde abzulehnen kostet",
+    "schoolHatsRowBalanceAfter": "Dir bleiben",
+    "schoolHatsDeclineTeacherSees": "Deine Lehrkraft sieht, dass du Schul-Hüte zum Ablehnen genutzt hast.",
+    "schoolHatsDeclineButton": "<HATS> nutzen und ablehnen",
+    "schoolHatsDeclineFailed": "Focus Bear konnte deine Schul-Hüte nicht nutzen, es hat sich also nichts geändert. Prüfe deine Internetverbindung und versuche es noch einmal.",
+    "schoolHatsNotEnoughTitle": "Sprich mit deiner Lehrkraft",
+    "schoolHatsNotEnoughBody": "Diese Stunde abzulehnen braucht <COST>, und du hast <BALANCE>. Wenn du den PACT nicht aktivieren möchtest, sag deiner Lehrkraft warum, und sie kommt zu dir, um mit dir zu sprechen.",
+    "schoolHatsTellTeacherWhyLabel": "WAS SOLLTE DEINE LEHRKRAFT WISSEN?",
+    "schoolHatsTellTeacherButton": "Meiner Lehrkraft Bescheid geben",
+    "schoolHatsTellTeacherFailed": "Focus Bear konnte deiner Lehrkraft nicht Bescheid geben. Prüfe deine Internetverbindung und versuche es noch einmal, oder melde dich.",
+    "schoolHatsTeacherToldTitle": "Deine Lehrkraft weiß Bescheid",
+    "schoolHatsTeacherToldBody": "Sie kommt zu dir, um mit dir zu sprechen. Der PACT ist noch nicht aktiv, und du kannst ihn aktivieren, während du wartest.",
+    "schoolHatsLeaveButton": "Jetzt gehen für <HATS>",
+    "schoolHatsLeaveCost": "Jetzt zu gehen kostet <COST>. Du hast <BALANCE>, dir bleiben also <LEFT>.",
+    "schoolHatsLeaveNotEnough": "Jetzt zu gehen kostet <COST> und du hast <BALANCE>. Du kannst trotzdem deine Lehrkraft fragen.",
+    "schoolHatsLeaveConfirmBody": "Die Blockierung ist für den Rest dieser Stunde aus, und deine Lehrkraft sieht, dass du Schul-Hüte zum Gehen genutzt hast.",
+    "schoolHatsLeaveConfirmButton": "<HATS> nutzen und gehen",
+    "schoolHatsLeaveFailed": "Focus Bear konnte deine Schul-Hüte nicht nutzen, die Blockierung ist also noch an. Prüfe deine Internetverbindung und versuche es noch einmal, oder frag deine Lehrkraft.",
+    "schoolHatsLeaveDoneBody": "Die Blockierung ist für den Rest dieser Stunde aus. Deine Lehrkraft kann sehen, dass du Schul-Hüte zum Gehen genutzt hast.",
+    "schoolHatsSessionEarned": "Du hast in dieser Stunde <HATS> verdient. Jetzt hast du <BALANCE>.",
+    "schoolHatsSessionBalance": "Du hast <HATS>."
   },
   "focusStateVcInfo": {
     "errorCouldNotLoadTask": "Diese Aufgabe konnte nicht zum Bearbeiten geladen werden. Verbinde dich neu und versuch es noch einmal.",

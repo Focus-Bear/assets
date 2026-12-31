@@ -2609,7 +2609,17 @@
             "loadMore": "Cargar más",
             "today": "Hoy",
             "yesterday": "Ayer"
-        }
+        },
+      "schoolHats": {
+        "title": "Sombreros escolares",
+        "explanation": "Se ganan en las sesiones PACT. Úsalos para rechazar una clase o salir antes.",
+        "earned": "+{count} ganados",
+        "spentDecline": "{count} usados para rechazar",
+        "spentLeaveEarly": "{count} usados para salir antes",
+        "starting": "{count} para empezar",
+        "lessonFallback": "Sesión PACT",
+        "startingName": "Tus primeros sombreros escolares"
+      }
     },
     "askLogInVcInfo": {
         "buttonSignUpAnonymously": "Registrarse de forma anónima",
@@ -7615,7 +7625,34 @@
         "aiContestTryAgain": "Intentar de nuevo",
         "aiContestDone": "Aceptar",
         "appBlockedAiContestText": "La IA no cree que <APP_NAME> sea necesaria para tu tarea de clase.",
-        "buttonAiContest": "Lo necesito para mi tarea"
+        "buttonAiContest": "Lo necesito para mi tarea",
+        "schoolHatsCountOne": "1 sombrero escolar",
+        "schoolHatsCountMany": "<N> sombreros escolares",
+        "schoolHatsBalanceLine": "Tienes <HATS>",
+        "pactInviteBodySchoolHats": "Todo lo demás está en pausa hasta <TIME>. Si necesitas otro sitio, puedes pedirle a tu profesor(a) que lo añada. Si necesitas parar, pídeselo a tu profesor(a) o usa sombreros escolares para salir antes.",
+        "schoolHatsDeclineIntro": "Puedes usar sombreros escolares para rechazar esta clase. Los ganas en las sesiones PACT.",
+        "schoolHatsRowBalance": "Tienes",
+        "schoolHatsRowDeclineCost": "Rechazar esta clase cuesta",
+        "schoolHatsRowBalanceAfter": "Te quedarán",
+        "schoolHatsDeclineTeacherSees": "Tu profesor(a) verá que usaste sombreros escolares para rechazar.",
+        "schoolHatsDeclineButton": "Usar <HATS> y rechazar",
+        "schoolHatsDeclineFailed": "Focus Bear no pudo usar tus sombreros escolares, así que nada ha cambiado. Revisa tu conexión a internet e inténtalo de nuevo.",
+        "schoolHatsNotEnoughTitle": "Habla con tu profesor(a)",
+        "schoolHatsNotEnoughBody": "Rechazar esta clase usa <COST> y tienes <BALANCE>. Si no quieres activar el PACT, dile a tu profesor(a) por qué y vendrá a hablar contigo.",
+        "schoolHatsTellTeacherWhyLabel": "¿QUÉ DEBERÍA SABER TU PROFESOR(A)?",
+        "schoolHatsTellTeacherButton": "Avisar a mi profesor(a)",
+        "schoolHatsTellTeacherFailed": "Focus Bear no pudo avisar a tu profesor(a). Revisa tu conexión a internet e inténtalo de nuevo, o levanta la mano.",
+        "schoolHatsTeacherToldTitle": "Tu profesor(a) ya lo sabe",
+        "schoolHatsTeacherToldBody": "Vendrá a hablar contigo. El PACT aún no está activo y puedes activarlo mientras esperas.",
+        "schoolHatsLeaveButton": "Salir ahora por <HATS>",
+        "schoolHatsLeaveCost": "Salir ahora cuesta <COST>. Tienes <BALANCE>, así que te quedarán <LEFT>.",
+        "schoolHatsLeaveNotEnough": "Salir ahora cuesta <COST> y tienes <BALANCE>. Aún puedes pedírselo a tu profesor(a).",
+        "schoolHatsLeaveConfirmBody": "El bloqueo se desactiva durante el resto de esta clase y tu profesor(a) verá que usaste sombreros escolares para salir.",
+        "schoolHatsLeaveConfirmButton": "Usar <HATS> y salir",
+        "schoolHatsLeaveFailed": "Focus Bear no pudo usar tus sombreros escolares, así que el bloqueo sigue activo. Revisa tu conexión a internet e inténtalo de nuevo, o pídeselo a tu profesor(a).",
+        "schoolHatsLeaveDoneBody": "El bloqueo está desactivado durante el resto de esta clase. Tu profesor(a) puede ver que usaste sombreros escolares para salir.",
+        "schoolHatsSessionEarned": "Ganaste <HATS> en esta clase. Ahora tienes <BALANCE>.",
+        "schoolHatsSessionBalance": "Tienes <HATS>."
     },
     "focusStateVcInfo":{
         "errorCouldNotLoadTask": "No se pudo cargar esta tarea para editarla. Vuelve a conectarte e inténtalo de nuevo.",
