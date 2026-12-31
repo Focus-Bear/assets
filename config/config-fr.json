@@ -8391,7 +8391,10 @@
     "engineFailed": "Le navigateur n'a pas pu démarrer. Ferme-le et rouvre-le ; si ça ne suffit pas, redémarre Focus Bear.",
     "localFileBlocked": "L'ouverture de fichiers de ce PC n'est pas disponible ici tant que Focus Bear s'exécute en tant qu'administrateur.",
     "externalAppBlocked": "Les liens qui ouvrent une autre application ne sont pas disponibles ici tant que Focus Bear s'exécute en tant qu'administrateur.",
-    "printBlocked": "L'impression n'est pas disponible ici tant que Focus Bear s'exécute en tant qu'administrateur."
+    "printBlocked": "L'impression n'est pas disponible ici tant que Focus Bear s'exécute en tant qu'administrateur.",
+    "fileDropOpen": "Déposez pour ouvrir",
+    "fileDropOpenInNewTab": "Déposez pour ouvrir dans un nouvel onglet",
+    "fileDropUnsupported": "Impossible d’ouvrir <NAME> dans le navigateur. Il ouvre les PDF, les images, les pages web, le texte, le Markdown, la vidéo et l’audio."
   },
   "notesLiveTranscriptInfo": {
     "liveTranscriptTitle": "Transcription en direct",

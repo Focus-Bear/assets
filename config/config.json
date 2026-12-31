@@ -8438,7 +8438,10 @@
         "engineFailed": "The browser couldn't start. Close it and open it again; if that doesn't help, restart Focus Bear.",
         "localFileBlocked": "Opening files from this PC isn't available here while Focus Bear runs as administrator.",
         "externalAppBlocked": "Links that open another app aren't available here while Focus Bear runs as administrator.",
-        "printBlocked": "Printing isn't available here while Focus Bear runs as administrator."
+        "printBlocked": "Printing isn't available here while Focus Bear runs as administrator.",
+        "fileDropOpen": "Drop to open",
+        "fileDropOpenInNewTab": "Drop to open in a new tab",
+        "fileDropUnsupported": "Can't open <NAME> in the browser. It opens PDFs, images, web pages, text, Markdown, video and audio."
     },
     "notesLiveTranscriptInfo": {
         "liveTranscriptTitle": "Live transcript",

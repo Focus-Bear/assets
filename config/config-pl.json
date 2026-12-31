@@ -8391,7 +8391,10 @@
     "engineFailed": "Nie udało się uruchomić przeglądarki. Zamknij ją i otwórz ponownie; jeśli to nie pomoże, uruchom ponownie Focus Bear.",
     "localFileBlocked": "Otwieranie plików z tego komputera nie jest tu dostępne, gdy Focus Bear działa jako administrator.",
     "externalAppBlocked": "Linki otwierające inną aplikację nie są tu dostępne, gdy Focus Bear działa jako administrator.",
-    "printBlocked": "Drukowanie nie jest tu dostępne, gdy Focus Bear działa jako administrator."
+    "printBlocked": "Drukowanie nie jest tu dostępne, gdy Focus Bear działa jako administrator.",
+    "fileDropOpen": "Upuść, aby otworzyć",
+    "fileDropOpenInNewTab": "Upuść, aby otworzyć w nowej karcie",
+    "fileDropUnsupported": "Nie można otworzyć <NAME> w przeglądarce. Otwiera ona pliki PDF, obrazy, strony internetowe, tekst, Markdown, wideo i dźwięk."
   },
   "notesLiveTranscriptInfo": {
     "liveTranscriptTitle": "Transkrypcja na żywo",
