@@ -332,7 +332,13 @@
     "benefitNudgeBody": "O :00, :15, :30 i :45, a jeśli wolisz, co pół godziny lub co godzinę.",
     "benefitQuietTitle": "Cicho, gdy to ważne",
     "benefitQuietBody": "Milczy w godzinach ciszy i podczas spotkań. Muzyka skupienia na chwilę cichnie, a potem wraca.",
-    "settingsHeading": "Ustawienia"
+    "settingsHeading": "Ustawienia",
+    "playThrough": "Odtwarzaj przez",
+    "systemOutput": "Tak jak wyjście systemowe",
+    "systemOutputNamed": "Tak jak wyjście systemowe ({device})",
+    "deviceNotConnected": "{device} (niepodłączone)",
+    "volume": "Głośność",
+    "volumeSubtitle": "Zegar gra na tym poziomie, nawet gdy głośność Maca jest niska, a potem przywraca poprzednią głośność."
   },
   "focusButtonInfo": {
     "focusSessionEmoji": "Emoji sesji skupienia",

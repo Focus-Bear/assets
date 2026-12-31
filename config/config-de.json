@@ -332,7 +332,13 @@
     "benefitNudgeBody": "Um :00, :15, :30 und :45, oder jede halbe oder volle Stunde, wenn dir das lieber ist.",
     "benefitQuietTitle": "Still, wenn es darauf ankommt",
     "benefitQuietBody": "Schweigt während deiner Ruhezeiten und in Meetings. Fokusmusik wird kurz leiser und kommt dann zurück.",
-    "settingsHeading": "Einstellungen"
+    "settingsHeading": "Einstellungen",
+    "playThrough": "Wiedergabe über",
+    "systemOutput": "Wie Systemausgabe",
+    "systemOutputNamed": "Wie Systemausgabe ({device})",
+    "deviceNotConnected": "{device} (nicht verbunden)",
+    "volume": "Lautstärke",
+    "volumeSubtitle": "Die Uhr spielt in dieser Lautstärke, auch wenn dein Mac leiser gestellt ist, und stellt die Lautstärke danach wieder her."
   },
   "focusButtonInfo": {
     "focusSessionEmoji": "Fokus-Sitzung-Emoji",

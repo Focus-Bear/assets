@@ -365,7 +365,13 @@
         "benefitNudgeBody": "At :00, :15, :30 and :45, or every half hour or hour if you'd rather.",
         "benefitQuietTitle": "Quiet when it matters",
         "benefitQuietBody": "Silent during your quiet hours and meetings. Focus music dips while it plays, then comes back.",
-        "settingsHeading": "Settings"
+        "settingsHeading": "Settings",
+        "playThrough": "Play through",
+        "systemOutput": "Same as system output",
+        "systemOutputNamed": "Same as system output ({device})",
+        "deviceNotConnected": "{device} (not connected)",
+        "volume": "Volume",
+        "volumeSubtitle": "The clock plays at this level even when your Mac is turned down, then puts the volume back."
     },
     "focusButtonInfo":{
         "focusSessionEmoji": "Focus session emoji",
