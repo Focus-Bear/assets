@@ -5982,6 +5982,8 @@
     "habitAppFoldersChoose": "Ordner auswählen…",
     "habitAppFoldersInvalid": "Gib einen vollständigen Pfad ein, der mit / oder ~/ beginnt.",
     "habitAppFoldersOutside": "%1$@ ist während %3$@ auf %2$@ beschränkt",
+    "habitAppFoldersOpenIn": "In %@ öffnen",
+    "habitAppFoldersOpenInAccessibility": "%1$@ in %2$@ öffnen",
     "habitDelete": "Gewohnheit löschen",
     "habitDeleteConfirm": "„%@“ aus dieser Routine entfernen? Nach dem Speichern und Neustart ist sie weg.",
     "habitDeleteConfirmButton": "Löschen",

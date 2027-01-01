@@ -6486,6 +6486,8 @@
         "habitAppFoldersChoose": "Elegir carpeta…",
         "habitAppFoldersInvalid": "Escribe una ruta completa que empiece por / o ~/.",
         "habitAppFoldersOutside": "%1$@ está limitado a %2$@ durante %3$@",
+        "habitAppFoldersOpenIn": "Abrir en %@",
+        "habitAppFoldersOpenInAccessibility": "Abrir %1$@ en %2$@",
         "habitDelete": "Eliminar hábito",
         "habitDeleteConfirm": "¿Quitar “%@” de esta rutina? Desaparecerá cuando guardes y reinicies.",
         "habitDeleteConfirmButton": "Eliminar",

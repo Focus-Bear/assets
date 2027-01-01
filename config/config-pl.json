@@ -5982,6 +5982,8 @@
     "habitAppFoldersChoose": "Wybierz folder…",
     "habitAppFoldersInvalid": "Wpisz pełną ścieżkę zaczynającą się od / lub ~/.",
     "habitAppFoldersOutside": "%1$@ jest ograniczony do %2$@ podczas %3$@",
+    "habitAppFoldersOpenIn": "Otwórz w %@",
+    "habitAppFoldersOpenInAccessibility": "Otwórz %1$@ w %2$@",
     "habitDelete": "Usuń nawyk",
     "habitDeleteConfirm": "Usunąć „%@” z tej rutyny? Zniknie po zapisaniu i ponownym uruchomieniu.",
     "habitDeleteConfirmButton": "Usuń",

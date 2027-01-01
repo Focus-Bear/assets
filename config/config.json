@@ -6471,6 +6471,8 @@
         "habitAppFoldersChoose": "Choose Folder…",
         "habitAppFoldersInvalid": "Type a full path that starts with / or ~/.",
         "habitAppFoldersOutside": "%1$@ is limited to %2$@ during %3$@",
+        "habitAppFoldersOpenIn": "Open in %@",
+        "habitAppFoldersOpenInAccessibility": "Open %1$@ in %2$@",
         "habitDelete": "Delete habit",
         "habitDeleteConfirm": "Remove “%@” from this routine? It's gone once you save and restart.",
         "habitDeleteConfirmButton": "Delete",

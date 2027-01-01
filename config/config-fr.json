@@ -5985,6 +5985,8 @@
     "habitAppFoldersChoose": "Choisir un dossier…",
     "habitAppFoldersInvalid": "Saisissez un chemin complet commençant par / ou ~/.",
     "habitAppFoldersOutside": "%1$@ est limité à %2$@ pendant %3$@",
+    "habitAppFoldersOpenIn": "Ouvrir dans %@",
+    "habitAppFoldersOpenInAccessibility": "Ouvrir %1$@ dans %2$@",
     "habitDelete": "Supprimer l’habitude",
     "habitDeleteConfirm": "Retirer « %@ » de cette routine ? Elle disparaîtra une fois que tu auras enregistré et redémarré.",
     "habitDeleteConfirmButton": "Supprimer",
