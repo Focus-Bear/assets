@@ -9739,5 +9739,9 @@
       "gotIt": "Compris",
       "back": "Retour"
     }
+  },
+  "teamBrandingInfo": {
+    "lockupLabel": "{brand} et Focus Bear",
+    "fallbackBrandName": "Ton équipe"
   }
 }

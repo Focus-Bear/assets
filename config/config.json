@@ -9806,5 +9806,9 @@
       "gotIt": "Got it",
       "back": "Back"
     }
+  },
+  "teamBrandingInfo": {
+    "lockupLabel": "{brand} and Focus Bear",
+    "fallbackBrandName": "Your team"
   }
 }
