@@ -5316,6 +5316,8 @@
       "themeFollowsWindowsLightWindows": "Wróć do trybu jasnego"
   },
   "scheduleViewInfo": {
+    "lowPriorityHabits": "Nawyki o niskim priorytecie",
+    "lowPriorityHabitsCount": "Nawyki: %d",
     "eventDurationLabelWindows": "Czas trwania",
     "eventDurationCustomWindows": "Własny",
     "eventDurationMinutesWindows": "%d min",

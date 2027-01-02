@@ -5818,6 +5818,8 @@
         "themeFollowsWindowsLightWindows": "Volver al modo claro"
     },
     "scheduleViewInfo":{
+    "lowPriorityHabits": "Hábitos de baja prioridad",
+    "lowPriorityHabitsCount": "%d hábitos",
     "eventDurationLabelWindows": "Duración",
     "eventDurationCustomWindows": "Personalizada",
     "eventDurationMinutesWindows": "%d min",
