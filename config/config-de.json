@@ -5844,6 +5844,7 @@
     "habitShortenTypeSecondsInvalid": "Gib eine Länge wie 2:30, 45s, 25min oder 1h30 ein.",
     "habitShortenTypeNotShorter": "Das ist nicht kürzer als %@. Wähle eine kleinere Länge oder nutze „Volle Länge“, um die Kürzung zu entfernen.",
     "habitShortenedTag": "(gekürzt)",
+    "habitPartOf": "(Teil %1$d von %2$d)",
     "editHabitTitle": "Gewohnheit bearbeiten",
     "habitFieldName": "Name der Gewohnheit",
     "habitFieldUseTimer": "Timer verwenden",

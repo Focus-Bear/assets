@@ -6347,6 +6347,7 @@
         "habitShortenTypeSecondsInvalid": "Escribe una duración como 2:30, 45s, 25min o 1h30.",
         "habitShortenTypeNotShorter": "Eso no es más corto que %@. Elige una duración menor o usa Duración completa para quitar el ajuste.",
         "habitShortenedTag": "(acortado)",
+        "habitPartOf": "(Parte %1$d de %2$d)",
         "habitInOrderOnly": "Tu configuración pide hacer los hábitos en orden, así que este espera su turno. Para hacerlo ahora, activa “Permitir hacer hábitos sin orden” en Ajustes.",
         "editHabitTitle": "Editar hábito",
         "habitFieldName": "Nombre del hábito",
