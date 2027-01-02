@@ -9739,5 +9739,8 @@
       "gotIt": "Rozumiem",
       "back": "Wstecz"
     }
+  },
+  "screenshotKeys": {
+    "copiedToClipboard": "Zrzut ekranu skopiowany do schowka"
   }
 }

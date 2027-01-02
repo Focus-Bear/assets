@@ -9816,5 +9816,8 @@
       "gotIt": "Entendido",
       "back": "Atrás"
     }
+  },
+  "screenshotKeys": {
+    "copiedToClipboard": "Captura de pantalla copiada al portapapeles"
   }
 }

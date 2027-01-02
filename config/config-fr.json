@@ -9739,5 +9739,8 @@
       "gotIt": "Compris",
       "back": "Retour"
     }
+  },
+  "screenshotKeys": {
+    "copiedToClipboard": "Capture d’écran copiée dans le presse-papiers"
   }
 }
