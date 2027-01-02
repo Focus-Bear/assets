@@ -61,6 +61,8 @@ const locale = {
       }`,
     focus_block_inprogress_additionalInfo: (remainingTime) =>
       `Just ${remainingTime} to go until the end of your focus session.`,
+    class_session_additionalInfo: (remainingTime) =>
+      `Just ${remainingTime} to go until the end of the lesson.`,
     focus_block_over_title: 'Well done on finishing your focus session!',
     focus_block_over_subtitle: (focusBlockCompleted, totalFocusBlocked) =>
       `${
@@ -101,6 +103,7 @@ const locale = {
     privacy_button:
       "🙈 Privacy Alert: we don't track your browsing history. Learn More.",
     oops_i_actually_need_this: 'Oops I actually need this - unblock it for me',
+    i_need_this_for_my_task: 'I need this for my task',
     every_focus_session_you_complete_is_taking_you_towards_long_term_goals:
       'Every focus session you complete is taking you towards your long term goals',
     are_you_sure: 'Are you 100% sure?',
@@ -243,6 +246,8 @@ const locale = {
       }`,
     focus_block_inprogress_additionalInfo: (remainingTime) =>
       `Solo ${remainingTime} para el final de tu sesión de enfoque.`,
+    class_session_additionalInfo: (remainingTime) =>
+      `Solo ${remainingTime} para el final de la clase.`,
     focus_block_over_title: '¡Felicidades por terminar tu sesión de enfoque!',
     focus_block_over_subtitle: (focusBlockCompleted, totalFocusBlocked) =>
       `${
@@ -284,6 +289,7 @@ const locale = {
       '🙈 Alerta de privacidad: no rastreamos tu historial de navegación. Más información.',
     oops_i_actually_need_this:
       'Oops en realidad necesito esto - desbloquearlo para mí',
+    i_need_this_for_my_task: 'Necesito esto para mi tarea',
     every_focus_session_you_complete_is_taking_you_towards_long_term_goals:
       'Cada sesión de enfoque que completas te acerca a tus objetivos a largo plazo',
     are_you_sure: '¿Estás 100% seguro?',
