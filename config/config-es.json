@@ -2169,6 +2169,7 @@
         "instructionsLabel": "¿Algo en lo que centrarse? (opcional)",
         "instructionsPlaceholder": "Por ejemplo: solo las definiciones del capítulo 3",
         "maxCardsLabel": "Máximo de tarjetas: {count}",
+        "maxCardsTitle": "Máximo de tarjetas",
         "generate": "Generar tarjetas",
         "uploading": "Subiendo…",
         "generating": "Preparando tarjetas…",

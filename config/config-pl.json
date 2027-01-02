@@ -7940,6 +7940,7 @@
     "instructionsLabel": "Na czym się skupić? (opcjonalnie)",
     "instructionsPlaceholder": "Na przykład: tylko definicje z rozdziału 3",
     "maxCardsLabel": "Maksymalna liczba fiszek: {count}",
+    "maxCardsTitle": "Maksymalna liczba fiszek",
     "generate": "Wygeneruj fiszki",
     "uploading": "Przesyłanie…",
     "generating": "Przygotowywanie fiszek…",
