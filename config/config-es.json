@@ -3052,6 +3052,7 @@
         "buttonContinueText": "Continuar"
     },
     "blockListViewInfo": {
+        "categoryShopping": "Compras",
         "removeEntryNamed": "Eliminar <NAME>",
         "editEntryNamed": "Editar <NAME>",
         "editWebsiteTitle": "Editar sitio web",
