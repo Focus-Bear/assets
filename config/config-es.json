@@ -7179,6 +7179,8 @@
         "restoreHiddenToolsEmpty": "No hay nada oculto: pasa el cursor sobre una herramienta y haz clic en ✕ para ocultarla.",
         "collapseMenuTooltip": "Contraer menú",
         "expandMenuTooltip": "Expandir menú",
+        "teamLogoLockupName": "{0} y Focus Bear",
+        "teamLogoLockupNameNoTeamName": "Tu equipo y Focus Bear",
         "titleMain": "PRINCIPAL",
         "titleTools": "HERRAMIENTAS",
         "titlePreferences": "PREFERENCIAS",

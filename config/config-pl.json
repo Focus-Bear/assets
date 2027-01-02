@@ -6647,6 +6647,8 @@
     "hideToolTooltip": "Ukryj to narzędzie",
         "collapseMenuTooltip": "Zwiń menu",
         "expandMenuTooltip": "Rozwiń menu",
+        "teamLogoLockupName": "{0} i Focus Bear",
+        "teamLogoLockupNameNoTeamName": "Twój zespół i Focus Bear",
     "titleMain": "GŁÓWNE",
     "titleTools": "NARZĘDZIA",
     "titlePreferences": "PREFERENCJE",
