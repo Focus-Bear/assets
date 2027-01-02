@@ -6089,6 +6089,8 @@
       "habitPlayerChangeVideoHelp": "Lire une autre vidéo pour cette habitude",
       "habitPlayerSwitchRoutine": "Changer de routine",
       "habitPlayerSwitchRoutineHelp": "Passer à une autre routine",
+      "habitStartDoneHelp": "Marquer cette habitude comme faite sans la lancer",
+      "habitStartMoreActionsHelp": "Afficher Fait et Passer pour cette habitude",
     "habitStartRoutineHere": "Commencer",
     "routineRestart": "Recommencer la routine",
     "routineStartBlockedFocusSession": "Arrête d’abord la session de concentration, puis commence la routine.",

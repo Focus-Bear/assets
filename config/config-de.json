@@ -6089,6 +6089,8 @@
       "habitPlayerChangeVideoHelp": "Ein anderes Video für diese Gewohnheit abspielen",
       "habitPlayerSwitchRoutine": "Routine wechseln",
       "habitPlayerSwitchRoutineHelp": "Zu einer anderen Routine wechseln",
+      "habitStartDoneHelp": "Diese Gewohnheit als erledigt markieren, ohne sie abzuspielen",
+      "habitStartMoreActionsHelp": "„Erledigt“ und „Überspringen“ für diese Gewohnheit anzeigen",
     "habitStartRoutineHere": "Starten",
     "routineRestart": "Routine neu starten",
     "routineStartBlockedFocusSession": "Beende zuerst die Fokussitzung und starte dann die Routine.",
