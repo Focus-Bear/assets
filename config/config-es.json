@@ -8471,7 +8471,10 @@
         "engineFailed": "El navegador no pudo iniciarse. Ciérralo y vuelve a abrirlo; si no funciona, reinicia Focus Bear.",
         "localFileBlocked": "Aquí no se pueden abrir archivos de este PC mientras Focus Bear se ejecuta como administrador.",
         "externalAppBlocked": "Aquí no se pueden abrir enlaces a otras aplicaciones mientras Focus Bear se ejecuta como administrador.",
-        "printBlocked": "Aquí no se puede imprimir mientras Focus Bear se ejecuta como administrador."
+        "printBlocked": "Aquí no se puede imprimir mientras Focus Bear se ejecuta como administrador.",
+        "fileDropOpen": "Suelta para abrir",
+        "fileDropOpenInNewTab": "Suelta para abrir en una pestaña nueva",
+        "fileDropUnsupported": "No se puede abrir <NAME> en el navegador. Abre PDF, imágenes, páginas web, texto, Markdown, vídeo y audio."
     },
     "notesLiveTranscriptInfo": {
         "liveTranscriptTitle": "Transcripción en directo",
