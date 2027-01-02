@@ -158,7 +158,8 @@
     "focusAlignment": "Alineación del enfoque",
     "classSessionInvite": "Invitación a la sesión de clase",
     "askTeacher": "Pregunta a tu profesor",
-    "classroomAiCheckIn": "Control de IA en clase"
+    "classroomAiCheckIn": "Control de IA en clase",
+    "talkingClock": "Reloj parlante"
   },
   "focusSessionCompleteInfo": {
     "title": "¡BUEN TRABAJO!",
@@ -343,7 +344,28 @@
         "start": "Inicio:",
         "end": "Fin:",
         "suppressTitle": "Silenciar durante reuniones",
-        "suppressSubtitle": "No anunciar la hora cuando estás en un modo de enfoque de reunión."
+        "suppressSubtitle": "No anunciar la hora cuando estás en una reunión.",
+        "announceWith": "Anunciar con",
+        "voice": "Voz",
+        "chime": "Campanilla",
+        "voiceSubtitle": "Una voz tranquila te dice la hora.",
+        "chimeSubtitle": "Una campanilla suave marca la hora en lugar de una voz: más discreta y fácil de ignorar cuando estás muy concentrado.",
+        "preview": "Probar",
+        "previewHelp": "Reproducir un anuncio ahora",
+        "statusOn": "Activado",
+        "statusOff": "Desactivado",
+        "nextAnnouncementAt": "Próximo anuncio a las {time}",
+        "nextAnnouncementTomorrowAt": "Próximo anuncio mañana a las {time}",
+        "noNextAnnouncement": "Las horas de silencio cubren todo el día, así que no hay anuncios.",
+        "toolHeadline": "Siente pasar el tiempo sin mirar el reloj",
+        "toolIntro": "Con la ceguera temporal, una hora puede pasar como si fueran diez minutos. El reloj parlante te mantiene en contacto con la hora mientras trabajas, para que notes cómo pasa sin interrumpir tu concentración.",
+        "benefitHearTitle": "Escucha la hora, no la busques",
+        "benefitHearBody": "Una voz tranquila te dice la hora, o una campanilla suave la marca. Tu vista sigue en tu trabajo.",
+        "benefitNudgeTitle": "Avisos suaves cada cuarto de hora",
+        "benefitNudgeBody": "A las :00, :15, :30 y :45, o cada media hora o cada hora si lo prefieres.",
+        "benefitQuietTitle": "En silencio cuando importa",
+        "benefitQuietBody": "Se calla durante tus horas de silencio y tus reuniones. La música de enfoque baja mientras suena y luego vuelve.",
+        "settingsHeading": "Ajustes"
     },
     "focusButtonInfo":{
         "focusSessionEmoji": "Emoji de sesión de enfoque",
@@ -7264,7 +7286,8 @@
         "toolUnlocksRowHint": "Muestra cómo desbloquearlas",
         "toolUnlocksNextCreateAccount": "Crea una cuenta",
         "toolUnlocksExplainCreateAccount": "Crea una cuenta y luego conecta tu calendario para desbloquear las herramientas de conciencia del tiempo: <TOOLS>.",
-        "toolUnlocksCalendarNeedsAccount": "Para conectar un calendario necesitas una cuenta de Focus Bear. Crea una primero y luego conecta tu calendario."
+        "toolUnlocksCalendarNeedsAccount": "Para conectar un calendario necesitas una cuenta de Focus Bear. Crea una primero y luego conecta tu calendario.",
+        "menuTalkingClock": "Reloj parlante"
     },
     "browsersTabAuditVcInfo":{
         "title": "Auditoría de pestañas",

@@ -158,7 +158,8 @@
     "focusAlignment": "Zgodność skupienia",
     "classSessionInvite": "Zaproszenie na lekcję",
     "askTeacher": "Zapytaj nauczyciela",
-    "classroomAiCheckIn": "Rozmowa z AI na lekcji"
+    "classroomAiCheckIn": "Rozmowa z AI na lekcji",
+    "talkingClock": "Mówiący zegar"
   },
   "focusSessionCompleteInfo": {
     "title": "ŚWIETNA ROBOTA!",
@@ -310,7 +311,28 @@
     "start": "Początek:",
     "end": "Koniec:",
     "suppressTitle": "Wycisz podczas spotkań",
-    "suppressSubtitle": "Nie ogłasza godziny, gdy jesteś w trybie skupienia na spotkaniu."
+    "suppressSubtitle": "Nie ogłasza godziny, gdy jesteś na spotkaniu.",
+    "announceWith": "Ogłaszaj za pomocą",
+    "voice": "Głos",
+    "chime": "Dzwonek",
+    "voiceSubtitle": "Spokojny głos podaje ci godzinę.",
+    "chimeSubtitle": "Zamiast głosu godzinę oznacza delikatny dzwonek: subtelniej i łatwiej go zignorować, gdy jesteś w pełnym skupieniu.",
+    "preview": "Odsłuchaj",
+    "previewHelp": "Odtwórz teraz jedno ogłoszenie",
+    "statusOn": "Włączony",
+    "statusOff": "Wyłączony",
+    "nextAnnouncementAt": "Następne ogłoszenie o {time}",
+    "nextAnnouncementTomorrowAt": "Następne ogłoszenie jutro o {time}",
+    "noNextAnnouncement": "Godziny ciszy obejmują cały dzień, więc nie ma żadnych ogłoszeń.",
+    "toolHeadline": "Słysz, jak mija czas, bez patrzenia na zegar",
+    "toolIntro": "Przy ślepocie czasowej godzina potrafi minąć jak dziesięć minut. Mówiący zegar pozwala ci być w kontakcie z czasem podczas pracy, więc zauważasz, jak mija, bez przerywania skupienia.",
+    "benefitHearTitle": "Słuchaj godziny, zamiast jej szukać",
+    "benefitHearBody": "Spokojny głos podaje ci godzinę albo oznacza ją delikatny dzwonek. Twój wzrok zostaje przy pracy.",
+    "benefitNudgeTitle": "Delikatne przypomnienia co kwadrans",
+    "benefitNudgeBody": "O :00, :15, :30 i :45, a jeśli wolisz, co pół godziny lub co godzinę.",
+    "benefitQuietTitle": "Cicho, gdy to ważne",
+    "benefitQuietBody": "Milczy w godzinach ciszy i podczas spotkań. Muzyka skupienia na chwilę cichnie, a potem wraca.",
+    "settingsHeading": "Ustawienia"
   },
   "focusButtonInfo": {
     "focusSessionEmoji": "Emoji sesji skupienia",
@@ -6723,7 +6745,8 @@
     "toolUnlocksRowHint": "Pokazuje, jak je odblokować",
     "toolUnlocksNextCreateAccount": "Utwórz konto",
     "toolUnlocksExplainCreateAccount": "Utwórz konto, a potem połącz kalendarz, aby odblokować narzędzia świadomości czasu: <TOOLS>.",
-    "toolUnlocksCalendarNeedsAccount": "Aby połączyć kalendarz, potrzebujesz konta Focus Bear. Najpierw je utwórz, a potem połącz kalendarz."
+    "toolUnlocksCalendarNeedsAccount": "Aby połączyć kalendarz, potrzebujesz konta Focus Bear. Najpierw je utwórz, a potem połącz kalendarz.",
+    "menuTalkingClock": "Mówiący zegar"
   },
   "browsersTabAuditVcInfo": {
     "title": "Audyt kart",

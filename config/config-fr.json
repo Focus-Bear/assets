@@ -158,7 +158,8 @@
     "focusAlignment": "Alignement de la concentration",
     "classSessionInvite": "Invitation à la session de classe",
     "askTeacher": "Demande à ton enseignant",
-    "classroomAiCheckIn": "Point IA en classe"
+    "classroomAiCheckIn": "Point IA en classe",
+    "talkingClock": "Horloge parlante"
   },
   "focusSessionCompleteInfo": {
     "title": "BRAVO !",
@@ -310,7 +311,28 @@
     "start": "Début :",
     "end": "Fin :",
     "suppressTitle": "Désactiver pendant les réunions",
-    "suppressSubtitle": "N'annonce pas l'heure lorsque tu es dans un mode focus réunion."
+    "suppressSubtitle": "N'annonce pas l'heure lorsque tu es en réunion.",
+    "announceWith": "Annoncer avec",
+    "voice": "Voix",
+    "chime": "Carillon",
+    "voiceSubtitle": "Une voix calme t'annonce l'heure.",
+    "chimeSubtitle": "Un carillon doux marque l'heure au lieu d'une voix : plus discret, et facile à ignorer quand tu es très concentré(e).",
+    "preview": "Écouter",
+    "previewHelp": "Jouer une annonce maintenant",
+    "statusOn": "Activée",
+    "statusOff": "Désactivée",
+    "nextAnnouncementAt": "Prochaine annonce à {time}",
+    "nextAnnouncementTomorrowAt": "Prochaine annonce demain à {time}",
+    "noNextAnnouncement": "Les heures calmes couvrent toute la journée, il n'y a donc aucune annonce.",
+    "toolHeadline": "Sens le temps passer, sans regarder l'horloge",
+    "toolIntro": "Avec la cécité temporelle, une heure peut filer comme dix minutes. L'horloge parlante te garde en contact avec l'heure pendant que tu travailles, pour que tu sentes le temps passer sans casser ta concentration.",
+    "benefitHearTitle": "Entends l'heure au lieu de la chercher",
+    "benefitHearBody": "Une voix calme te dit l'heure, ou un carillon doux la marque. Tes yeux restent sur ton travail.",
+    "benefitNudgeTitle": "De petits rappels tous les quarts d'heure",
+    "benefitNudgeBody": "À :00, :15, :30 et :45, ou toutes les demi-heures ou toutes les heures si tu préfères.",
+    "benefitQuietTitle": "Silencieuse quand il le faut",
+    "benefitQuietBody": "Se tait pendant tes heures calmes et tes réunions. La musique de concentration baisse pendant l'annonce, puis revient.",
+    "settingsHeading": "Réglages"
   },
   "focusButtonInfo": {
     "focusSessionEmoji": "Emoji de session de concentration",
@@ -6723,7 +6745,8 @@
     "toolUnlocksRowHint": "Montre comment les débloquer",
     "toolUnlocksNextCreateAccount": "Crée un compte",
     "toolUnlocksExplainCreateAccount": "Crée un compte, puis connecte ton calendrier pour débloquer les outils de conscience du temps : <TOOLS>.",
-    "toolUnlocksCalendarNeedsAccount": "Pour connecter un calendrier, il te faut un compte Focus Bear. Crée-en un d'abord, puis connecte ton calendrier."
+    "toolUnlocksCalendarNeedsAccount": "Pour connecter un calendrier, il te faut un compte Focus Bear. Crée-en un d'abord, puis connecte ton calendrier.",
+    "menuTalkingClock": "Horloge parlante"
   },
   "browsersTabAuditVcInfo": {
     "title": "Audit des onglets",
